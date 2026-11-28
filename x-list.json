@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T21:51:39+00:00",
+ "updated_at": "2026-11-28T22:06:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2126798288850706769",
+   "text": "S1 E9 'Boca' | 473 of 688",
+   "url": "https://x.com/SopranosOrder/status/2126798288850706769",
+   "created_at": "2026-11-28T22:00:00+00:00",
+   "sent_at": "2026-11-28T22:00:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HYJ46NeXsAEfj7d.jpg"
+  },
+  {
+   "id": "2126798249906598395",
+   "text": "Even bad movies can have great scenes this is a wonderful scene in a terrible movie for sure",
+   "url": "https://x.com/StebobM/status/2126798249906598395",
+   "created_at": "2026-11-28T21:59:51+00:00",
+   "sent_at": "2026-11-28T21:59:51+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2126795590163890439",
    "text": "One of the biggest issues DC adaptations face is that there are too many fans who have a such a view of what they what the character to be that they won\u2019t accept even the slightest deviation from that. What\u2019s forgotten is that adaptations inform the evolution of these characters.",
    "url": "https://x.com/StebobM/status/2126795590163890439",
@@ -22,8 +50,8 @@
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 1,
+   "repost_count": 3,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HYPlUICXEAAHlL5.jpg"
   },
   {
@@ -37,36 +65,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 6,
+   "like_count": 7,
    "image": "https://pbs.twimg.com/media/HYJ42KiWAAAT0P3.jpg"
-  },
-  {
-   "id": "2126790738834825234",
-   "text": "S1 E9 'Boca' | 471 of 688",
-   "url": "https://x.com/SopranosOrder/status/2126790738834825234",
-   "created_at": "2026-11-28T21:30:00+00:00",
-   "sent_at": "2026-11-28T21:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 5,
-   "image": "https://pbs.twimg.com/media/HYJ4yYrXQAAzJ51.jpg"
-  },
-  {
-   "id": "2126784697632002512",
-   "text": "X account: That thing isn\u2019t accurate to the comics\n\nMe: provides examples where that exact things happened in the comics\n\nX account: you can\u2019t count that because it\u2019s from older comics\n\nMe:",
-   "url": "https://x.com/StebobM/status/2126784697632002512",
-   "created_at": "2026-11-28T21:06:00+00:00",
-   "sent_at": "2026-11-28T21:06:00+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 2,
-   "like_count": 6,
-   "image": "https://pbs.twimg.com/tweet_video_thumb/HYPbaEsXEAAVQA1.jpg"
   },
   {
    "id": "2126720901488029925",
@@ -77,9 +77,9 @@
    "author_name": "Tom Mason",
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/1966880660280254464/YsCpMDmr_normal.jpg",
-   "reply_count": 23,
-   "repost_count": 57,
-   "like_count": 966,
+   "reply_count": 24,
+   "repost_count": 59,
+   "like_count": 992,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2126700235858526208/img/rYbNAsX0YHJ9mXuI.jpg"
   },
   {
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 7,
-   "like_count": 153,
+   "like_count": 155,
    "image": "https://pbs.twimg.com/media/HYOe5ffWsAA2hr7.jpg"
   },
   {
@@ -106,8 +106,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 11,
-   "repost_count": 125,
-   "like_count": 1884,
+   "repost_count": 130,
+   "like_count": 1925,
    "image": ""
   },
   {
@@ -120,8 +120,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
-   "repost_count": 156,
-   "like_count": 1051,
+   "repost_count": 157,
+   "like_count": 1065,
    "image": "https://pbs.twimg.com/media/HYOJ2pFXAAAW-WM.jpg"
   }
  ]
