@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T07:21:39+00:00",
+ "updated_at": "2026-11-29T07:36:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2126941734877716608",
+   "text": "S1 E9 'Boca' | 511 of 688",
+   "url": "https://x.com/SopranosOrder/status/2126941734877716608",
+   "created_at": "2026-11-29T07:30:00+00:00",
+   "sent_at": "2026-11-29T07:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HYNQha2XgAAK6qr.jpg"
+  },
   {
    "id": "2126937957860884746",
    "text": "S1 E9 'Boca' | 510 of 688",
@@ -27,20 +41,6 @@
    "image": "https://pbs.twimg.com/media/HYNQeC0X0AAYLOU.jpg"
   },
   {
-   "id": "2126934184287674853",
-   "text": "S1 E9 'Boca' | 509 of 688",
-   "url": "https://x.com/SopranosOrder/status/2126934184287674853",
-   "created_at": "2026-11-29T07:00:00+00:00",
-   "sent_at": "2026-11-29T07:00:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HYNQbAFWIAAmH8p.jpg"
-  },
-  {
    "id": "2126855600755675297",
    "text": "Add in:\n\nTaken\nFrom Paris with Love\nJin-ro\nSicario\nRoad House\nEquilibrium\nKingdom Come: Deliverance\nThe Transporter trilogy\nConan the Barbarian\nMarked for Death\nSpyro\nSoldier (1998)\nBoondock Saints\n300\nWatchmen\nBook of Eli\nDredd\n\nAnd the list goes on.",
    "url": "https://x.com/TheManlet_King/status/2126855600755675297",
@@ -51,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 3,
    "repost_count": 2,
-   "like_count": 48,
+   "like_count": 49,
    "image": "https://pbs.twimg.com/media/HYQb5XbWEAAFfgJ.jpg"
   },
   {
@@ -78,8 +78,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 6,
-   "repost_count": 281,
-   "like_count": 8204,
+   "repost_count": 288,
+   "like_count": 8396,
    "image": "https://pbs.twimg.com/media/HYQV06DXoAAtQ9w.jpg"
   },
   {
@@ -92,8 +92,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 3,
-   "repost_count": 44,
-   "like_count": 486,
+   "repost_count": 45,
+   "like_count": 504,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2074241256968929280/img/gQdF5shmtyKM_bSK.jpg"
   },
   {
@@ -106,8 +106,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
-   "repost_count": 9,
-   "like_count": 254,
+   "repost_count": 10,
+   "like_count": 257,
    "image": "https://pbs.twimg.com/media/HYQLk62WMAAtGlC.jpg"
   },
   {
