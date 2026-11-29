@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T01:21:41+00:00",
+ "updated_at": "2026-11-29T01:36:39+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2126851134895571230",
+   "text": "S1 E9 'Boca' | 487 of 688",
+   "url": "https://x.com/SopranosOrder/status/2126851134895571230",
+   "created_at": "2026-11-29T01:30:00+00:00",
+   "sent_at": "2026-11-29T01:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HYNPPXJXkAAt7Ri.jpg"
+  },
+  {
+   "id": "2126849784749142140",
+   "text": "NC-17 Live Right Now - https://www.twitch.tv/ncseventeenscannersinc",
+   "url": "https://x.com/NCseventeen/status/2126849784749142140",
+   "created_at": "2026-11-29T01:24:38+00:00",
+   "sent_at": "2026-11-29T01:24:38+00:00",
+   "author_name": "Peter Ncseventeen (Scanners Inc)",
+   "author_handle": "NCseventeen",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": ""
+  },
+  {
    "id": "2126848926439629079",
    "text": "just got called gay and autistic",
    "url": "https://x.com/uhbucky/status/2126848926439629079",
@@ -23,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 57,
    "image": "https://pbs.twimg.com/media/HYQV06DXoAAtQ9w.jpg"
   },
   {
@@ -37,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": "https://pbs.twimg.com/media/HYNPL8PW8AAsQ9k.jpg"
   },
   {
@@ -50,23 +78,9 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
-   "repost_count": 1,
-   "like_count": 61,
+   "repost_count": 6,
+   "like_count": 120,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2074241256968929280/img/gQdF5shmtyKM_bSK.jpg"
-  },
-  {
-   "id": "2126843589351092588",
-   "text": "S1 E9 'Boca' | 485 of 688",
-   "url": "https://x.com/SopranosOrder/status/2126843589351092588",
-   "created_at": "2026-11-29T01:00:01+00:00",
-   "sent_at": "2026-11-29T01:00:01+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HYNPJLVW0AAhe3J.jpg"
   },
   {
    "id": "2126837656294162770",
@@ -79,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 2,
-   "like_count": 59,
+   "like_count": 70,
    "image": "https://pbs.twimg.com/media/HYQLk62WMAAtGlC.jpg"
   },
   {
@@ -119,9 +133,9 @@
    "author_name": "Tom Mason",
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/1966880660280254464/YsCpMDmr_normal.jpg",
-   "reply_count": 31,
-   "repost_count": 80,
-   "like_count": 1270,
+   "reply_count": 32,
+   "repost_count": 81,
+   "like_count": 1292,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2126700235858526208/img/rYbNAsX0YHJ9mXuI.jpg"
   },
   {
