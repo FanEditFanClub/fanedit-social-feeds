@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T15:06:41+00:00",
+ "updated_at": "2026-11-29T15:21:39+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2127058753929318577",
+   "text": "S1 E9 'Boca' | 542 of 688",
+   "url": "https://x.com/SopranosOrder/status/2127058753929318577",
+   "created_at": "2026-11-29T15:15:00+00:00",
+   "sent_at": "2026-11-29T15:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HYNSevzWgAA_pQZ.jpg"
+  },
   {
    "id": "2127054982717268269",
    "text": "S1 E9 'Boca' | 541 of 688",
@@ -37,36 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": ""
-  },
-  {
-   "id": "2127051203662012889",
-   "text": "S1 E9 'Boca' | 540 of 688",
-   "url": "https://x.com/SopranosOrder/status/2127051203662012889",
-   "created_at": "2026-11-29T14:45:00+00:00",
-   "sent_at": "2026-11-29T14:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HYNSXWUXQAAVffq.jpg"
-  },
-  {
-   "id": "2127049939578671573",
-   "text": "Next weekend I'll be taking part in a 10-mile Bond-themed trek through London in aid of UNICEF\n\nHoping to raise at least \u00a3100 - so if you enjoy my nonsense Bond posts, I'd greatly appreciate anything you can give!\n\nhttps://www.justgiving.com/page/tom-mason-007",
-   "url": "https://x.com/tomsmason91/status/2127049939578671573",
-   "created_at": "2026-11-29T14:39:58+00:00",
-   "sent_at": "2026-11-29T14:39:58+00:00",
-   "author_name": "Tom Mason",
-   "author_handle": "tomsmason91",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1966880660280254464/YsCpMDmr_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/amplify_video_thumb/2127047337818132480/img/k6sX9X2M6AUFtCS1.jpg"
   },
   {
    "id": "2127047217026392307",
@@ -79,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2058641541611040768/eo77umox_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 6,
+   "like_count": 7,
    "image": ""
   },
   {
@@ -120,8 +106,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 7,
-   "repost_count": 534,
-   "like_count": 14693,
+   "repost_count": 548,
+   "like_count": 14895,
    "image": "https://pbs.twimg.com/media/HYQV06DXoAAtQ9w.jpg"
   },
   {
@@ -134,23 +120,9 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 3,
-   "repost_count": 66,
-   "like_count": 766,
+   "repost_count": 67,
+   "like_count": 773,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2074241256968929280/img/gQdF5shmtyKM_bSK.jpg"
-  },
-  {
-   "id": "2126837656294162770",
-   "text": "Oh, you fool",
-   "url": "https://x.com/TheManlet_King/status/2126837656294162770",
-   "created_at": "2026-11-29T00:36:26+00:00",
-   "sent_at": "2026-11-29T00:36:26+00:00",
-   "author_name": "Manlet King \u2629",
-   "author_handle": "TheManlet_King",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 10,
-   "like_count": 314,
-   "image": "https://pbs.twimg.com/media/HYQLk62WMAAtGlC.jpg"
   }
  ]
 }
