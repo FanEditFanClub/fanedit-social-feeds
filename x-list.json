@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T23:21:45+00:00",
+ "updated_at": "2026-11-29T23:36:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,34 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2127183326058598643",
+   "text": "S1 E9 'Boca' | 575 of 688",
+   "url": "https://x.com/SopranosOrder/status/2127183326058598643",
+   "created_at": "2026-11-29T23:30:00+00:00",
+   "sent_at": "2026-11-29T23:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HYNUoBtWQAANvol.jpg"
+  },
+  {
+   "id": "2127182800155558183",
+   "text": "After all these years, the million times THAT question was asked, we finally know it was a bun in the oven.",
+   "url": "https://x.com/TheManlet_King/status/2127182800155558183",
+   "created_at": "2026-11-29T23:27:55+00:00",
+   "sent_at": "2026-11-29T23:27:55+00:00",
+   "author_name": "Manlet King \u2629",
+   "author_handle": "TheManlet_King",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": ""
+  },
   {
    "id": "2127179800846512380",
    "text": "S1 E9 'Boca' | 574 of 688",
@@ -27,20 +55,6 @@
    "image": "https://pbs.twimg.com/media/HYNUk6-WAAAVBmd.jpg"
   },
   {
-   "id": "2127175785517580418",
-   "text": "S1 E9 'Boca' | 573 of 688",
-   "url": "https://x.com/SopranosOrder/status/2127175785517580418",
-   "created_at": "2026-11-29T23:00:02+00:00",
-   "sent_at": "2026-11-29T23:00:02+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HYNUhl_XcAAZw3_.jpg"
-  },
-  {
    "id": "2127119128498761800",
    "text": "people seem to really love the concept of me being autistic",
    "url": "https://x.com/uhbucky/status/2127119128498761800",
@@ -51,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 10,
    "repost_count": 5,
-   "like_count": 750,
+   "like_count": 768,
    "image": "https://pbs.twimg.com/media/HYULkr9XkAAUv27.jpg"
   },
   {
@@ -92,8 +106,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 19,
-   "repost_count": 75,
-   "like_count": 1521,
+   "repost_count": 76,
+   "like_count": 1574,
    "image": ""
   },
   {
