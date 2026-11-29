@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T16:06:43+00:00",
+ "updated_at": "2026-11-29T16:21:47+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2127073852907806990",
+   "text": "S1 E9 'Boca' | 546 of 688",
+   "url": "https://x.com/SopranosOrder/status/2127073852907806990",
+   "created_at": "2026-11-29T16:15:00+00:00",
+   "sent_at": "2026-11-29T16:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HYNSsRxWUAAN0Oh.jpg"
+  },
+  {
    "id": "2127070081461178636",
    "text": "S1 E9 'Boca' | 545 of 688",
    "url": "https://x.com/SopranosOrder/status/2127070081461178636",
@@ -23,22 +37,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HYNSpAzW8AAVFPy.jpg"
-  },
-  {
-   "id": "2127066302665924964",
-   "text": "S1 E9 'Boca' | 544 of 688",
-   "url": "https://x.com/SopranosOrder/status/2127066302665924964",
-   "created_at": "2026-11-29T15:45:00+00:00",
-   "sent_at": "2026-11-29T15:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HYNSlGkWsAAFj08.jpg"
   },
   {
    "id": "2127063981659460045",
@@ -51,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 7,
+   "like_count": 12,
    "image": ""
   },
   {
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 2,
    "image": ""
   },
   {
@@ -120,23 +120,9 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 7,
-   "repost_count": 578,
-   "like_count": 15513,
+   "repost_count": 587,
+   "like_count": 15765,
    "image": "https://pbs.twimg.com/media/HYQV06DXoAAtQ9w.jpg"
-  },
-  {
-   "id": "2126844133566296341",
-   "text": "happy birthday to one of my favorite scenes in the entire show. the intimacy in this scene is unmatched",
-   "url": "https://x.com/uhbucky/status/2126844133566296341",
-   "created_at": "2026-11-29T01:02:10+00:00",
-   "sent_at": "2026-11-29T01:02:10+00:00",
-   "author_name": "mellie",
-   "author_handle": "uhbucky",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 3,
-   "repost_count": 70,
-   "like_count": 790,
-   "image": "https://pbs.twimg.com/amplify_video_thumb/2074241256968929280/img/gQdF5shmtyKM_bSK.jpg"
   }
  ]
 }
