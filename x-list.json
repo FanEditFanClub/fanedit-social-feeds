@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T14:51:41+00:00",
+ "updated_at": "2026-11-29T15:06:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2127054982717268269",
+   "text": "S1 E9 'Boca' | 541 of 688",
+   "url": "https://x.com/SopranosOrder/status/2127054982717268269",
+   "created_at": "2026-11-29T15:00:01+00:00",
+   "sent_at": "2026-11-29T15:00:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HYNSbz4XsAA7CRy.jpg"
+  },
+  {
+   "id": "2127054892376137825",
+   "text": "Not HBO it\u2019s a CW show. HBO never had any involvement in #SupermanAndLois other than airing it later after its run on the CW ended",
+   "url": "https://x.com/StebobM/status/2127054892376137825",
+   "created_at": "2026-11-29T14:59:39+00:00",
+   "sent_at": "2026-11-29T14:59:39+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2127051203662012889",
    "text": "S1 E9 'Boca' | 540 of 688",
    "url": "https://x.com/SopranosOrder/status/2127051203662012889",
@@ -23,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HYNSXWUXQAAVffq.jpg"
   },
   {
@@ -37,22 +65,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1966880660280254464/YsCpMDmr_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 1,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2127047337818132480/img/k6sX9X2M6AUFtCS1.jpg"
-  },
-  {
-   "id": "2127047430508036111",
-   "text": "S1 E9 'Boca' | 539 of 688",
-   "url": "https://x.com/SopranosOrder/status/2127047430508036111",
-   "created_at": "2026-11-29T14:30:00+00:00",
-   "sent_at": "2026-11-29T14:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HYNSTbaWYAAymm6.jpg"
   },
   {
    "id": "2127047217026392307",
@@ -65,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2058641541611040768/eo77umox_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 1,
+   "like_count": 6,
    "image": ""
   },
   {
@@ -106,8 +120,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 7,
-   "repost_count": 524,
-   "like_count": 14453,
+   "repost_count": 534,
+   "like_count": 14693,
    "image": "https://pbs.twimg.com/media/HYQV06DXoAAtQ9w.jpg"
   },
   {
@@ -121,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 3,
    "repost_count": 66,
-   "like_count": 755,
+   "like_count": 766,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2074241256968929280/img/gQdF5shmtyKM_bSK.jpg"
   },
   {
@@ -135,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 10,
-   "like_count": 312,
+   "like_count": 314,
    "image": "https://pbs.twimg.com/media/HYQLk62WMAAtGlC.jpg"
   }
  ]
