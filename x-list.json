@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T13:21:40+00:00",
+ "updated_at": "2026-11-29T13:36:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2127032330871353784",
+   "text": "S1 E9 'Boca' | 535 of 688",
+   "url": "https://x.com/SopranosOrder/status/2127032330871353784",
+   "created_at": "2026-11-29T13:30:00+00:00",
+   "sent_at": "2026-11-29T13:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HYNSAcXXwAAVlt4.jpg"
+  },
+  {
    "id": "2127028554093469875",
    "text": "S1 E9 'Boca' | 534 of 688",
    "url": "https://x.com/SopranosOrder/status/2127028554093469875",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": "https://pbs.twimg.com/media/HYNR9hUXcAAFaP5.jpg"
-  },
-  {
-   "id": "2127024782491459853",
-   "text": "S1 E9 'Boca' | 533 of 688",
-   "url": "https://x.com/SopranosOrder/status/2127024782491459853",
-   "created_at": "2026-11-29T13:00:01+00:00",
-   "sent_at": "2026-11-29T13:00:01+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HYNR6qhWgAAWvl4.jpg"
   },
   {
    "id": "2126855600755675297",
@@ -78,8 +78,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 7,
-   "repost_count": 480,
-   "like_count": 13220,
+   "repost_count": 489,
+   "like_count": 13417,
    "image": "https://pbs.twimg.com/media/HYQV06DXoAAtQ9w.jpg"
   },
   {
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 3,
    "repost_count": 63,
-   "like_count": 708,
+   "like_count": 714,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2074241256968929280/img/gQdF5shmtyKM_bSK.jpg"
   },
   {
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 10,
-   "like_count": 288,
+   "like_count": 291,
    "image": "https://pbs.twimg.com/media/HYQLk62WMAAtGlC.jpg"
   },
   {
