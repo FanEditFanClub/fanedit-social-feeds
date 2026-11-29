@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T13:51:40+00:00",
+ "updated_at": "2026-11-29T14:06:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2127039888667111521",
+   "text": "S1 E9 'Boca' | 537 of 688",
+   "url": "https://x.com/SopranosOrder/status/2127039888667111521",
+   "created_at": "2026-11-29T14:00:02+00:00",
+   "sent_at": "2026-11-29T14:00:02+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HYNSNOhWEAAzAZ2.jpg"
+  },
+  {
    "id": "2127036355528331264",
    "text": "S1 E9 'Boca' | 536 of 688",
    "url": "https://x.com/SopranosOrder/status/2127036355528331264",
@@ -23,22 +37,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": "https://pbs.twimg.com/media/HYNSJQuWwAA5LDN.jpg"
-  },
-  {
-   "id": "2127032330871353784",
-   "text": "S1 E9 'Boca' | 535 of 688",
-   "url": "https://x.com/SopranosOrder/status/2127032330871353784",
-   "created_at": "2026-11-29T13:30:00+00:00",
-   "sent_at": "2026-11-29T13:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HYNSAcXXwAAVlt4.jpg"
   },
   {
    "id": "2126855600755675297",
@@ -78,8 +78,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 7,
-   "repost_count": 496,
-   "like_count": 13640,
+   "repost_count": 499,
+   "like_count": 13828,
    "image": "https://pbs.twimg.com/media/HYQV06DXoAAtQ9w.jpg"
   },
   {
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 3,
    "repost_count": 64,
-   "like_count": 717,
+   "like_count": 731,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2074241256968929280/img/gQdF5shmtyKM_bSK.jpg"
   },
   {
@@ -107,22 +107,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 10,
-   "like_count": 296,
+   "like_count": 301,
    "image": "https://pbs.twimg.com/media/HYQLk62WMAAtGlC.jpg"
-  },
-  {
-   "id": "2126807354389803092",
-   "text": "Lost sequel idea: 5 years after Superman III, Superman discovers the computer wasn\u2019t destroyed. A tiny fragment escaped into space, infiltrated a satellite & spent years absorbing alien tech. Now it has returned as Brainiac & it remembers the Man of Steel who tried to destroy it.",
-   "url": "https://x.com/StebobM/status/2126807354389803092",
-   "created_at": "2026-11-28T22:36:02+00:00",
-   "sent_at": "2026-11-28T22:36:02+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 6,
-   "image": "https://pbs.twimg.com/media/HYPwA8nXMAApwHj.jpg"
   }
  ]
 }
