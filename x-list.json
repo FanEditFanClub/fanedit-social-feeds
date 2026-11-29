@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T16:51:40+00:00",
+ "updated_at": "2026-11-29T17:06:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2127085181526044751",
+   "text": "S1 E9 'Boca' | 549 of 688",
+   "url": "https://x.com/SopranosOrder/status/2127085181526044751",
+   "created_at": "2026-11-29T17:00:01+00:00",
+   "sent_at": "2026-11-29T17:00:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 9,
+   "image": "https://pbs.twimg.com/media/HYNS8wSXMAAkD2B.jpg"
+  },
+  {
    "id": "2127081402168492037",
    "text": "S1 E9 'Boca' | 548 of 688",
    "url": "https://x.com/SopranosOrder/status/2127081402168492037",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 5,
    "image": "https://pbs.twimg.com/media/HYNS4QsWEAEpSDD.jpg"
   },
   {
@@ -35,24 +49,10 @@
    "author_name": "Tom Mason",
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/1966880660280254464/YsCpMDmr_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 5,
+   "reply_count": 1,
+   "repost_count": 2,
+   "like_count": 11,
    "image": ""
-  },
-  {
-   "id": "2127077630352687318",
-   "text": "S1 E9 'Boca' | 547 of 688",
-   "url": "https://x.com/SopranosOrder/status/2127077630352687318",
-   "created_at": "2026-11-29T16:30:00+00:00",
-   "sent_at": "2026-11-29T16:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 5,
-   "image": "https://pbs.twimg.com/media/HYNSxMIXoAAfeQW.jpg"
   },
   {
    "id": "2127063981659460045",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 2,
    "repost_count": 3,
-   "like_count": 42,
+   "like_count": 65,
    "image": ""
   },
   {
@@ -107,22 +107,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 3,
    "repost_count": 2,
-   "like_count": 56,
+   "like_count": 57,
    "image": "https://pbs.twimg.com/media/HYQb5XbWEAAFfgJ.jpg"
-  },
-  {
-   "id": "2126849784749142140",
-   "text": "NC-17 Live Right Now - https://www.twitch.tv/ncseventeenscannersinc",
-   "url": "https://x.com/NCseventeen/status/2126849784749142140",
-   "created_at": "2026-11-29T01:24:38+00:00",
-   "sent_at": "2026-11-29T01:24:38+00:00",
-   "author_name": "Peter Ncseventeen (Scanners Inc)",
-   "author_handle": "NCseventeen",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": ""
   }
  ]
 }
