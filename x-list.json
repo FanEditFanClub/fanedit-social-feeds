@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T19:21:39+00:00",
+ "updated_at": "2026-11-29T19:36:39+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2127122925845454911",
+   "text": "S1 E9 'Boca' | 559 of 688",
+   "url": "https://x.com/SopranosOrder/status/2127122925845454911",
+   "created_at": "2026-11-29T19:30:00+00:00",
+   "sent_at": "2026-11-29T19:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HYNTkXnXcAAMvnR.jpg"
+  },
+  {
    "id": "2127119402646843642",
    "text": "S1 E9 'Boca' | 558 of 688",
    "url": "https://x.com/SopranosOrder/status/2127119402646843642",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 4,
+   "like_count": 8,
    "image": "https://pbs.twimg.com/media/HYNThDVWIAA_8hu.jpg"
   },
   {
@@ -35,9 +49,9 @@
    "author_name": "mellie",
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 0,
-   "like_count": 20,
+   "reply_count": 2,
+   "repost_count": 1,
+   "like_count": 46,
    "image": "https://pbs.twimg.com/media/HYULkr9XkAAUv27.jpg"
   },
   {
@@ -55,20 +69,6 @@
    "image": ""
   },
   {
-   "id": "2127115382771286393",
-   "text": "S1 E9 'Boca' | 557 of 688",
-   "url": "https://x.com/SopranosOrder/status/2127115382771286393",
-   "created_at": "2026-11-29T19:00:01+00:00",
-   "sent_at": "2026-11-29T19:00:01+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HYNTd0lWQAArMIx.jpg"
-  },
-  {
    "id": "2127079910170661167",
    "text": "Next weekend I'll be taking part in a 10-mile Bond-themed trek through London in aid of UNICEF\n\nHoping to raise at least \u00a3100 - so if you enjoy my nonsense Bond posts, I'd greatly appreciate anything you can give!\n\nhttps://www.justgiving.com/page/tom-mason-007",
    "url": "https://x.com/tomsmason91/status/2127079910170661167",
@@ -78,8 +78,8 @@
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/1966880660280254464/YsCpMDmr_normal.jpg",
    "reply_count": 1,
-   "repost_count": 4,
-   "like_count": 24,
+   "repost_count": 5,
+   "like_count": 25,
    "image": ""
   },
   {
@@ -91,9 +91,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 15,
-   "repost_count": 11,
-   "like_count": 273,
+   "reply_count": 16,
+   "repost_count": 12,
+   "like_count": 312,
    "image": ""
   },
   {
