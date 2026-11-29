@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T19:06:41+00:00",
+ "updated_at": "2026-11-29T19:21:39+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,48 @@
  },
  "posts": [
   {
+   "id": "2127119402646843642",
+   "text": "S1 E9 'Boca' | 558 of 688",
+   "url": "https://x.com/SopranosOrder/status/2127119402646843642",
+   "created_at": "2026-11-29T19:16:00+00:00",
+   "sent_at": "2026-11-29T19:16:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 4,
+   "image": "https://pbs.twimg.com/media/HYNThDVWIAA_8hu.jpg"
+  },
+  {
+   "id": "2127119128498761800",
+   "text": "people seem to really love the concept of me being autistic",
+   "url": "https://x.com/uhbucky/status/2127119128498761800",
+   "created_at": "2026-11-29T19:14:54+00:00",
+   "sent_at": "2026-11-29T19:14:54+00:00",
+   "author_name": "mellie",
+   "author_handle": "uhbucky",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
+   "reply_count": 1,
+   "repost_count": 0,
+   "like_count": 20,
+   "image": "https://pbs.twimg.com/media/HYULkr9XkAAUv27.jpg"
+  },
+  {
+   "id": "2127117765056356801",
+   "text": "Reason #671 why I\u2019m not watching football anymore, too much blatant shit like this",
+   "url": "https://x.com/StebobM/status/2127117765056356801",
+   "created_at": "2026-11-29T19:09:29+00:00",
+   "sent_at": "2026-11-29T19:09:29+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2127115382771286393",
    "text": "S1 E9 'Boca' | 557 of 688",
    "url": "https://x.com/SopranosOrder/status/2127115382771286393",
@@ -23,22 +65,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HYNTd0lWQAArMIx.jpg"
-  },
-  {
-   "id": "2127111601086149066",
-   "text": "S1 E9 'Boca' | 556 of 688",
-   "url": "https://x.com/SopranosOrder/status/2127111601086149066",
-   "created_at": "2026-11-29T18:45:00+00:00",
-   "sent_at": "2026-11-29T18:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
    "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HYNTZ0iXAAAYlrk.jpg"
+   "image": "https://pbs.twimg.com/media/HYNTd0lWQAArMIx.jpg"
   },
   {
    "id": "2127079910170661167",
@@ -63,9 +91,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 14,
+   "reply_count": 15,
    "repost_count": 11,
-   "like_count": 248,
+   "like_count": 273,
    "image": ""
   },
   {
@@ -93,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2058641541611040768/eo77umox_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 8,
+   "like_count": 9,
    "image": ""
   }
  ]
