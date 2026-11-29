@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T18:36:41+00:00",
+ "updated_at": "2026-11-29T18:51:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2127111601086149066",
+   "text": "S1 E9 'Boca' | 556 of 688",
+   "url": "https://x.com/SopranosOrder/status/2127111601086149066",
+   "created_at": "2026-11-29T18:45:00+00:00",
+   "sent_at": "2026-11-29T18:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HYNTZ0iXAAAYlrk.jpg"
+  },
+  {
    "id": "2127107827324035392",
    "text": "S1 E9 'Boca' | 555 of 688",
    "url": "https://x.com/SopranosOrder/status/2127107827324035392",
@@ -23,22 +37,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HYNTW0DW4AAGUAF.jpg"
-  },
-  {
-   "id": "2127104051376537980",
-   "text": "S1 E9 'Boca' | 554 of 688",
-   "url": "https://x.com/SopranosOrder/status/2127104051376537980",
-   "created_at": "2026-11-29T18:15:00+00:00",
-   "sent_at": "2026-11-29T18:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 2,
-   "like_count": 8,
-   "image": "https://pbs.twimg.com/media/HYNTTxwWcAAahS1.jpg"
   },
   {
    "id": "2127079910170661167",
@@ -63,9 +63,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 9,
-   "repost_count": 7,
-   "like_count": 194,
+   "reply_count": 13,
+   "repost_count": 10,
+   "like_count": 220,
    "image": ""
   },
   {
