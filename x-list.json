@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T01:06:39+00:00",
+ "updated_at": "2026-11-29T01:21:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2126848926439629079",
+   "text": "just got called gay and autistic",
+   "url": "https://x.com/uhbucky/status/2126848926439629079",
+   "created_at": "2026-11-29T01:21:13+00:00",
+   "sent_at": "2026-11-29T01:21:13+00:00",
+   "author_name": "mellie",
+   "author_handle": "uhbucky",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HYQV06DXoAAtQ9w.jpg"
+  },
+  {
+   "id": "2126847360408179070",
+   "text": "S1 E9 'Boca' | 486 of 688",
+   "url": "https://x.com/SopranosOrder/status/2126847360408179070",
+   "created_at": "2026-11-29T01:15:00+00:00",
+   "sent_at": "2026-11-29T01:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HYNPL8PW8AAsQ9k.jpg"
+  },
+  {
    "id": "2126844133566296341",
    "text": "happy birthday to one of my favorite scenes in the entire show. the intimacy in this scene is unmatched",
    "url": "https://x.com/uhbucky/status/2126844133566296341",
@@ -22,8 +50,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
-   "repost_count": 0,
-   "like_count": 25,
+   "repost_count": 1,
+   "like_count": 61,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2074241256968929280/img/gQdF5shmtyKM_bSK.jpg"
   },
   {
@@ -41,20 +69,6 @@
    "image": "https://pbs.twimg.com/media/HYNPJLVW0AAhe3J.jpg"
   },
   {
-   "id": "2126839810333549010",
-   "text": "S1 E9 'Boca' | 484 of 688",
-   "url": "https://x.com/SopranosOrder/status/2126839810333549010",
-   "created_at": "2026-11-29T00:45:00+00:00",
-   "sent_at": "2026-11-29T00:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HYNPFFWXkAAIud1.jpg"
-  },
-  {
    "id": "2126837656294162770",
    "text": "Oh, you fool",
    "url": "https://x.com/TheManlet_King/status/2126837656294162770",
@@ -65,22 +79,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 2,
-   "like_count": 43,
+   "like_count": 59,
    "image": "https://pbs.twimg.com/media/HYQLk62WMAAtGlC.jpg"
-  },
-  {
-   "id": "2126815187374325984",
-   "text": "they were zero days old here",
-   "url": "https://x.com/uhbucky/status/2126815187374325984",
-   "created_at": "2026-11-28T23:07:09+00:00",
-   "sent_at": "2026-11-28T23:07:09+00:00",
-   "author_name": "mellie",
-   "author_handle": "uhbucky",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 102,
-   "like_count": 1051,
-   "image": "https://pbs.twimg.com/media/HYP3I-_XUAAYmpf.jpg"
   },
   {
    "id": "2126807354389803092",
@@ -120,8 +120,8 @@
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/1966880660280254464/YsCpMDmr_normal.jpg",
    "reply_count": 31,
-   "repost_count": 78,
-   "like_count": 1259,
+   "repost_count": 80,
+   "like_count": 1270,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2126700235858526208/img/rYbNAsX0YHJ9mXuI.jpg"
   },
   {
@@ -135,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 8,
-   "like_count": 183,
+   "like_count": 185,
    "image": "https://pbs.twimg.com/media/HYOe5ffWsAA2hr7.jpg"
   }
  ]
