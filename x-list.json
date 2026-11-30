@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T22:21:40+00:00",
+ "updated_at": "2026-11-30T22:36:49+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2127530618343071892",
+   "text": "S1 E9 'Boca' | 667 of 688",
+   "url": "https://x.com/SopranosOrder/status/2127530618343071892",
+   "created_at": "2026-11-30T22:30:01+00:00",
+   "sent_at": "2026-11-30T22:30:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HYTpCOvWAAAxwB_.jpg"
+  },
+  {
    "id": "2127526837958140080",
    "text": "S1 E9 'Boca' | 666 of 688",
    "url": "https://x.com/SopranosOrder/status/2127526837958140080",
@@ -22,23 +36,9 @@
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 3,
+   "repost_count": 2,
+   "like_count": 6,
    "image": "https://pbs.twimg.com/media/HYTo_QUWUAE2ihN.jpg"
-  },
-  {
-   "id": "2127523314860167439",
-   "text": "S1 E9 'Boca' | 665 of 688",
-   "url": "https://x.com/SopranosOrder/status/2127523314860167439",
-   "created_at": "2026-11-30T22:01:00+00:00",
-   "sent_at": "2026-11-30T22:01:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HYTo8K8XkAAq6ON.jpg"
   },
   {
    "id": "2127518073863491646",
@@ -50,8 +50,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 2,
-   "repost_count": 2,
-   "like_count": 69,
+   "repost_count": 5,
+   "like_count": 95,
    "image": "https://pbs.twimg.com/media/HYZ2aeDXIAAVK5c.jpg"
   },
   {
@@ -63,7 +63,7 @@
    "author_name": "Man of Stevenmas \ud83c\udf84",
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 3,
+   "reply_count": 4,
    "repost_count": 1,
    "like_count": 6,
    "image": ""
