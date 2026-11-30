@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T09:51:40+00:00",
+ "updated_at": "2026-11-30T10:06:50+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2127341886612361693",
+   "text": "S1 E9 'Boca' | 617 of 688",
+   "url": "https://x.com/SopranosOrder/status/2127341886612361693",
+   "created_at": "2026-11-30T10:00:04+00:00",
+   "sent_at": "2026-11-30T10:00:04+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HYTmXL4WMAEXNsW.jpg"
+  },
+  {
    "id": "2127338094424731848",
    "text": "S1 E9 'Boca' | 616 of 688",
    "url": "https://x.com/SopranosOrder/status/2127338094424731848",
@@ -22,23 +36,9 @@
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
+   "repost_count": 1,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HYTmTjUWMAEv2A6.jpg"
-  },
-  {
-   "id": "2127334570844643831",
-   "text": "S1 E9 'Boca' | 615 of 688",
-   "url": "https://x.com/SopranosOrder/status/2127334570844643831",
-   "created_at": "2026-11-30T09:31:00+00:00",
-   "sent_at": "2026-11-30T09:31:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HYTmQLSW8AA6dhC.jpg"
   },
   {
    "id": "2127182800155558183",
