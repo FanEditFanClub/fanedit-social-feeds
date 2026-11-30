@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T10:21:41+00:00",
+ "updated_at": "2026-11-30T10:36:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2127349424636526952",
+   "text": "S1 E9 'Boca' | 619 of 688",
+   "url": "https://x.com/SopranosOrder/status/2127349424636526952",
+   "created_at": "2026-11-30T10:30:01+00:00",
+   "sent_at": "2026-11-30T10:30:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HYTmc_lXMAAXMSv.jpg"
+  },
+  {
    "id": "2127346910721679367",
    "text": "The DCAU version of Hawkgirl isn\u2019t Kendra Saunders",
    "url": "https://x.com/StebobM/status/2127346910721679367",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 2,
    "image": ""
   },
   {
@@ -41,20 +55,6 @@
    "image": "https://pbs.twimg.com/media/HYTmaMUWQAAd5yb.jpg"
   },
   {
-   "id": "2127341886612361693",
-   "text": "S1 E9 'Boca' | 617 of 688",
-   "url": "https://x.com/SopranosOrder/status/2127341886612361693",
-   "created_at": "2026-11-30T10:00:04+00:00",
-   "sent_at": "2026-11-30T10:00:04+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HYTmXL4WMAEXNsW.jpg"
-  },
-  {
    "id": "2127182800155558183",
    "text": "After all these years, the million times THAT question was asked, we finally know it was a bun in the oven.",
    "url": "https://x.com/TheManlet_King/status/2127182800155558183",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 53,
+   "like_count": 54,
    "image": ""
   }
  ]
