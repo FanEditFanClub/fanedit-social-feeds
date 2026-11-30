@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T21:06:45+00:00",
+ "updated_at": "2026-11-30T21:21:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2127511738119582055",
+   "text": "S1 E9 'Boca' | 662 of 688",
+   "url": "https://x.com/SopranosOrder/status/2127511738119582055",
+   "created_at": "2026-11-30T21:15:00+00:00",
+   "sent_at": "2026-11-30T21:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 4,
+   "image": "https://pbs.twimg.com/media/HYToxlAXgAArlMD.jpg"
+  },
+  {
+   "id": "2127511353036284230",
+   "text": "Think that\u2019s the smartest play at this point. I think if this is the case then they need to communicate it early so people aren\u2019t going into #ManOfTomorrow questioning whether these characters have a future",
+   "url": "https://x.com/StebobM/status/2127511353036284230",
+   "created_at": "2026-11-30T21:13:28+00:00",
+   "sent_at": "2026-11-30T21:13:28+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2127507968610459701",
    "text": "S1 E9 'Boca' | 661 of 688",
    "url": "https://x.com/SopranosOrder/status/2127507968610459701",
@@ -21,24 +49,10 @@
    "author_name": "Every Moment of The Sopranos in Order",
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 1,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/media/HYTouinXAAAFJh7.jpg"
-  },
-  {
-   "id": "2127504188477424090",
-   "text": "S1 E9 'Boca' | 660 of 688",
-   "url": "https://x.com/SopranosOrder/status/2127504188477424090",
-   "created_at": "2026-11-30T20:45:00+00:00",
-   "sent_at": "2026-11-30T20:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 5,
-   "image": "https://pbs.twimg.com/media/HYToqpYWgAA_j8b.jpg"
   },
   {
    "id": "2127496126345654514",
@@ -51,21 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 1,
    "repost_count": 1,
-   "like_count": 3,
-   "image": ""
-  },
-  {
-   "id": "2127471190004445504",
-   "text": "Henry looks great but this looks like some Power Rangers level thing lol I\u2019m not familiar with Voltron tbh so I\u2019m not the target audience",
-   "url": "https://x.com/StebobM/status/2127471190004445504",
-   "created_at": "2026-11-30T18:33:52+00:00",
-   "sent_at": "2026-11-30T18:33:52+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 2,
-   "repost_count": 0,
-   "like_count": 6,
+   "like_count": 4,
    "image": ""
   },
   {
