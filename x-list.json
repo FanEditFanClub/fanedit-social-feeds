@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T05:36:40+00:00",
+ "updated_at": "2026-12-01T05:51:47+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2127640083612225888",
+   "text": "S1 E10 'A Hit Is a Hit' | 8 of 616",
+   "url": "https://x.com/SopranosOrder/status/2127640083612225888",
+   "created_at": "2026-12-01T05:45:00+00:00",
+   "sent_at": "2026-12-01T05:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HYaJZRbWUAAU6d7.jpg"
+  },
+  {
    "id": "2127636311272018169",
    "text": "S1 E10 'A Hit Is a Hit' | 7 of 616",
    "url": "https://x.com/SopranosOrder/status/2127636311272018169",
@@ -22,23 +36,9 @@
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HYaJV6fWAAAxr3k.jpg"
-  },
-  {
-   "id": "2127632533789753768",
-   "text": "S1 E10 'A Hit Is a Hit' | 6 of 616",
-   "url": "https://x.com/SopranosOrder/status/2127632533789753768",
-   "created_at": "2026-12-01T05:15:00+00:00",
-   "sent_at": "2026-12-01T05:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
+   "repost_count": 1,
    "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HYaJTaYWkAAFhNu.jpg"
+   "image": "https://pbs.twimg.com/media/HYaJV6fWAAAxr3k.jpg"
   },
   {
    "id": "2127584989336264967",
@@ -92,8 +92,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 8,
-   "repost_count": 53,
-   "like_count": 1512,
+   "repost_count": 61,
+   "like_count": 1652,
    "image": "https://pbs.twimg.com/media/HYZ2aeDXIAAVK5c.jpg"
   },
   {
