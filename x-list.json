@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T17:51:40+00:00",
+ "updated_at": "2026-12-01T18:06:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2127825060077384165",
+   "text": "S1 E10 'A Hit Is a Hit' | 57 of 616",
+   "url": "https://x.com/SopranosOrder/status/2127825060077384165",
+   "created_at": "2026-12-01T18:00:02+00:00",
+   "sent_at": "2026-12-01T18:00:02+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 3,
+   "image": "https://pbs.twimg.com/media/HYaL1PjWQAAU6le.jpg"
+  },
+  {
    "id": "2127821277545021570",
    "text": "S1 E10 'A Hit Is a Hit' | 56 of 616",
    "url": "https://x.com/SopranosOrder/status/2127821277545021570",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 3,
+   "like_count": 5,
    "image": "https://pbs.twimg.com/media/HYaLwskWsAE0cAU.jpg"
   },
   {
@@ -37,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": "https://pbs.twimg.com/media/HYeJDzBXYAAVaJK.jpg"
-  },
-  {
-   "id": "2127817503699357774",
-   "text": "S1 E10 'A Hit Is a Hit' | 55 of 616",
-   "url": "https://x.com/SopranosOrder/status/2127817503699357774",
-   "created_at": "2026-12-01T17:30:00+00:00",
-   "sent_at": "2026-12-01T17:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HYaLtcUXkAA0z9_.jpg"
   },
   {
    "id": "2127808637200683062",
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 7,
-   "like_count": 78,
+   "like_count": 83,
    "image": "https://pbs.twimg.com/media/HYduUqQWIAA_15I.jpg"
   },
   {
@@ -121,21 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 11,
-   "like_count": 243,
-   "image": ""
-  },
-  {
-   "id": "2127584989336264967",
-   "text": "\u00a1Gracias a @UniverdubsMD por formar parte de este proyecto! Es un gusto poder trabajar juntos. \u00a1Vamos con todo! #The2019Cut",
-   "url": "https://x.com/The2019Cut/status/2127584989336264967",
-   "created_at": "2026-12-01T02:06:04+00:00",
-   "sent_at": "2026-12-01T02:06:04+00:00",
-   "author_name": "Sonic The Hedgehog: The 2019 Cut",
-   "author_handle": "The2019Cut",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2119775894478680064/id7IFFp4_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 3,
-   "like_count": 19,
+   "like_count": 247,
    "image": ""
   }
  ]
