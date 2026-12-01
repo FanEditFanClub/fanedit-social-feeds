@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T16:51:49+00:00",
+ "updated_at": "2026-12-01T17:06:43+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2127809953398206865",
+   "text": "S1 E10 'A Hit Is a Hit' | 53 of 616",
+   "url": "https://x.com/SopranosOrder/status/2127809953398206865",
+   "created_at": "2026-12-01T17:00:00+00:00",
+   "sent_at": "2026-12-01T17:00:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HYaLnXhWAAAaP-L.jpg"
+  },
+  {
+   "id": "2127808637200683062",
+   "text": "Nooooo! RIP Michael \ud83d\ude14",
+   "url": "https://x.com/StebobM/status/2127808637200683062",
+   "created_at": "2026-12-01T16:54:46+00:00",
+   "sent_at": "2026-12-01T16:54:46+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2127807485792669963",
    "text": "DC won\u2019t work while the fanbase is fractured. While you need the general audience for numbers it\u2019s the fans who get the GA excited for this stuff. That\u2019s why all the below has to happen imo for DC to flourish",
    "url": "https://x.com/StebobM/status/2127807485792669963",
@@ -23,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 3,
    "image": ""
   },
   {
@@ -39,20 +67,6 @@
    "repost_count": 0,
    "like_count": 1,
    "image": "https://pbs.twimg.com/media/HYaLjjDWwAAkZbq.jpg"
-  },
-  {
-   "id": "2127802403130847431",
-   "text": "S1 E10 'A Hit Is a Hit' | 51 of 616",
-   "url": "https://x.com/SopranosOrder/status/2127802403130847431",
-   "created_at": "2026-12-01T16:30:00+00:00",
-   "sent_at": "2026-12-01T16:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HYaLgY7WEAI4XbK.jpg"
   },
   {
    "id": "2127799320757833950",
@@ -78,8 +92,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
-   "repost_count": 3,
-   "like_count": 42,
+   "repost_count": 4,
+   "like_count": 49,
    "image": "https://pbs.twimg.com/media/HYduUqQWIAA_15I.jpg"
   },
   {
@@ -97,20 +111,6 @@
    "image": ""
   },
   {
-   "id": "2127775857393484123",
-   "text": "This is one of the problems with #RestoreTheSnyderVerse. There\u2019s too many variables of what it means to people.\n\nI genuinely think the Batfleck movie is off the table.\n\nAyer Cut and a legacy sequel to ZSJL are the best bet imo",
-   "url": "https://x.com/StebobM/status/2127775857393484123",
-   "created_at": "2026-12-01T14:44:31+00:00",
-   "sent_at": "2026-12-01T14:44:31+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": ""
-  },
-  {
    "id": "2127743511755653401",
    "text": "\"Why am I so tired all the time\" mf's when they refuse to get a sleeping cap, teddy, and a glass if milk immediately before bed.",
    "url": "https://x.com/TheManlet_King/status/2127743511755653401",
@@ -121,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 9,
-   "like_count": 198,
+   "like_count": 210,
    "image": ""
   },
   {
