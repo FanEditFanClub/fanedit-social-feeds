@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T09:06:42+00:00",
+ "updated_at": "2026-12-01T09:21:42+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2127692932648226910",
+   "text": "S1 E10 'A Hit Is a Hit' | 22 of 616",
+   "url": "https://x.com/SopranosOrder/status/2127692932648226910",
+   "created_at": "2026-12-01T09:15:00+00:00",
+   "sent_at": "2026-12-01T09:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HYaKIKhW0AEo5SA.jpg"
+  },
+  {
    "id": "2127689162614513807",
    "text": "S1 E10 'A Hit Is a Hit' | 21 of 616",
    "url": "https://x.com/SopranosOrder/status/2127689162614513807",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": "https://pbs.twimg.com/media/HYaKFOsXkAAS7DK.jpg"
   },
   {
@@ -41,20 +55,6 @@
    "image": ""
   },
   {
-   "id": "2127685382787494389",
-   "text": "S1 E10 'A Hit Is a Hit' | 20 of 616",
-   "url": "https://x.com/SopranosOrder/status/2127685382787494389",
-   "created_at": "2026-12-01T08:45:00+00:00",
-   "sent_at": "2026-12-01T08:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HYaKBbnXcAEzdKi.jpg"
-  },
-  {
    "id": "2127656725188632578",
    "text": "Feel like I need to clarify I am not saying this is what\u2019s happening I\u2019m saying I think this is the smartest play. I don\u2019t think a reboot is gonna work & I also don\u2019t think this happening means #RestoreTheSnyderVerse can\u2019t happen aswell. Skydance needs to blow the DC gates open",
    "url": "https://x.com/StebobM/status/2127656725188632578",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 2,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HYb0hA2XAAAIhVQ.jpg"
   },
   {
@@ -120,8 +120,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 8,
-   "repost_count": 98,
-   "like_count": 2483,
+   "repost_count": 99,
+   "like_count": 2522,
    "image": "https://pbs.twimg.com/media/HYZ2aeDXIAAVK5c.jpg"
   }
  ]
