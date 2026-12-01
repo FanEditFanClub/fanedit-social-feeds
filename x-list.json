@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T18:21:41+00:00",
+ "updated_at": "2026-12-01T18:36:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2127832602073772258",
+   "text": "S1 E10 'A Hit Is a Hit' | 59 of 616",
+   "url": "https://x.com/SopranosOrder/status/2127832602073772258",
+   "created_at": "2026-12-01T18:30:00+00:00",
+   "sent_at": "2026-12-01T18:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HYaL6rIWcAAAxak.jpg"
+  },
+  {
+   "id": "2127831776873660452",
+   "text": "Another sensitive young man taken before his time. RIP legend.",
+   "url": "https://x.com/TheManlet_King/status/2127831776873660452",
+   "created_at": "2026-12-01T18:26:43+00:00",
+   "sent_at": "2026-12-01T18:26:43+00:00",
+   "author_name": "Manlet King \u2629",
+   "author_handle": "TheManlet_King",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
+   "reply_count": 2,
+   "repost_count": 10,
+   "like_count": 71,
+   "image": "https://pbs.twimg.com/media/HYeTtwTWEAER7l6.jpg"
+  },
+  {
    "id": "2127828827988791349",
    "text": "S1 E10 'A Hit Is a Hit' | 58 of 616",
    "url": "https://x.com/SopranosOrder/status/2127828827988791349",
@@ -22,23 +50,9 @@
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HYaL3tSWoAAKyeo.jpg"
-  },
-  {
-   "id": "2127825060077384165",
-   "text": "S1 E10 'A Hit Is a Hit' | 57 of 616",
-   "url": "https://x.com/SopranosOrder/status/2127825060077384165",
-   "created_at": "2026-12-01T18:00:02+00:00",
-   "sent_at": "2026-12-01T18:00:02+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
    "repost_count": 1,
-   "like_count": 8,
-   "image": "https://pbs.twimg.com/media/HYaL1PjWQAAU6le.jpg"
+   "like_count": 5,
+   "image": "https://pbs.twimg.com/media/HYaL3tSWoAAKyeo.jpg"
   },
   {
    "id": "2127820052862730240",
@@ -93,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 7,
-   "like_count": 88,
+   "like_count": 92,
    "image": "https://pbs.twimg.com/media/HYduUqQWIAA_15I.jpg"
   },
   {
@@ -108,20 +122,6 @@
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 0,
-   "image": ""
-  },
-  {
-   "id": "2127743511755653401",
-   "text": "\"Why am I so tired all the time\" mf's when they refuse to get a sleeping cap, teddy, and a glass if milk immediately before bed.",
-   "url": "https://x.com/TheManlet_King/status/2127743511755653401",
-   "created_at": "2026-12-01T12:35:59+00:00",
-   "sent_at": "2026-12-01T12:35:59+00:00",
-   "author_name": "Manlet King \u2629",
-   "author_handle": "TheManlet_King",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 12,
-   "like_count": 251,
    "image": ""
   }
  ]
