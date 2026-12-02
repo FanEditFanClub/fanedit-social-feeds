@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T21:36:45+00:00",
+ "updated_at": "2026-12-02T21:51:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2128244315000311863",
+   "text": "S1 E10 'A Hit Is a Hit' | 168 of 616",
+   "url": "https://x.com/SopranosOrder/status/2128244315000311863",
+   "created_at": "2026-12-02T21:46:00+00:00",
+   "sent_at": "2026-12-02T21:46:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HYeAN6pXYAAEp3_.jpg"
+  },
+  {
    "id": "2128240292738342989",
    "text": "S1 E10 'A Hit Is a Hit' | 167 of 616",
    "url": "https://x.com/SopranosOrder/status/2128240292738342989",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HYeAKoDXwAABv70.jpg"
   },
   {
@@ -37,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 2,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HYkE4V5W4AATV7o.jpg"
-  },
-  {
-   "id": "2128236513616122124",
-   "text": "S1 E10 'A Hit Is a Hit' | 166 of 616",
-   "url": "https://x.com/SopranosOrder/status/2128236513616122124",
-   "created_at": "2026-12-02T21:15:00+00:00",
-   "sent_at": "2026-12-02T21:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HYeAHWDXcAAGlZV.jpg"
   },
   {
    "id": "2128225132321849641",
@@ -63,9 +63,9 @@
    "author_name": "Man of Stevenmas \ud83c\udf84",
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 2,
+   "reply_count": 3,
    "repost_count": 0,
-   "like_count": 4,
+   "like_count": 6,
    "image": ""
   },
   {
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1966880660280254464/YsCpMDmr_normal.jpg",
    "reply_count": 0,
    "repost_count": 5,
-   "like_count": 57,
+   "like_count": 63,
    "image": ""
   },
   {
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
    "repost_count": 10,
-   "like_count": 203,
+   "like_count": 207,
    "image": "https://pbs.twimg.com/media/HYjNY-VWoAAMK9f.jpg"
   },
   {
