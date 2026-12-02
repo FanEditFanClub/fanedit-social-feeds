@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T18:06:40+00:00",
+ "updated_at": "2026-12-02T18:21:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2128191215028019506",
+   "text": "S1 E10 'A Hit Is a Hit' | 154 of 616",
+   "url": "https://x.com/SopranosOrder/status/2128191215028019506",
+   "created_at": "2026-12-02T18:15:00+00:00",
+   "sent_at": "2026-12-02T18:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HYd_clDXcAA-lv9.jpg"
+  },
   {
    "id": "2128187451772658130",
    "text": "S1 E10 'A Hit Is a Hit' | 153 of 616",
@@ -36,23 +50,9 @@
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/1966880660280254464/YsCpMDmr_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
+   "repost_count": 1,
+   "like_count": 7,
    "image": ""
-  },
-  {
-   "id": "2128183917169496398",
-   "text": "S1 E10 'A Hit Is a Hit' | 152 of 616",
-   "url": "https://x.com/SopranosOrder/status/2128183917169496398",
-   "created_at": "2026-12-02T17:46:00+00:00",
-   "sent_at": "2026-12-02T17:46:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HYd_VsyWcAEDgbv.jpg"
   },
   {
    "id": "2128176656720531727",
@@ -64,8 +64,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
-   "repost_count": 7,
-   "like_count": 54,
+   "repost_count": 8,
+   "like_count": 63,
    "image": "https://pbs.twimg.com/media/HYjNY-VWoAAMK9f.jpg"
   },
   {
