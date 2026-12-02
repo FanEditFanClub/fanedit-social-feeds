@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T03:51:47+00:00",
+ "updated_at": "2026-12-02T04:06:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2127977309403787463",
+   "text": "LIVE: Star Wars: Force Arena - Dengar 2vs2 Shion(BrazilLegends) - 02 https://www.youtube.com/live/rA_3VXAeCTM?si=LPKQ8rzmaURe2IHG via @YouTube",
+   "url": "https://x.com/shion93Official/status/2127977309403787463",
+   "created_at": "2026-12-02T04:05:01+00:00",
+   "sent_at": "2026-12-02T04:05:01+00:00",
+   "author_name": "Shion",
+   "author_handle": "shion93Official",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1987868573885407232/tpDBd2fq_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": ""
+  },
+  {
+   "id": "2127976052949418215",
+   "text": "S1 E10 'A Hit Is a Hit' | 97 of 616",
+   "url": "https://x.com/SopranosOrder/status/2127976052949418215",
+   "created_at": "2026-12-02T04:00:01+00:00",
+   "sent_at": "2026-12-02T04:00:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 3,
+   "image": "https://pbs.twimg.com/media/HYd7x9OWYAAT2uY.jpg"
+  },
+  {
    "id": "2127972272770277609",
    "text": "S1 E10 'A Hit Is a Hit' | 96 of 616",
    "url": "https://x.com/SopranosOrder/status/2127972272770277609",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 3,
+   "like_count": 7,
    "image": "https://pbs.twimg.com/media/HYd7tqrXMAAsEDX.jpg"
-  },
-  {
-   "id": "2127968497485656196",
-   "text": "S1 E10 'A Hit Is a Hit' | 95 of 616",
-   "url": "https://x.com/SopranosOrder/status/2127968497485656196",
-   "created_at": "2026-12-02T03:30:00+00:00",
-   "sent_at": "2026-12-02T03:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 5,
-   "image": "https://pbs.twimg.com/media/HYd7q0lWwAETgD0.jpg"
   },
   {
    "id": "2127946930546225510",
@@ -51,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 6,
-   "like_count": 97,
+   "like_count": 112,
    "image": "https://pbs.twimg.com/media/HYf8dD6XoAAuxkd.jpg"
   },
   {
@@ -65,21 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1987868573885407232/tpDBd2fq_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 1,
-   "image": ""
-  },
-  {
-   "id": "2127912246592274602",
-   "text": "https://www.reddit.com/r/fanedits/s/8TJxAh6kep",
-   "url": "https://x.com/shion93Official/status/2127912246592274602",
-   "created_at": "2026-12-01T23:46:28+00:00",
-   "sent_at": "2026-12-01T23:46:28+00:00",
-   "author_name": "Shion",
-   "author_handle": "shion93Official",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1987868573885407232/tpDBd2fq_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 1,
+   "like_count": 2,
    "image": ""
   },
   {
