@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T03:36:46+00:00",
+ "updated_at": "2026-12-02T03:51:47+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2127972272770277609",
+   "text": "S1 E10 'A Hit Is a Hit' | 96 of 616",
+   "url": "https://x.com/SopranosOrder/status/2127972272770277609",
+   "created_at": "2026-12-02T03:45:00+00:00",
+   "sent_at": "2026-12-02T03:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 3,
+   "image": "https://pbs.twimg.com/media/HYd7tqrXMAAsEDX.jpg"
+  },
+  {
    "id": "2127968497485656196",
    "text": "S1 E10 'A Hit Is a Hit' | 95 of 616",
    "url": "https://x.com/SopranosOrder/status/2127968497485656196",
@@ -23,22 +37,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 3,
+   "like_count": 5,
    "image": "https://pbs.twimg.com/media/HYd7q0lWwAETgD0.jpg"
-  },
-  {
-   "id": "2127964723731910825",
-   "text": "S1 E10 'A Hit Is a Hit' | 94 of 616",
-   "url": "https://x.com/SopranosOrder/status/2127964723731910825",
-   "created_at": "2026-12-02T03:15:00+00:00",
-   "sent_at": "2026-12-02T03:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HYd7oErWUAAevlj.jpg"
   },
   {
    "id": "2127946930546225510",
@@ -51,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 6,
-   "like_count": 87,
+   "like_count": 97,
    "image": "https://pbs.twimg.com/media/HYf8dD6XoAAuxkd.jpg"
   },
   {
@@ -123,20 +123,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HYfNbj5XIAAQvfM.jpg"
-  },
-  {
-   "id": "2127856943570264094",
-   "text": "they\u2019re calling him the sub of all time",
-   "url": "https://x.com/uhbucky/status/2127856943570264094",
-   "created_at": "2026-12-01T20:06:43+00:00",
-   "sent_at": "2026-12-01T20:06:43+00:00",
-   "author_name": "mellie",
-   "author_handle": "uhbucky",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 33,
-   "like_count": 517,
-   "image": "https://pbs.twimg.com/tweet_video_thumb/HXSv3cDXAAAzE5Q.jpg"
   }
  ]
 }
