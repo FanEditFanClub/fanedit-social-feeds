@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T21:21:43+00:00",
+ "updated_at": "2026-12-02T21:36:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2128240292738342989",
+   "text": "S1 E10 'A Hit Is a Hit' | 167 of 616",
+   "url": "https://x.com/SopranosOrder/status/2128240292738342989",
+   "created_at": "2026-12-02T21:30:01+00:00",
+   "sent_at": "2026-12-02T21:30:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HYeAKoDXwAABv70.jpg"
+  },
   {
    "id": "2128237682438615490",
    "text": "I finished #SwampThing (2019), what a banger of a series. The sad thing is I\u2019d have watched it back in the day had it not been cancelled straight away. This show deserved more seasons. Derek Mears just continues to be awesome in everything he does. High recommend.",
@@ -41,20 +55,6 @@
    "image": "https://pbs.twimg.com/media/HYeAHWDXcAAGlZV.jpg"
   },
   {
-   "id": "2128232747437109255",
-   "text": "S1 E10 'A Hit Is a Hit' | 165 of 616",
-   "url": "https://x.com/SopranosOrder/status/2128232747437109255",
-   "created_at": "2026-12-02T21:00:02+00:00",
-   "sent_at": "2026-12-02T21:00:02+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 9,
-   "image": "https://pbs.twimg.com/media/HYeAE7RXwAAPoJ0.jpg"
-  },
-  {
    "id": "2128225132321849641",
    "text": "Don\u2019t know why anybody was expecting one. My guess is we won\u2019t hear anything official until next year.",
    "url": "https://x.com/StebobM/status/2128225132321849641",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 2,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 4,
    "image": ""
   },
   {
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1966880660280254464/YsCpMDmr_normal.jpg",
    "reply_count": 0,
    "repost_count": 5,
-   "like_count": 56,
+   "like_count": 57,
    "image": ""
   },
   {
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
    "repost_count": 10,
-   "like_count": 193,
+   "like_count": 203,
    "image": "https://pbs.twimg.com/media/HYjNY-VWoAAMK9f.jpg"
   },
   {
