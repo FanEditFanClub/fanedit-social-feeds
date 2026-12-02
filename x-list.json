@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T06:06:41+00:00",
+ "updated_at": "2026-12-02T06:21:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2128010021950661022",
+   "text": "S1 E10 'A Hit Is a Hit' | 106 of 616",
+   "url": "https://x.com/SopranosOrder/status/2128010021950661022",
+   "created_at": "2026-12-02T06:15:00+00:00",
+   "sent_at": "2026-12-02T06:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HYd8u0nXUAEl0wr.jpg"
+  },
+  {
    "id": "2128006250327863475",
    "text": "S1 E10 'A Hit Is a Hit' | 105 of 616",
    "url": "https://x.com/SopranosOrder/status/2128006250327863475",
@@ -22,23 +36,9 @@
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
+   "repost_count": 1,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HYd8r9pWgAA_1VS.jpg"
-  },
-  {
-   "id": "2128002471893016742",
-   "text": "S1 E10 'A Hit Is a Hit' | 104 of 616",
-   "url": "https://x.com/SopranosOrder/status/2128002471893016742",
-   "created_at": "2026-12-02T05:45:00+00:00",
-   "sent_at": "2026-12-02T05:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HYd8o7JXwAAVwl-.jpg"
   },
   {
    "id": "2127977309403787463",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 10,
-   "like_count": 157,
+   "like_count": 161,
    "image": "https://pbs.twimg.com/media/HYf8dD6XoAAuxkd.jpg"
   },
   {
@@ -109,20 +109,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2127895229562814595",
-   "text": "I swear every fan pitch video on YouTube I see about how to Jeremy Latcham should progress the DCU slate is absolute trash.",
-   "url": "https://x.com/StebobM/status/2127895229562814595",
-   "created_at": "2026-12-01T22:38:51+00:00",
-   "sent_at": "2026-12-01T22:38:51+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/tweet_video_thumb/HYfNbj5XIAAQvfM.jpg"
   }
  ]
 }
