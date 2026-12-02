@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T09:06:41+00:00",
+ "updated_at": "2026-12-02T09:21:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2128055320220213292",
+   "text": "S1 E10 'A Hit Is a Hit' | 118 of 616",
+   "url": "https://x.com/SopranosOrder/status/2128055320220213292",
+   "created_at": "2026-12-02T09:15:00+00:00",
+   "sent_at": "2026-12-02T09:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HYd9YUAWQAAlGI_.jpg"
+  },
+  {
    "id": "2128051547884114428",
    "text": "S1 E10 'A Hit Is a Hit' | 117 of 616",
    "url": "https://x.com/SopranosOrder/status/2128051547884114428",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 1,
    "image": "https://pbs.twimg.com/media/HYd9UOSWYAALeLm.jpg"
-  },
-  {
-   "id": "2128047518386696430",
-   "text": "S1 E10 'A Hit Is a Hit' | 116 of 616",
-   "url": "https://x.com/SopranosOrder/status/2128047518386696430",
-   "created_at": "2026-12-02T08:44:00+00:00",
-   "sent_at": "2026-12-02T08:44:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HYd9QRsWkAEj59H.jpg"
   },
   {
    "id": "2128030062838469092",
