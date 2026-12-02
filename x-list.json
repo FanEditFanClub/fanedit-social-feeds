@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T16:51:48+00:00",
+ "updated_at": "2026-12-02T17:06:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,34 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2128172342669164860",
+   "text": "S1 E10 'A Hit Is a Hit' | 149 of 616",
+   "url": "https://x.com/SopranosOrder/status/2128172342669164860",
+   "created_at": "2026-12-02T17:00:00+00:00",
+   "sent_at": "2026-12-02T17:00:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HYd_L-zXgAIrrAQ.jpg"
+  },
+  {
+   "id": "2128171460120182825",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - The Red John Chronicles: The List.\n\nhttps://www.reddit.com/r/fanedits/comments/1y8w2ne/the_red_john_chronicles_the_list/",
+   "url": "https://x.com/FanEditFanClub/status/2128171460120182825",
+   "created_at": "2026-12-02T16:56:30+00:00",
+   "sent_at": "2026-12-02T16:56:30+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
   {
    "id": "2128168615077609878",
    "text": "Star Wars Force Arena Ranked 1v1 Highlights (Day 02-12/2026) #02 https://youtu.be/2nZ6YGCBwks?si=e9c5C_54PsirIPF1 via @YouTube",
@@ -55,39 +83,11 @@
    "image": ""
   },
   {
-   "id": "2128164792988745746",
-   "text": "S1 E10 'A Hit Is a Hit' | 147 of 616",
-   "url": "https://x.com/SopranosOrder/status/2128164792988745746",
-   "created_at": "2026-12-02T16:30:00+00:00",
-   "sent_at": "2026-12-02T16:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HYd_FVEXAAAQUNE.jpg"
-  },
-  {
    "id": "2128156360730677714",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - The Boys: S05E08- Scorched Earth.\n\nhttps://www.reddit.com/r/fanedits/comments/1y8usny/the_boys_s05e08_scorched_earth/",
    "url": "https://x.com/FanEditFanClub/status/2128156360730677714",
    "created_at": "2026-12-02T15:56:30+00:00",
    "sent_at": "2026-12-02T15:56:30+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": ""
-  },
-  {
-   "id": "2128141222917140814",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - WW by Shion.\n\nhttps://www.reddit.com/r/fanedits/comments/1y8up3n/ww_by_shion/",
-   "url": "https://x.com/FanEditFanClub/status/2128141222917140814",
-   "created_at": "2026-12-02T14:56:21+00:00",
-   "sent_at": "2026-12-02T14:56:21+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
    "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
@@ -109,20 +109,6 @@
    "repost_count": 1,
    "like_count": 4,
    "image": ""
-  },
-  {
-   "id": "2127946930546225510",
-   "text": "\"Complete tomboy saturation.\"",
-   "url": "https://x.com/TheManlet_King/status/2127946930546225510",
-   "created_at": "2026-12-02T02:04:18+00:00",
-   "sent_at": "2026-12-02T02:04:18+00:00",
-   "author_name": "Manlet King \u2629",
-   "author_handle": "TheManlet_King",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 16,
-   "like_count": 264,
-   "image": "https://pbs.twimg.com/media/HYf8dD6XoAAuxkd.jpg"
   }
  ]
 }
