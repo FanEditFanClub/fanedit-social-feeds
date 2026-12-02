@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T22:51:41+00:00",
+ "updated_at": "2026-12-02T23:21:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,18 +13,32 @@
  },
  "posts": [
   {
-   "id": "2128259163113288096",
-   "text": "S1 E10 'A Hit Is a Hit' | 172 of 616",
-   "url": "https://x.com/SopranosOrder/status/2128259163113288096",
-   "created_at": "2026-12-02T22:45:00+00:00",
-   "sent_at": "2026-12-02T22:45:00+00:00",
+   "id": "2128266712558731306",
+   "text": "S1 E10 'A Hit Is a Hit' | 174 of 616",
+   "url": "https://x.com/SopranosOrder/status/2128266712558731306",
+   "created_at": "2026-12-02T23:15:00+00:00",
+   "sent_at": "2026-12-02T23:15:00+00:00",
    "author_name": "Every Moment of The Sopranos in Order",
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HYeAbefWYAEcDL4.jpg"
+   "image": "https://pbs.twimg.com/media/HYeAiu-XoAAQWHy.jpg"
+  },
+  {
+   "id": "2128262943854788913",
+   "text": "S1 E10 'A Hit Is a Hit' | 173 of 616",
+   "url": "https://x.com/SopranosOrder/status/2128262943854788913",
+   "created_at": "2026-12-02T23:00:01+00:00",
+   "sent_at": "2026-12-02T23:00:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HYeAf45XIAA4QBU.jpg"
   },
   {
    "id": "2128256838835548232",
@@ -37,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 21,
+   "like_count": 31,
    "image": "https://pbs.twimg.com/media/HYkWUDaXkAAuUrd.jpg"
-  },
-  {
-   "id": "2128255393193504897",
-   "text": "S1 E10 'A Hit Is a Hit' | 171 of 616",
-   "url": "https://x.com/SopranosOrder/status/2128255393193504897",
-   "created_at": "2026-12-02T22:30:01+00:00",
-   "sent_at": "2026-12-02T22:30:01+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HYeAYQWXQAAWY7V.jpg"
   },
   {
    "id": "2128246055313563847",
@@ -77,9 +77,9 @@
    "author_name": "Man of Stevenmas \ud83c\udf84",
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 1,
+   "reply_count": 2,
    "repost_count": 1,
-   "like_count": 4,
+   "like_count": 6,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HYkE4V5W4AATV7o.jpg"
   },
   {
@@ -92,8 +92,8 @@
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/1966880660280254464/YsCpMDmr_normal.jpg",
    "reply_count": 0,
-   "repost_count": 6,
-   "like_count": 75,
+   "repost_count": 7,
+   "like_count": 81,
    "image": ""
   },
   {
@@ -106,8 +106,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
-   "repost_count": 10,
-   "like_count": 228,
+   "repost_count": 13,
+   "like_count": 238,
    "image": "https://pbs.twimg.com/media/HYjNY-VWoAAMK9f.jpg"
   },
   {
