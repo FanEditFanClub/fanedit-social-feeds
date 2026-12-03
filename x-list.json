@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T03:51:41+00:00",
+ "updated_at": "2026-12-03T04:06:46+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2128338443159711883",
+   "text": "S1 E10 'A Hit Is a Hit' | 193 of 616",
+   "url": "https://x.com/SopranosOrder/status/2128338443159711883",
+   "created_at": "2026-12-03T04:00:02+00:00",
+   "sent_at": "2026-12-03T04:00:02+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HYiCJE2W4AABcfC.jpg"
+  },
+  {
    "id": "2128334660992221348",
    "text": "S1 E10 'A Hit Is a Hit' | 192 of 616",
    "url": "https://x.com/SopranosOrder/status/2128334660992221348",
@@ -23,36 +37,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 3,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/media/HYiCFkmWwAAxNKV.jpg"
-  },
-  {
-   "id": "2128330890376081800",
-   "text": "S1 E10 'A Hit Is a Hit' | 191 of 616",
-   "url": "https://x.com/SopranosOrder/status/2128330890376081800",
-   "created_at": "2026-12-03T03:30:01+00:00",
-   "sent_at": "2026-12-03T03:30:01+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HYiCCuLWIAAYMUG.jpg"
-  },
-  {
-   "id": "2128308717519093798",
-   "text": "just watched club kid. I am an absolute mess right now. what a movie.",
-   "url": "https://x.com/uhbucky/status/2128308717519093798",
-   "created_at": "2026-12-03T02:01:54+00:00",
-   "sent_at": "2026-12-03T02:01:54+00:00",
-   "author_name": "mellie",
-   "author_handle": "uhbucky",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 5,
-   "repost_count": 2,
-   "like_count": 136,
-   "image": "https://pbs.twimg.com/amplify_video_thumb/2127959621046337536/img/KD9U5D2in41gju8Y.jpg"
   },
   {
    "id": "2128291423082455480",
@@ -65,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 8,
    "repost_count": 5,
-   "like_count": 70,
+   "like_count": 73,
    "image": "https://pbs.twimg.com/media/HYk1wpMWcAAznXJ.jpg"
   },
   {
@@ -135,36 +121,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
    "repost_count": 17,
-   "like_count": 274,
+   "like_count": 276,
    "image": "https://pbs.twimg.com/media/HYjNY-VWoAAMK9f.jpg"
-  },
-  {
-   "id": "2128171460120182825",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - The Red John Chronicles: The List.\n\nhttps://www.reddit.com/r/fanedits/comments/1y8w2ne/the_red_john_chronicles_the_list/",
-   "url": "https://x.com/FanEditFanClub/status/2128171460120182825",
-   "created_at": "2026-12-02T16:56:30+00:00",
-   "sent_at": "2026-12-02T16:56:30+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": ""
-  },
-  {
-   "id": "2128168615077609878",
-   "text": "Star Wars Force Arena Ranked 1v1 Highlights (Day 02-12/2026) #02 https://youtu.be/2nZ6YGCBwks?si=e9c5C_54PsirIPF1 via @YouTube",
-   "url": "https://x.com/shion93Official/status/2128168615077609878",
-   "created_at": "2026-12-02T16:45:11+00:00",
-   "sent_at": "2026-12-02T16:45:11+00:00",
-   "author_name": "Shion",
-   "author_handle": "shion93Official",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1987868573885407232/tpDBd2fq_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 1,
-   "image": ""
   }
  ]
 }
