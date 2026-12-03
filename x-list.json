@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T03:36:40+00:00",
+ "updated_at": "2026-12-03T03:51:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2128334660992221348",
+   "text": "S1 E10 'A Hit Is a Hit' | 192 of 616",
+   "url": "https://x.com/SopranosOrder/status/2128334660992221348",
+   "created_at": "2026-12-03T03:45:00+00:00",
+   "sent_at": "2026-12-03T03:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 3,
+   "image": "https://pbs.twimg.com/media/HYiCFkmWwAAxNKV.jpg"
+  },
+  {
    "id": "2128330890376081800",
    "text": "S1 E10 'A Hit Is a Hit' | 191 of 616",
    "url": "https://x.com/SopranosOrder/status/2128330890376081800",
@@ -23,22 +37,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HYiCCuLWIAAYMUG.jpg"
-  },
-  {
-   "id": "2128327111874093341",
-   "text": "S1 E10 'A Hit Is a Hit' | 190 of 616",
-   "url": "https://x.com/SopranosOrder/status/2128327111874093341",
-   "created_at": "2026-12-03T03:15:00+00:00",
-   "sent_at": "2026-12-03T03:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
    "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HYiB_2DWUAIfOv3.jpg"
+   "image": "https://pbs.twimg.com/media/HYiCCuLWIAAYMUG.jpg"
   },
   {
    "id": "2128308717519093798",
@@ -51,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 5,
    "repost_count": 2,
-   "like_count": 120,
+   "like_count": 136,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2127959621046337536/img/KD9U5D2in41gju8Y.jpg"
   },
   {
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 8,
    "repost_count": 5,
-   "like_count": 66,
+   "like_count": 70,
    "image": "https://pbs.twimg.com/media/HYk1wpMWcAAznXJ.jpg"
   },
   {
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 2,
    "repost_count": 1,
-   "like_count": 39,
+   "like_count": 43,
    "image": "https://pbs.twimg.com/media/HYkq2WEWwAANY9e.jpg"
   },
   {
@@ -121,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1966880660280254464/YsCpMDmr_normal.jpg",
    "reply_count": 3,
    "repost_count": 12,
-   "like_count": 100,
+   "like_count": 102,
    "image": ""
   },
   {
@@ -158,20 +158,6 @@
    "url": "https://x.com/shion93Official/status/2128168615077609878",
    "created_at": "2026-12-02T16:45:11+00:00",
    "sent_at": "2026-12-02T16:45:11+00:00",
-   "author_name": "Shion",
-   "author_handle": "shion93Official",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1987868573885407232/tpDBd2fq_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 1,
-   "image": ""
-  },
-  {
-   "id": "2128168471116890126",
-   "text": "Star Wars Force Arena Ranked 1v1 Highlights (Day 02-12/2026) #02 https://youtu.be/2nZ6YGCBwks?si=e9c5C_54PsirIPF1 via @YouTube",
-   "url": "https://x.com/shion93Official/status/2128168471116890126",
-   "created_at": "2026-12-02T16:44:37+00:00",
-   "sent_at": "2026-12-02T16:44:37+00:00",
    "author_name": "Shion",
    "author_handle": "shion93Official",
    "author_avatar": "https://pbs.twimg.com/profile_images/1987868573885407232/tpDBd2fq_normal.jpg",
