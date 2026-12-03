@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T15:51:41+00:00",
+ "updated_at": "2026-12-03T16:06:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2128519642524401681",
+   "text": "S1 E10 'A Hit Is a Hit' | 241 of 616",
+   "url": "https://x.com/SopranosOrder/status/2128519642524401681",
+   "created_at": "2026-12-03T16:00:03+00:00",
+   "sent_at": "2026-12-03T16:00:03+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HYiEuvvXkAAmppB.jpg"
+  },
   {
    "id": "2128515854996504892",
    "text": "S1 E10 'A Hit Is a Hit' | 240 of 616",
@@ -27,20 +41,6 @@
    "image": "https://pbs.twimg.com/media/HYiEqrGW0AA3Fv2.jpg"
   },
   {
-   "id": "2128512084082102692",
-   "text": "S1 E10 'A Hit Is a Hit' | 239 of 616",
-   "url": "https://x.com/SopranosOrder/status/2128512084082102692",
-   "created_at": "2026-12-03T15:30:01+00:00",
-   "sent_at": "2026-12-03T15:30:01+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HYiEnIiWIAAKTd6.jpg"
-  },
-  {
    "id": "2128511007727210974",
    "text": "Over under of a substantial recession by October 2027?",
    "url": "https://x.com/TheManlet_King/status/2128511007727210974",
@@ -51,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 4,
+   "like_count": 7,
    "image": ""
   },
   {
