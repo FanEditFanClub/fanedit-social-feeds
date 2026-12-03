@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T17:21:42+00:00",
+ "updated_at": "2026-12-03T17:36:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,48 @@
  },
  "posts": [
   {
+   "id": "2128542280239944158",
+   "text": "S1 E10 'A Hit Is a Hit' | 247 of 616",
+   "url": "https://x.com/SopranosOrder/status/2128542280239944158",
+   "created_at": "2026-12-03T17:30:00+00:00",
+   "sent_at": "2026-12-03T17:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HYiFBf0X0AASI9H.jpg"
+  },
+  {
+   "id": "2128540531630448882",
+   "text": "Believe it or not there was stuff I didn't include...\n\nLike did you know Pierce redubbed his German lines at the airport?\nReal shame because I love that classic Brosnan pronunciation on \"reservierrrrttt\"",
+   "url": "https://x.com/tomsmason91/status/2128540531630448882",
+   "created_at": "2026-12-03T17:23:03+00:00",
+   "sent_at": "2026-12-03T17:23:03+00:00",
+   "author_name": "Tom Mason",
+   "author_handle": "tomsmason91",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1966880660280254464/YsCpMDmr_normal.jpg",
+   "reply_count": 1,
+   "repost_count": 0,
+   "like_count": 7,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2128531888654417920/img/nSr27S2O3vkmw_sr.jpg"
+  },
+  {
+   "id": "2128540341494005929",
+   "text": "I can't wait",
+   "url": "https://x.com/TheManlet_King/status/2128540341494005929",
+   "created_at": "2026-12-03T17:22:18+00:00",
+   "sent_at": "2026-12-03T17:22:18+00:00",
+   "author_name": "Manlet King \u2629",
+   "author_handle": "TheManlet_King",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/tweet_video_thumb/HYoYDOIWYAAUF6Y.jpg"
+  },
+  {
    "id": "2128538504233910274",
    "text": "S1 E10 'A Hit Is a Hit' | 246 of 616",
    "url": "https://x.com/SopranosOrder/status/2128538504233910274",
@@ -25,20 +67,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": "https://pbs.twimg.com/media/HYiE9zLWIAAfyq6.jpg"
-  },
-  {
-   "id": "2128534731599859877",
-   "text": "S1 E10 'A Hit Is a Hit' | 245 of 616",
-   "url": "https://x.com/SopranosOrder/status/2128534731599859877",
-   "created_at": "2026-12-03T17:00:00+00:00",
-   "sent_at": "2026-12-03T17:00:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HYiE7QsWcAAWKTA.jpg"
   },
   {
    "id": "2128530158726398442",
@@ -80,20 +108,6 @@
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 1,
-   "image": ""
-  },
-  {
-   "id": "2128511007727210974",
-   "text": "Over under of a substantial recession by October 2027?",
-   "url": "https://x.com/TheManlet_King/status/2128511007727210974",
-   "created_at": "2026-12-03T15:25:44+00:00",
-   "sent_at": "2026-12-03T15:25:44+00:00",
-   "author_name": "Manlet King \u2629",
-   "author_handle": "TheManlet_King",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 2,
-   "repost_count": 0,
-   "like_count": 12,
    "image": ""
   },
   {
