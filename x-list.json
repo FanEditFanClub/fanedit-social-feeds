@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T02:06:40+00:00",
+ "updated_at": "2026-12-03T02:21:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2128312010945204615",
+   "text": "S1 E10 'A Hit Is a Hit' | 186 of 616",
+   "url": "https://x.com/SopranosOrder/status/2128312010945204615",
+   "created_at": "2026-12-03T02:15:00+00:00",
+   "sent_at": "2026-12-03T02:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HYiBz22W8AAmW2Y.jpg"
+  },
+  {
    "id": "2128308717519093798",
    "text": "just watched club kid. I am an absolute mess right now. what a movie.",
    "url": "https://x.com/uhbucky/status/2128308717519093798",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
    "repost_count": 1,
-   "like_count": 15,
+   "like_count": 25,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2127959621046337536/img/KD9U5D2in41gju8Y.jpg"
   },
   {
@@ -41,20 +55,6 @@
    "image": "https://pbs.twimg.com/media/HYiBw_xW4AAAEp9.jpg"
   },
   {
-   "id": "2128304461210661294",
-   "text": "S1 E10 'A Hit Is a Hit' | 184 of 616",
-   "url": "https://x.com/SopranosOrder/status/2128304461210661294",
-   "created_at": "2026-12-03T01:45:00+00:00",
-   "sent_at": "2026-12-03T01:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HYiBtVzXIAAsleg.jpg"
-  },
-  {
    "id": "2128291423082455480",
    "text": "I don't really think there's much room for debate",
    "url": "https://x.com/TheManlet_King/status/2128291423082455480",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 4,
    "repost_count": 4,
-   "like_count": 48,
+   "like_count": 51,
    "image": "https://pbs.twimg.com/media/HYk1wpMWcAAznXJ.jpg"
   },
   {
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 2,
    "repost_count": 0,
-   "like_count": 28,
+   "like_count": 31,
    "image": "https://pbs.twimg.com/media/HYkq2WEWwAANY9e.jpg"
   },
   {
@@ -121,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1966880660280254464/YsCpMDmr_normal.jpg",
    "reply_count": 2,
    "repost_count": 10,
-   "like_count": 97,
+   "like_count": 98,
    "image": ""
   },
   {
