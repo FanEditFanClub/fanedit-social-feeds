@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T15:36:45+00:00",
+ "updated_at": "2026-12-03T15:51:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2128515854996504892",
+   "text": "S1 E10 'A Hit Is a Hit' | 240 of 616",
+   "url": "https://x.com/SopranosOrder/status/2128515854996504892",
+   "created_at": "2026-12-03T15:45:00+00:00",
+   "sent_at": "2026-12-03T15:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HYiEqrGW0AA3Fv2.jpg"
+  },
+  {
    "id": "2128512084082102692",
    "text": "S1 E10 'A Hit Is a Hit' | 239 of 616",
    "url": "https://x.com/SopranosOrder/status/2128512084082102692",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": "https://pbs.twimg.com/media/HYiEnIiWIAAKTd6.jpg"
   },
   {
@@ -37,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 4,
    "image": ""
-  },
-  {
-   "id": "2128508305270100312",
-   "text": "S1 E10 'A Hit Is a Hit' | 238 of 616",
-   "url": "https://x.com/SopranosOrder/status/2128508305270100312",
-   "created_at": "2026-12-03T15:15:00+00:00",
-   "sent_at": "2026-12-03T15:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HYiEj6WWEAAJtY4.jpg"
   },
   {
    "id": "2128493927590494420",
@@ -81,20 +81,6 @@
    "repost_count": 0,
    "like_count": 1,
    "image": ""
-  },
-  {
-   "id": "2128291423082455480",
-   "text": "I don't really think there's much room for debate",
-   "url": "https://x.com/TheManlet_King/status/2128291423082455480",
-   "created_at": "2026-12-03T00:53:11+00:00",
-   "sent_at": "2026-12-03T00:53:11+00:00",
-   "author_name": "Manlet King \u2629",
-   "author_handle": "TheManlet_King",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 8,
-   "repost_count": 5,
-   "like_count": 94,
-   "image": "https://pbs.twimg.com/media/HYk1wpMWcAAznXJ.jpg"
   }
  ]
 }
