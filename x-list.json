@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T11:36:42+00:00",
+ "updated_at": "2026-12-04T11:51:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2128817844213498365",
+   "text": "S1 E10 'A Hit Is a Hit' | 320 of 616",
+   "url": "https://x.com/SopranosOrder/status/2128817844213498365",
+   "created_at": "2026-12-04T11:45:00+00:00",
+   "sent_at": "2026-12-04T11:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HYo3RdpXAAAcWHB.jpg"
+  },
   {
    "id": "2128814070556184671",
    "text": "S1 E10 'A Hit Is a Hit' | 319 of 616",
@@ -27,20 +41,6 @@
    "image": "https://pbs.twimg.com/media/HYo3OsgWkAAu60O.jpg"
   },
   {
-   "id": "2128810294864388342",
-   "text": "S1 E10 'A Hit Is a Hit' | 318 of 616",
-   "url": "https://x.com/SopranosOrder/status/2128810294864388342",
-   "created_at": "2026-12-04T11:15:00+00:00",
-   "sent_at": "2026-12-04T11:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HYo3MEbWQAEc4Kg.jpg"
-  },
-  {
    "id": "2128650844769804549",
    "text": ">Cryo sleep\n>Mark VI helmet\n>Halo 3 music\n\n343 HALO IS 100% RETCONNED!",
    "url": "https://x.com/TheManlet_King/status/2128650844769804549",
@@ -51,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 20,
    "repost_count": 61,
-   "like_count": 1317,
+   "like_count": 1338,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HYp8p3iWEAA9pBw.jpg"
   },
   {
@@ -64,8 +64,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 4,
-   "repost_count": 115,
-   "like_count": 1504,
+   "repost_count": 117,
+   "like_count": 1520,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2114676710633541632/img/tvsomEM4JprEuICr.jpg"
   },
   {
@@ -80,20 +80,6 @@
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 0,
-   "image": ""
-  },
-  {
-   "id": "2128588574144541163",
-   "text": "This was gonna happen no matter who got WB. Of course it f\u2019n sucks but this whole spin of people trying to claim it\u2019s a paramount only thing need to read up on mergers",
-   "url": "https://x.com/StebobM/status/2128588574144541163",
-   "created_at": "2026-12-03T20:33:57+00:00",
-   "sent_at": "2026-12-03T20:33:57+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 3,
-   "repost_count": 3,
-   "like_count": 12,
    "image": ""
   }
  ]
