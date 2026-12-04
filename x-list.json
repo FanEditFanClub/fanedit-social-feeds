@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T17:21:41+00:00",
+ "updated_at": "2026-12-04T17:36:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,34 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2128904918262075587",
+   "text": "S1 E10 'A Hit Is a Hit' | 343 of 616",
+   "url": "https://x.com/SopranosOrder/status/2128904918262075587",
+   "created_at": "2026-12-04T17:31:00+00:00",
+   "sent_at": "2026-12-04T17:31:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HYo4bK1XsAAjZr4.jpg"
+  },
+  {
+   "id": "2128903501896172027",
+   "text": "Soundtrack to a Coup d'Etat (2024,Johan Grimonprez)\nhttps://transfer.it/t/9UrtVt5BwRaL",
+   "url": "https://x.com/coltranefanboy/status/2128903501896172027",
+   "created_at": "2026-12-04T17:25:22+00:00",
+   "sent_at": "2026-12-04T17:25:22+00:00",
+   "author_name": "florentdrive2",
+   "author_handle": "coltranefanboy",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 2,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HYtfvGuXIAA5BMi.jpg"
+  },
   {
    "id": "2128900892237996188",
    "text": "S1 E10 'A Hit Is a Hit' | 342 of 616",
@@ -37,36 +65,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 12,
+   "like_count": 23,
    "image": "https://pbs.twimg.com/media/HYtccB3WkAELJ0a.jpg"
-  },
-  {
-   "id": "2128897120640123001",
-   "text": "S1 E10 'A Hit Is a Hit' | 341 of 616",
-   "url": "https://x.com/SopranosOrder/status/2128897120640123001",
-   "created_at": "2026-12-04T17:00:01+00:00",
-   "sent_at": "2026-12-04T17:00:01+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HYo4VWoXMAALJ9D.jpg"
-  },
-  {
-   "id": "2128896194835566908",
-   "text": "Nationalit\u00e9 immigr\u00e9 (1976, Sidney Sokhona)\nhttps://transfer.it/t/cWMTJhpWkKKQ",
-   "url": "https://x.com/coltranefanboy/status/2128896194835566908",
-   "created_at": "2026-12-04T16:56:20+00:00",
-   "sent_at": "2026-12-04T16:56:20+00:00",
-   "author_name": "florentdrive2",
-   "author_handle": "coltranefanboy",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 2,
-   "like_count": 36,
-   "image": "https://pbs.twimg.com/media/HYtbpwhW4AAuTEU.png"
   },
   {
    "id": "2128887244815548643",
@@ -119,9 +119,9 @@
    "author_name": "mellie",
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 3,
-   "repost_count": 65,
-   "like_count": 722,
+   "reply_count": 4,
+   "repost_count": 75,
+   "like_count": 837,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2128865729420103680/img/-W68heDtyvM91bAz.jpg"
   },
   {
@@ -149,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 4,
-   "like_count": 45,
+   "like_count": 48,
    "image": "https://pbs.twimg.com/media/HYsurU5WEAA2YYT.jpg"
   },
   {
@@ -163,7 +163,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 7,
    "repost_count": 16,
-   "like_count": 293,
+   "like_count": 298,
    "image": "https://pbs.twimg.com/media/HYsqPL7XUAA_kuv.jpg"
   },
   {
@@ -177,7 +177,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
    "repost_count": 11,
-   "like_count": 143,
+   "like_count": 154,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2128787550852505600/img/Wl7vHPSaVT9u6DiH.jpg"
   }
  ]
