@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T01:06:40+00:00",
+ "updated_at": "2026-12-05T01:21:42+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2129021687333023781",
+   "text": "S1 E10 'A Hit Is a Hit' | 374 of 616",
+   "url": "https://x.com/SopranosOrder/status/2129021687333023781",
+   "created_at": "2026-12-05T01:15:00+00:00",
+   "sent_at": "2026-12-05T01:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HYueCZzXIAAY_zO.jpg"
+  },
+  {
    "id": "2129017913982255157",
    "text": "S1 E10 'A Hit Is a Hit' | 373 of 616",
    "url": "https://x.com/SopranosOrder/status/2129017913982255157",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 1,
    "image": "https://pbs.twimg.com/media/HYud-JQWQAA-j8K.jpg"
-  },
-  {
-   "id": "2129014137783255056",
-   "text": "S1 E10 'A Hit Is a Hit' | 372 of 616",
-   "url": "https://x.com/SopranosOrder/status/2129014137783255056",
-   "created_at": "2026-12-05T00:45:00+00:00",
-   "sent_at": "2026-12-05T00:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HYud4IUXMAAvl4N.jpg"
   },
   {
    "id": "2129012801062449494",
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 4,
    "repost_count": 22,
-   "like_count": 341,
+   "like_count": 346,
    "image": ""
   },
   {
@@ -133,24 +133,10 @@
    "author_name": "florentdrive2",
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 1,
    "repost_count": 24,
-   "like_count": 289,
+   "like_count": 291,
    "image": "https://pbs.twimg.com/media/HYtfvGuXIAA5BMi.jpg"
-  },
-  {
-   "id": "2128871674628145651",
-   "text": "Andor 1v1 and 2v2 https://youtu.be/WRTubDIHba8?si=HEemxXQi8bighBeW via @YouTube",
-   "url": "https://x.com/shion93Official/status/2128871674628145651",
-   "created_at": "2026-12-04T15:18:54+00:00",
-   "sent_at": "2026-12-04T15:18:54+00:00",
-   "author_name": "Shion",
-   "author_handle": "shion93Official",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1987868573885407232/tpDBd2fq_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": ""
   }
  ]
 }
