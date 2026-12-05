@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T19:51:41+00:00",
+ "updated_at": "2026-12-05T20:06:43+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2129304807819055504",
+   "text": "S1 E10 'A Hit Is a Hit' | 449 of 616",
+   "url": "https://x.com/SopranosOrder/status/2129304807819055504",
+   "created_at": "2026-12-05T20:00:01+00:00",
+   "sent_at": "2026-12-05T20:00:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HYuiT4hWgAA99mV.jpg"
+  },
+  {
    "id": "2129302024793530584",
    "text": "https://transfer.it/t/NbYHFgYEzbzA",
    "url": "https://x.com/coltranefanboy/status/2129302024793530584",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 7,
    "image": ""
   },
   {
@@ -37,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 4,
+   "like_count": 12,
    "image": ""
   },
   {
@@ -55,20 +69,6 @@
    "image": "https://pbs.twimg.com/media/HYuiQL-XYAAJ-XC.jpg"
   },
   {
-   "id": "2129297253701652782",
-   "text": "S1 E10 'A Hit Is a Hit' | 447 of 616",
-   "url": "https://x.com/SopranosOrder/status/2129297253701652782",
-   "created_at": "2026-12-05T19:30:00+00:00",
-   "sent_at": "2026-12-05T19:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HYuiMPcWsAA_zl6.jpg"
-  },
-  {
    "id": "2129278922504220864",
    "text": "This song is fine and was always popular, but the fact it's pretty much the only song from 2003 still THIS culturally relevant is... surprising.\n\nOver songs like Bring Me to Life, Hey Ya, and Lose Yourself that were EVERYWHERE at the time.\n\nIs this how boomers feels about Queen?",
    "url": "https://x.com/TheManlet_King/status/2129278922504220864",
@@ -77,9 +77,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 9,
+   "reply_count": 10,
    "repost_count": 3,
-   "like_count": 56,
+   "like_count": 60,
    "image": ""
   },
   {
@@ -106,8 +106,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
-   "repost_count": 106,
-   "like_count": 967,
+   "repost_count": 112,
+   "like_count": 1009,
    "image": "https://pbs.twimg.com/amplify_video_thumb/1965075403699023872/img/Z0QODL-bty7nOL89.jpg"
   },
   {
@@ -120,8 +120,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 18,
-   "repost_count": 130,
-   "like_count": 1932,
+   "repost_count": 138,
+   "like_count": 1994,
    "image": "https://pbs.twimg.com/ext_tw_video_thumb/1932958072504528897/pu/img/TQKgL96lzBeNqpko.jpg"
   },
   {
@@ -163,7 +163,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 3,
    "repost_count": 0,
-   "like_count": 80,
+   "like_count": 81,
    "image": "https://pbs.twimg.com/media/HYx-y51WwAAort3.jpg"
   },
   {
