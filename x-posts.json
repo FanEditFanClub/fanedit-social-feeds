@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T01:37:01+00:00",
+ "updated_at": "2026-12-05T01:52:01+00:00",
  "source": "syndication, buffer fallback",
  "profile": {
   "name": "Fan Edit Fan Club",
@@ -7,6 +7,21 @@
   "picture": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2129027916289728960",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - How do people feel about AI usage for deleted scenes?.\n\nhttps://www.reddit.com/r/fanedits/comments/1yc27ys/how_do_people_feel_about_ai_usage_for_deleted/",
+   "url": "https://x.com/FanEditFanClub/status/2129027916289728960",
+   "sent_at": "2026-12-05T01:39:45+00:00",
+   "created_at": "2026-12-05T01:39:45+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "",
+   "source": "syndication"
+  },
   {
    "id": "2129012801062449494",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - First Thursday Discussion: Secret Santa Edit Swap!.\n\nhttps://www.reddit.com/r/fanedits/comments/1yc0a37/first_thursday_discussion_secret_santa_edit_swap/",
@@ -133,21 +148,6 @@
    "url": "https://x.com/2072539271450312704/status/2128171460120182825",
    "sent_at": "2026-12-02T16:56:30+00:00",
    "created_at": "2026-12-02T16:56:30+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "",
-   "source": "buffer"
-  },
-  {
-   "id": "2128156360730677714",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - The Boys: S05E08- Scorched Earth.\n\nhttps://www.reddit.com/r/fanedits/comments/1y8usny/the_boys_s05e08_scorched_earth/",
-   "url": "https://x.com/2072539271450312704/status/2128156360730677714",
-   "sent_at": "2026-12-02T15:56:30+00:00",
-   "created_at": "2026-12-02T15:56:30+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
    "author_avatar": "",
