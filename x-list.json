@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T16:06:40+00:00",
+ "updated_at": "2026-12-05T16:21:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2129248179732222453",
+   "text": "S1 E10 'A Hit Is a Hit' | 434 of 616",
+   "url": "https://x.com/SopranosOrder/status/2129248179732222453",
+   "created_at": "2026-12-05T16:15:00+00:00",
+   "sent_at": "2026-12-05T16:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HYuhKxKWEAAniXZ.jpg"
+  },
+  {
+   "id": "2129247931312042070",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Sonic the Hedgehog: Worlds Collide - A TV to Movie Fanedit.\n\nhttps://www.reddit.com/r/fanedits/comments/1yca0za/sonic_the_hedgehog_worlds_collide_a_tv_to_movie/",
+   "url": "https://x.com/FanEditFanClub/status/2129247931312042070",
+   "created_at": "2026-12-05T16:14:00+00:00",
+   "sent_at": "2026-12-05T16:14:00+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2129244412475539790",
    "text": "S1 E10 'A Hit Is a Hit' | 433 of 616",
    "url": "https://x.com/SopranosOrder/status/2129244412475539790",
@@ -22,23 +50,9 @@
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
+   "repost_count": 1,
    "like_count": 3,
    "image": "https://pbs.twimg.com/media/HYuhHwKXYAA21h_.jpg"
-  },
-  {
-   "id": "2129240881890750622",
-   "text": "S1 E10 'A Hit Is a Hit' | 432 of 616",
-   "url": "https://x.com/SopranosOrder/status/2129240881890750622",
-   "created_at": "2026-12-05T15:46:00+00:00",
-   "sent_at": "2026-12-05T15:46:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 7,
-   "image": "https://pbs.twimg.com/media/HYuhELzWsAArphW.jpg"
   },
   {
    "id": "2129232799781548176",
@@ -65,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 2,
    "repost_count": 0,
-   "like_count": 44,
+   "like_count": 46,
    "image": "https://pbs.twimg.com/media/HYx-y51WwAAort3.jpg"
   },
   {
@@ -94,20 +108,6 @@
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 2,
-   "image": ""
-  },
-  {
-   "id": "2129043015394041965",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - How acceptable is it to release a standard definition/DVD quality fan edit?.\n\nhttps://www.reddit.com/r/fanedits/comments/1yc7gmq/how_acceptable_is_it_to_release_a_standard/",
-   "url": "https://x.com/FanEditFanClub/status/2129043015394041965",
-   "created_at": "2026-12-05T02:39:45+00:00",
-   "sent_at": "2026-12-05T02:39:45+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
    "image": ""
   }
  ]
