@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T02:36:40+00:00",
+ "updated_at": "2026-12-06T02:51:42+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2129406725149360512",
+   "text": "S1 E10 'A Hit Is a Hit' | 476 of 616",
+   "url": "https://x.com/SopranosOrder/status/2129406725149360512",
+   "created_at": "2026-12-06T02:45:00+00:00",
+   "sent_at": "2026-12-06T02:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HYyYiXTWUAAagfW.jpg"
+  },
+  {
    "id": "2129404018396979332",
    "text": "https://transfer.it/t/MM5Ot5ZAwLTL",
    "url": "https://x.com/coltranefanboy/status/2129404018396979332",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 11,
    "image": "https://pbs.twimg.com/media/HY0pYsgWwAA780d.png"
   },
   {
@@ -37,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 1,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HYyYfFRWgAAMl3x.jpg"
-  },
-  {
-   "id": "2129399174546313420",
-   "text": "S1 E10 'A Hit Is a Hit' | 474 of 616",
-   "url": "https://x.com/SopranosOrder/status/2129399174546313420",
-   "created_at": "2026-12-06T02:15:00+00:00",
-   "sent_at": "2026-12-06T02:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HYyYcG0WgAA4R1t.jpg"
   },
   {
    "id": "2129393827685298464",
@@ -161,9 +161,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 68,
+   "reply_count": 73,
    "repost_count": 9,
-   "like_count": 411,
+   "like_count": 427,
    "image": ""
   }
  ]
