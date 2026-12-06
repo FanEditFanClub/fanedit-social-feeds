@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T01:36:59+00:00",
+ "updated_at": "2026-12-06T01:52:01+00:00",
  "source": "syndication, buffer fallback",
  "profile": {
   "name": "Fan Edit Fan Club",
@@ -7,6 +7,21 @@
   "picture": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2129393009603096716",
+   "text": "A New Row has been added to The Fan Edit Central Database - A Fan Edit of Sonic X called Sonic the Hedgehog: Worlds Collide by SaltyGumballs.\n\nhttps://faneditcentral.wixsite.com/home",
+   "url": "https://x.com/FanEditFanClub/status/2129393009603096716",
+   "sent_at": "2026-12-06T01:50:30+00:00",
+   "created_at": "2026-12-06T01:50:30+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "",
+   "source": "syndication"
+  },
   {
    "id": "2129378727691702462",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - Blade Runner 2099: The Final Cut (Parts One and Two) Currently in development.\n\nhttps://www.reddit.com/r/moviesremastered/comments/1ychcs8/blade_runner_2099_the_final_cut_parts_one_and_two/",
@@ -133,21 +148,6 @@
    "url": "https://x.com/2072539271450312704/status/2129027916289728960",
    "sent_at": "2026-12-05T01:39:45+00:00",
    "created_at": "2026-12-05T01:39:45+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "",
-   "source": "buffer"
-  },
-  {
-   "id": "2129012801062449494",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - First Thursday Discussion: Secret Santa Edit Swap!.\n\nhttps://www.reddit.com/r/fanedits/comments/1yc0a37/first_thursday_discussion_secret_santa_edit_swap/",
-   "url": "https://x.com/2072539271450312704/status/2129012801062449494",
-   "sent_at": "2026-12-05T00:39:41+00:00",
-   "created_at": "2026-12-05T00:39:41+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
    "author_avatar": "",
