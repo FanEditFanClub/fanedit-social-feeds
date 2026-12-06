@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T22:36:38+00:00",
+ "updated_at": "2026-12-06T22:51:46+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2129708714492068250",
+   "text": "S1 E10 'A Hit Is a Hit' | 556 of 616",
+   "url": "https://x.com/SopranosOrder/status/2129708714492068250",
+   "created_at": "2026-12-06T22:45:00+00:00",
+   "sent_at": "2026-12-06T22:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HYycq3eWUAEaeQ1.jpg"
+  },
   {
    "id": "2129704941443039351",
    "text": "S1 E10 'A Hit Is a Hit' | 555 of 616",
@@ -35,24 +49,10 @@
    "author_name": "mellie",
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 5,
-   "repost_count": 21,
-   "like_count": 189,
+   "reply_count": 6,
+   "repost_count": 36,
+   "like_count": 466,
    "image": "https://pbs.twimg.com/media/HY44mMyX0AAX1JG.jpg"
-  },
-  {
-   "id": "2129701165470212522",
-   "text": "S1 E10 'A Hit Is a Hit' | 554 of 616",
-   "url": "https://x.com/SopranosOrder/status/2129701165470212522",
-   "created_at": "2026-12-06T22:15:00+00:00",
-   "sent_at": "2026-12-06T22:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HYyckS7WMAACWFW.jpg"
   },
   {
    "id": "2129670484384247939",
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 10,
-   "like_count": 147,
+   "like_count": 152,
    "image": "https://pbs.twimg.com/media/HY36TKKXoAAicuE.jpg"
   },
   {
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 7,
    "repost_count": 69,
-   "like_count": 671,
+   "like_count": 680,
    "image": "https://pbs.twimg.com/media/HY35r8fXYAAnJAj.jpg"
   },
   {
@@ -105,9 +105,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 7,
-   "repost_count": 73,
-   "like_count": 2183,
+   "reply_count": 8,
+   "repost_count": 78,
+   "like_count": 2269,
    "image": "https://pbs.twimg.com/media/HY348KHX0AAX7Ms.jpg"
   },
   {
@@ -120,8 +120,8 @@
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 6,
+   "repost_count": 0,
+   "like_count": 7,
    "image": ""
   },
   {
