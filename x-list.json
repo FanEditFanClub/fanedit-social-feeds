@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T09:36:39+00:00",
+ "updated_at": "2026-12-06T09:51:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2129512421244977394",
+   "text": "S1 E10 'A Hit Is a Hit' | 504 of 616",
+   "url": "https://x.com/SopranosOrder/status/2129512421244977394",
+   "created_at": "2026-12-06T09:45:00+00:00",
+   "sent_at": "2026-12-06T09:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HYyZ88DXoAAi8W6.jpg"
+  },
+  {
    "id": "2129508648388866217",
    "text": "S1 E10 'A Hit Is a Hit' | 503 of 616",
    "url": "https://x.com/SopranosOrder/status/2129508648388866217",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 1,
    "image": "https://pbs.twimg.com/media/HYyZ6M6XgAA-d6J.jpg"
-  },
-  {
-   "id": "2129504871552627108",
-   "text": "S1 E10 'A Hit Is a Hit' | 502 of 616",
-   "url": "https://x.com/SopranosOrder/status/2129504871552627108",
-   "created_at": "2026-12-06T09:15:00+00:00",
-   "sent_at": "2026-12-06T09:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HYyZ3FCW8AAaArX.jpg"
   },
   {
    "id": "2129484424223846638",
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 1,
    "repost_count": 13,
-   "like_count": 130,
+   "like_count": 133,
    "image": "https://pbs.twimg.com/media/HY0pYsgWwAA780d.png"
   },
   {
@@ -137,34 +137,6 @@
    "repost_count": 1,
    "like_count": 4,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2129327120677564416/img/5E8nUt9EjR3DGOuN.jpg"
-  },
-  {
-   "id": "2129317630876295244",
-   "text": "https://transfer.it/t/QZkPFhozmJhZ",
-   "url": "https://x.com/coltranefanboy/status/2129317630876295244",
-   "created_at": "2026-12-05T20:50:58+00:00",
-   "sent_at": "2026-12-05T20:50:58+00:00",
-   "author_name": "florentdrive2",
-   "author_handle": "coltranefanboy",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
-   "reply_count": 2,
-   "repost_count": 11,
-   "like_count": 96,
-   "image": ""
-  },
-  {
-   "id": "2129317587129356789",
-   "text": "These need to really come out... @ParamountPics",
-   "url": "https://x.com/NCseventeen/status/2129317587129356789",
-   "created_at": "2026-12-05T20:50:48+00:00",
-   "sent_at": "2026-12-05T20:50:48+00:00",
-   "author_name": "Peter Ncseventeen (Scanners Inc)",
-   "author_handle": "NCseventeen",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 3,
-   "like_count": 18,
-   "image": ""
   }
  ]
 }
