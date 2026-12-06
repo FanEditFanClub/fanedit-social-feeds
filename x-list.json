@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T01:06:43+00:00",
+ "updated_at": "2026-12-06T01:21:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2129384075207352439",
+   "text": "S1 E10 'A Hit Is a Hit' | 470 of 616",
+   "url": "https://x.com/SopranosOrder/status/2129384075207352439",
+   "created_at": "2026-12-06T01:15:00+00:00",
+   "sent_at": "2026-12-06T01:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HYyYOUNWQAAMwoP.jpg"
+  },
+  {
    "id": "2129380301101260974",
    "text": "S1 E10 'A Hit Is a Hit' | 469 of 616",
    "url": "https://x.com/SopranosOrder/status/2129380301101260974",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HYyYLRvWgAA7_6v.jpg"
   },
   {
@@ -55,20 +69,6 @@
    "image": ""
   },
   {
-   "id": "2129376525762150583",
-   "text": "S1 E10 'A Hit Is a Hit' | 468 of 616",
-   "url": "https://x.com/SopranosOrder/status/2129376525762150583",
-   "created_at": "2026-12-06T00:45:00+00:00",
-   "sent_at": "2026-12-06T00:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 2,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HYyYHZCW0AEHaAn.jpg"
-  },
-  {
    "id": "2129366792149876939",
    "text": "Make it happen! I could use a bigger Tesla Home. #TeslaVanLife",
    "url": "https://x.com/CarsonGallo/status/2129366792149876939",
@@ -81,20 +81,6 @@
    "repost_count": 0,
    "like_count": 4,
    "image": ""
-  },
-  {
-   "id": "2129349477634875409",
-   "text": "Fired the slop cannon for the first time.",
-   "url": "https://x.com/TheManlet_King/status/2129349477634875409",
-   "created_at": "2026-12-05T22:57:31+00:00",
-   "sent_at": "2026-12-05T22:57:31+00:00",
-   "author_name": "Manlet King \u2629",
-   "author_handle": "TheManlet_King",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 5,
-   "repost_count": 9,
-   "like_count": 98,
-   "image": "https://pbs.twimg.com/amplify_video_thumb/2129348505969836032/img/OUpDUIR5IFftlBL4.jpg"
   },
   {
    "id": "2129339751027085382",
@@ -121,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 1,
    "repost_count": 6,
-   "like_count": 56,
+   "like_count": 57,
    "image": ""
   },
   {
@@ -163,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 2,
    "repost_count": 7,
-   "like_count": 131,
+   "like_count": 137,
    "image": ""
   },
   {
@@ -175,10 +161,24 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 53,
+   "reply_count": 54,
    "repost_count": 8,
-   "like_count": 306,
+   "like_count": 333,
    "image": ""
+  },
+  {
+   "id": "2129253832001720531",
+   "text": "heated rivalry wrapped filming which means hollanov will be coming home SO SOON",
+   "url": "https://x.com/uhbucky/status/2129253832001720531",
+   "created_at": "2026-12-05T16:37:27+00:00",
+   "sent_at": "2026-12-05T16:37:27+00:00",
+   "author_name": "mellie",
+   "author_handle": "uhbucky",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 200,
+   "like_count": 1764,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/1965075403699023872/img/Z0QODL-bty7nOL89.jpg"
   }
  ]
 }
