@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T15:36:41+00:00",
+ "updated_at": "2026-12-06T15:51:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2129603018563932638",
+   "text": "S1 E10 'A Hit Is a Hit' | 528 of 616",
+   "url": "https://x.com/SopranosOrder/status/2129603018563932638",
+   "created_at": "2026-12-06T15:45:00+00:00",
+   "sent_at": "2026-12-06T15:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HYybKgPXMAA-00s.jpg"
+  },
+  {
    "id": "2129600756592304427",
    "text": "I like Returns but it\u2019s boring as fk.\n\nOne good scene doesn\u2019t make a movie great either",
    "url": "https://x.com/StebobM/status/2129600756592304427",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": ""
   },
   {
@@ -69,20 +83,6 @@
    "image": ""
   },
   {
-   "id": "2129595468057657467",
-   "text": "S1 E10 'A Hit Is a Hit' | 526 of 616",
-   "url": "https://x.com/SopranosOrder/status/2129595468057657467",
-   "created_at": "2026-12-06T15:15:00+00:00",
-   "sent_at": "2026-12-06T15:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HYybEKRWEAAWOWt.jpg"
-  },
-  {
    "id": "2129554802568777765",
    "text": "Theo Von side character",
    "url": "https://x.com/TheManlet_King/status/2129554802568777765",
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 3,
    "repost_count": 3,
-   "like_count": 63,
+   "like_count": 70,
    "image": ""
   },
   {
@@ -135,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 1,
    "repost_count": 24,
-   "like_count": 186,
+   "like_count": 187,
    "image": "https://pbs.twimg.com/media/HY0pYsgWwAA780d.png"
   },
   {
