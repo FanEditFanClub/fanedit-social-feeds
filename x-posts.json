@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T17:06:58+00:00",
+ "updated_at": "2026-12-06T17:22:01+00:00",
  "source": "syndication, buffer fallback",
  "profile": {
   "name": "Fan Edit Fan Club",
@@ -7,6 +7,21 @@
   "picture": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2129625856746078520",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - The Dark Knight Saga Recut (NJVC).\n\nhttps://www.reddit.com/r/fanedits/comments/1ycnlvs/the_dark_knight_saga_recut_njvc/",
+   "url": "https://x.com/FanEditFanClub/status/2129625856746078520",
+   "sent_at": "2026-12-06T17:15:45+00:00",
+   "created_at": "2026-12-06T17:15:45+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "",
+   "source": "syndication"
+  },
   {
    "id": "2129610756769390773",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - Out Now: WATCHMEN: The Ultimate Graphic JayXtended Squid Cut (Open Matte) V3.5.\n\nhttps://www.reddit.com/r/fanedits/comments/1ycmej5/out_now_watchmen_the_ultimate_graphic_jayxtended/",
@@ -141,21 +156,6 @@
    "like_count": 0,
    "image": "",
    "source": "syndication"
-  },
-  {
-   "id": "2129378727691702462",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Blade Runner 2099: The Final Cut (Parts One and Two) Currently in development.\n\nhttps://www.reddit.com/r/moviesremastered/comments/1ychcs8/blade_runner_2099_the_final_cut_parts_one_and_two/",
-   "url": "https://x.com/2072539271450312704/status/2129378727691702462",
-   "sent_at": "2026-12-06T00:53:45+00:00",
-   "created_at": "2026-12-06T00:53:45+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "",
-   "source": "buffer"
   }
  ]
 }
