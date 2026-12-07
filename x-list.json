@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T00:21:39+00:00",
+ "updated_at": "2026-12-07T00:36:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2129735139672633659",
+   "text": "S1 E10 'A Hit Is a Hit' | 563 of 616",
+   "url": "https://x.com/SopranosOrder/status/2129735139672633659",
+   "created_at": "2026-12-07T00:30:00+00:00",
+   "sent_at": "2026-12-07T00:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HY2vvPYW8AAKwDN.jpg"
+  },
+  {
+   "id": "2129733272443711616",
+   "text": "how my finished file looks with the beats lined up! usually I\u2019d mark the song as well but the beats in this one were extremely visually clear. very happy with how this edit came out I\u2019m excited to post :)",
+   "url": "https://x.com/uhbucky/status/2129733272443711616",
+   "created_at": "2026-12-07T00:22:35+00:00",
+   "sent_at": "2026-12-07T00:22:35+00:00",
+   "author_name": "mellie",
+   "author_handle": "uhbucky",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
+   "reply_count": 1,
+   "repost_count": 0,
+   "like_count": 5,
+   "image": "https://pbs.twimg.com/media/HY5VH61WwAEuGrJ.jpg"
+  },
+  {
    "id": "2129731363502760359",
    "text": "S1 E10 'A Hit Is a Hit' | 562 of 616",
    "url": "https://x.com/SopranosOrder/status/2129731363502760359",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": "https://pbs.twimg.com/media/HY2vsi1XgAAixUc.jpg"
-  },
-  {
-   "id": "2129727591305093423",
-   "text": "S1 E10 'A Hit Is a Hit' | 561 of 616",
-   "url": "https://x.com/SopranosOrder/status/2129727591305093423",
-   "created_at": "2026-12-07T00:00:00+00:00",
-   "sent_at": "2026-12-07T00:00:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HY2vo13WoAA-E9E.jpg"
   },
   {
    "id": "2129726812879999382",
@@ -77,9 +91,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 3,
+   "reply_count": 5,
    "repost_count": 2,
-   "like_count": 17,
+   "like_count": 21,
    "image": ""
   },
   {
@@ -107,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 10,
-   "like_count": 171,
+   "like_count": 173,
    "image": "https://pbs.twimg.com/media/HY36TKKXoAAicuE.jpg"
   },
   {
@@ -120,8 +134,8 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 8,
-   "repost_count": 82,
-   "like_count": 770,
+   "repost_count": 83,
+   "like_count": 788,
    "image": "https://pbs.twimg.com/media/HY35r8fXYAAnJAj.jpg"
   },
   {
@@ -134,8 +148,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 11,
-   "repost_count": 110,
-   "like_count": 3017,
+   "repost_count": 115,
+   "like_count": 3167,
    "image": "https://pbs.twimg.com/media/HY348KHX0AAX7Ms.jpg"
   },
   {
