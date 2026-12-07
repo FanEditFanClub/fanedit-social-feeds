@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T11:36:41+00:00",
+ "updated_at": "2026-12-07T11:51:43+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2129905007831208022",
+   "text": "S1 E10 'A Hit Is a Hit' | 608 of 616",
+   "url": "https://x.com/SopranosOrder/status/2129905007831208022",
+   "created_at": "2026-12-07T11:45:00+00:00",
+   "sent_at": "2026-12-07T11:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HY2yBPIXEAE26h5.jpg"
+  },
+  {
+   "id": "2129903136760336622",
+   "text": "Things that make me \ud83e\udd26\u200d\u2642\ufe0f in DCU pitches from YouTubers:\n\n- they talk about building the trinity yet sideline Superman again;\n- they always talk about doing the Hawkgirl/John Stewart romance from the DCAU yet don\u2019t realise Kendra is not Shayera\n- they still have niche projects",
+   "url": "https://x.com/StebobM/status/2129903136760336622",
+   "created_at": "2026-12-07T11:37:34+00:00",
+   "sent_at": "2026-12-07T11:37:34+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/tweet_video_thumb/HY7vnF7WYAAGP98.jpg"
+  },
+  {
    "id": "2129900981169357164",
    "text": "S1 E10 'A Hit Is a Hit' | 607 of 616",
    "url": "https://x.com/SopranosOrder/status/2129900981169357164",
@@ -25,20 +53,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": "https://pbs.twimg.com/media/HY2x-CpXMAAicHZ.jpg"
-  },
-  {
-   "id": "2129897458826367437",
-   "text": "S1 E10 'A Hit Is a Hit' | 606 of 616",
-   "url": "https://x.com/SopranosOrder/status/2129897458826367437",
-   "created_at": "2026-12-07T11:15:00+00:00",
-   "sent_at": "2026-12-07T11:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HY2x6vbWgAA8tMk.jpg"
   },
   {
    "id": "2129855557070622996",
@@ -79,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 3,
    "image": ""
   },
   {
@@ -92,8 +106,8 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 1,
-   "repost_count": 37,
-   "like_count": 211,
+   "repost_count": 38,
+   "like_count": 221,
    "image": "https://pbs.twimg.com/media/HY6HtuaXgAAyXuP.png"
   },
   {
@@ -106,8 +120,8 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
-   "repost_count": 11,
-   "like_count": 138,
+   "repost_count": 12,
+   "like_count": 143,
    "image": ""
   },
   {
