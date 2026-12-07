@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T08:36:40+00:00",
+ "updated_at": "2026-12-07T08:51:39+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2129859709674869140",
+   "text": "S1 E10 'A Hit Is a Hit' | 596 of 616",
+   "url": "https://x.com/SopranosOrder/status/2129859709674869140",
+   "created_at": "2026-12-07T08:45:00+00:00",
+   "sent_at": "2026-12-07T08:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HY2xba_W0AA5-Pe.jpg"
+  },
   {
    "id": "2129855938173567238",
    "text": "S1 E10 'A Hit Is a Hit' | 595 of 616",
@@ -39,20 +53,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2129852159512478062",
-   "text": "S1 E10 'A Hit Is a Hit' | 594 of 616",
-   "url": "https://x.com/SopranosOrder/status/2129852159512478062",
-   "created_at": "2026-12-07T08:15:00+00:00",
-   "sent_at": "2026-12-07T08:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HY2xUGPW0AAIYQw.jpg"
   },
   {
    "id": "2129840457391759431",
@@ -92,8 +92,8 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 1,
-   "repost_count": 27,
-   "like_count": 137,
+   "repost_count": 28,
+   "like_count": 143,
    "image": "https://pbs.twimg.com/media/HY6HtuaXgAAyXuP.png"
   },
   {
@@ -106,8 +106,8 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
-   "repost_count": 7,
-   "like_count": 99,
+   "repost_count": 8,
+   "like_count": 104,
    "image": ""
   },
   {
