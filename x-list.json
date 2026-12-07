@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T01:06:40+00:00",
+ "updated_at": "2026-12-07T01:21:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2129746463353872549",
+   "text": "S1 E10 'A Hit Is a Hit' | 566 of 616",
+   "url": "https://x.com/SopranosOrder/status/2129746463353872549",
+   "created_at": "2026-12-07T01:15:00+00:00",
+   "sent_at": "2026-12-07T01:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 4,
+   "image": "https://pbs.twimg.com/media/HY2v5wiXUAAvD0s.jpg"
+  },
+  {
    "id": "2129742696294068581",
    "text": "S1 E10 'A Hit Is a Hit' | 565 of 616",
    "url": "https://x.com/SopranosOrder/status/2129742696294068581",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 3,
+   "like_count": 5,
    "image": "https://pbs.twimg.com/media/HY2v3JXWgAE3Lpc.jpg"
   },
   {
@@ -41,20 +55,6 @@
    "image": ""
   },
   {
-   "id": "2129738913199870328",
-   "text": "S1 E10 'A Hit Is a Hit' | 564 of 616",
-   "url": "https://x.com/SopranosOrder/status/2129738913199870328",
-   "created_at": "2026-12-07T00:45:00+00:00",
-   "sent_at": "2026-12-07T00:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 7,
-   "image": "https://pbs.twimg.com/media/HY2vzmLX0AAod7-.jpg"
-  },
-  {
    "id": "2129733272443711616",
    "text": "how my finished file looks with the beats lined up! usually I\u2019d mark the song as well but the beats in this one were extremely visually clear. very happy with how this edit came out I\u2019m excited to post :)",
    "url": "https://x.com/uhbucky/status/2129733272443711616",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 2,
    "repost_count": 0,
-   "like_count": 13,
+   "like_count": 17,
    "image": "https://pbs.twimg.com/media/HY5VH61WwAEuGrJ.jpg"
   },
   {
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 5,
    "repost_count": 3,
-   "like_count": 26,
+   "like_count": 27,
    "image": ""
   },
   {
@@ -121,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 11,
-   "like_count": 179,
+   "like_count": 181,
    "image": "https://pbs.twimg.com/media/HY36TKKXoAAicuE.jpg"
   },
   {
@@ -134,8 +134,8 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 8,
-   "repost_count": 88,
-   "like_count": 836,
+   "repost_count": 90,
+   "like_count": 866,
    "image": "https://pbs.twimg.com/media/HY35r8fXYAAnJAj.jpg"
   },
   {
@@ -147,9 +147,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 12,
-   "repost_count": 129,
-   "like_count": 3468,
+   "reply_count": 13,
+   "repost_count": 134,
+   "like_count": 3605,
    "image": "https://pbs.twimg.com/media/HY348KHX0AAX7Ms.jpg"
   },
   {
@@ -161,8 +161,8 @@
    "author_name": "Man of Stevenmas \ud83c\udf84",
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
+   "reply_count": 1,
+   "repost_count": 1,
    "like_count": 7,
    "image": ""
   }
