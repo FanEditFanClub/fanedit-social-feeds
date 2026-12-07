@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T09:21:40+00:00",
+ "updated_at": "2026-12-07T09:36:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2129871039098163658",
+   "text": "S1 E10 'A Hit Is a Hit' | 599 of 616",
+   "url": "https://x.com/SopranosOrder/status/2129871039098163658",
+   "created_at": "2026-12-07T09:30:01+00:00",
+   "sent_at": "2026-12-07T09:30:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HY2xj8SW0AAmiiz.jpg"
+  },
+  {
    "id": "2129867259489235286",
    "text": "S1 E10 'A Hit Is a Hit' | 598 of 616",
    "url": "https://x.com/SopranosOrder/status/2129867259489235286",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": "https://pbs.twimg.com/media/HY2xhXvWsAA1gyO.jpg"
-  },
-  {
-   "id": "2129863485240815692",
-   "text": "S1 E10 'A Hit Is a Hit' | 597 of 616",
-   "url": "https://x.com/SopranosOrder/status/2129863485240815692",
-   "created_at": "2026-12-07T09:00:00+00:00",
-   "sent_at": "2026-12-07T09:00:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HY2xe2rXQAACGnU.jpg"
   },
   {
    "id": "2129855557070622996",
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 1,
    "repost_count": 30,
-   "like_count": 160,
+   "like_count": 163,
    "image": "https://pbs.twimg.com/media/HY6HtuaXgAAyXuP.png"
   },
   {
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 8,
-   "like_count": 110,
+   "like_count": 114,
    "image": ""
   },
   {
@@ -121,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 6,
    "repost_count": 0,
-   "like_count": 57,
+   "like_count": 58,
    "image": "https://pbs.twimg.com/media/HY5VH61WwAEuGrJ.jpg"
   },
   {
