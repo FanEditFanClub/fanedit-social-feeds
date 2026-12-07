@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T18:51:39+00:00",
+ "updated_at": "2026-12-07T19:06:43+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2130014479031103854",
+   "text": "S1 E11 'Nobody Knows Anything' | 21 of 652",
+   "url": "https://x.com/SopranosOrder/status/2130014479031103854",
+   "created_at": "2026-12-07T19:00:00+00:00",
+   "sent_at": "2026-12-07T19:00:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HY209QxXcAA_aFw.jpg"
+  },
+  {
+   "id": "2130013885726109973",
+   "text": "ilya was so excited to be as affectionate and lovey dovey as he wanted with his baby :((",
+   "url": "https://x.com/uhbucky/status/2130013885726109973",
+   "created_at": "2026-12-07T18:57:38+00:00",
+   "sent_at": "2026-12-07T18:57:38+00:00",
+   "author_name": "mellie",
+   "author_handle": "uhbucky",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
+   "reply_count": 1,
+   "repost_count": 6,
+   "like_count": 50,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2006791137101524992/img/IosL_62J4B7K90s5.jpg"
+  },
+  {
    "id": "2130010704539156734",
    "text": "S1 E11 'Nobody Knows Anything' | 20 of 652",
    "url": "https://x.com/SopranosOrder/status/2130010704539156734",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HY205duXcAAXUKQ.jpg"
-  },
-  {
-   "id": "2130006931754352702",
-   "text": "S1 E11 'Nobody Knows Anything' | 19 of 652",
-   "url": "https://x.com/SopranosOrder/status/2130006931754352702",
-   "created_at": "2026-12-07T18:30:00+00:00",
-   "sent_at": "2026-12-07T18:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HY202ZzWkAAYLxJ.jpg"
   },
   {
    "id": "2129998156746162441",
@@ -65,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 12,
-   "like_count": 177,
+   "like_count": 199,
    "image": "https://pbs.twimg.com/media/HY8_WT6WgAIbEDd.jpg"
   },
   {
@@ -79,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 43,
+   "like_count": 47,
    "image": ""
   },
   {
@@ -93,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 5,
    "repost_count": 8,
-   "like_count": 286,
+   "like_count": 312,
    "image": ""
   },
   {
