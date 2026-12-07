@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T11:51:43+00:00",
+ "updated_at": "2026-12-07T12:06:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2129908800358383648",
+   "text": "S1 E10 'A Hit Is a Hit' | 609 of 616",
+   "url": "https://x.com/SopranosOrder/status/2129908800358383648",
+   "created_at": "2026-12-07T12:00:04+00:00",
+   "sent_at": "2026-12-07T12:00:04+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HY2yFDuX0AAoKWt.jpg"
+  },
+  {
    "id": "2129905007831208022",
    "text": "S1 E10 'A Hit Is a Hit' | 608 of 616",
    "url": "https://x.com/SopranosOrder/status/2129905007831208022",
@@ -25,34 +39,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": "https://pbs.twimg.com/media/HY2yBPIXEAE26h5.jpg"
-  },
-  {
-   "id": "2129903136760336622",
-   "text": "Things that make me \ud83e\udd26\u200d\u2642\ufe0f in DCU pitches from YouTubers:\n\n- they talk about building the trinity yet sideline Superman again;\n- they always talk about doing the Hawkgirl/John Stewart romance from the DCAU yet don\u2019t realise Kendra is not Shayera\n- they still have niche projects",
-   "url": "https://x.com/StebobM/status/2129903136760336622",
-   "created_at": "2026-12-07T11:37:34+00:00",
-   "sent_at": "2026-12-07T11:37:34+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/tweet_video_thumb/HY7vnF7WYAAGP98.jpg"
-  },
-  {
-   "id": "2129900981169357164",
-   "text": "S1 E10 'A Hit Is a Hit' | 607 of 616",
-   "url": "https://x.com/SopranosOrder/status/2129900981169357164",
-   "created_at": "2026-12-07T11:29:00+00:00",
-   "sent_at": "2026-12-07T11:29:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HY2x-CpXMAAicHZ.jpg"
   },
   {
    "id": "2129855557070622996",
@@ -106,8 +92,8 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 1,
-   "repost_count": 38,
-   "like_count": 221,
+   "repost_count": 40,
+   "like_count": 229,
    "image": "https://pbs.twimg.com/media/HY6HtuaXgAAyXuP.png"
   },
   {
@@ -120,23 +106,9 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
-   "repost_count": 12,
-   "like_count": 143,
+   "repost_count": 14,
+   "like_count": 147,
    "image": ""
-  },
-  {
-   "id": "2129733272443711616",
-   "text": "how my finished file looks with the beats lined up! usually I\u2019d mark the song as well but the beats in this one were extremely visually clear. very happy with how this edit came out I\u2019m excited to post :)",
-   "url": "https://x.com/uhbucky/status/2129733272443711616",
-   "created_at": "2026-12-07T00:22:35+00:00",
-   "sent_at": "2026-12-07T00:22:35+00:00",
-   "author_name": "mellie",
-   "author_handle": "uhbucky",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 6,
-   "repost_count": 0,
-   "like_count": 65,
-   "image": "https://pbs.twimg.com/media/HY5VH61WwAEuGrJ.jpg"
   }
  ]
 }
