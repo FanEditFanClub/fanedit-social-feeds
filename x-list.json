@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T11:51:40+00:00",
+ "updated_at": "2026-12-08T12:06:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2130271188748505539",
+   "text": "S1 E11 'Nobody Knows Anything' | 89 of 652",
+   "url": "https://x.com/SopranosOrder/status/2130271188748505539",
+   "created_at": "2026-12-08T12:00:04+00:00",
+   "sent_at": "2026-12-08T12:00:04+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZAobt9WQAACy2y.jpg"
+  },
+  {
    "id": "2130267396946415809",
    "text": "S1 E11 'Nobody Knows Anything' | 88 of 652",
    "url": "https://x.com/SopranosOrder/status/2130267396946415809",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HY-EqrjWMAAeYoT.jpg"
   },
   {
@@ -41,20 +55,6 @@
    "image": ""
   },
   {
-   "id": "2130263623042015422",
-   "text": "S1 E11 'Nobody Knows Anything' | 87 of 652",
-   "url": "https://x.com/SopranosOrder/status/2130263623042015422",
-   "created_at": "2026-12-08T11:30:00+00:00",
-   "sent_at": "2026-12-08T11:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HY-Enm2WgAAnyGF.jpg"
-  },
-  {
    "id": "2130257149557117039",
    "text": "Henry Cavill was THE draw to the show and those idiots didn\u2019t realise that",
    "url": "https://x.com/StebobM/status/2130257149557117039",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 2,
+   "like_count": 3,
    "image": ""
   },
   {
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 3,
    "image": ""
   },
   {
