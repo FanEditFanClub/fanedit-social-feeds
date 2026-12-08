@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T17:06:44+00:00",
+ "updated_at": "2026-12-08T17:21:43+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2130350442760605962",
+   "text": "S1 E11 'Nobody Knows Anything' | 110 of 652",
+   "url": "https://x.com/SopranosOrder/status/2130350442760605962",
+   "created_at": "2026-12-08T17:15:00+00:00",
+   "sent_at": "2026-12-08T17:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HZAppnuXMAAtSam.jpg"
+  },
+  {
    "id": "2130346951657013701",
    "text": "Batman Year One\n\nMy favourite Batman dialogue of all time\n\nRIP Frank Miller",
    "url": "https://x.com/StebobM/status/2130346951657013701",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 3,
+   "like_count": 6,
    "image": "https://pbs.twimg.com/media/HZCDQrgXYAAaLf9.jpg"
   },
   {
@@ -37,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HZApmuZX0AA34q_.jpg"
   },
   {
@@ -69,20 +83,6 @@
    "image": "https://pbs.twimg.com/media/HZB_pKMWEAAB1SE.jpg"
   },
   {
-   "id": "2130342893055598879",
-   "text": "S1 E11 'Nobody Knows Anything' | 108 of 652",
-   "url": "https://x.com/SopranosOrder/status/2130342893055598879",
-   "created_at": "2026-12-08T16:45:00+00:00",
-   "sent_at": "2026-12-08T16:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZApiu7WIAAlj0u.jpg"
-  },
-  {
    "id": "2130317956571599322",
    "text": "Can't wait to see what's next! \ud83d\udc99",
    "url": "https://x.com/The2019Cut/status/2130317956571599322",
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 4,
    "repost_count": 2,
-   "like_count": 104,
+   "like_count": 103,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HZBDhmIWAAAmJ1v.jpg"
   },
   {
