@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T19:21:41+00:00",
+ "updated_at": "2026-12-08T19:36:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2130385351068037608",
+   "text": "Star wars Force Arena Dengar DarfhKiraBrasilLegendes vs Sevethe Sister... https://youtu.be/Ml1biIVLDj8?si=fi6uZB97kXTMS1IA via @YouTube",
+   "url": "https://x.com/shion93Official/status/2130385351068037608",
+   "created_at": "2026-12-08T19:33:42+00:00",
+   "sent_at": "2026-12-08T19:33:42+00:00",
+   "author_name": "Shion",
+   "author_handle": "shion93Official",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1987868573885407232/tpDBd2fq_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
+   "id": "2130384668469920010",
+   "text": "S1 E11 'Nobody Knows Anything' | 119 of 652",
+   "url": "https://x.com/SopranosOrder/status/2130384668469920010",
+   "created_at": "2026-12-08T19:31:00+00:00",
+   "sent_at": "2026-12-08T19:31:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZAqCllXAAAVGSE.jpg"
+  },
+  {
    "id": "2130380642198405169",
    "text": "S1 E11 'Nobody Knows Anything' | 118 of 652",
    "url": "https://x.com/SopranosOrder/status/2130380642198405169",
@@ -25,20 +53,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": "https://pbs.twimg.com/media/HZAqAHNXYAAmehV.jpg"
-  },
-  {
-   "id": "2130376868511838526",
-   "text": "S1 E11 'Nobody Knows Anything' | 117 of 652",
-   "url": "https://x.com/SopranosOrder/status/2130376868511838526",
-   "created_at": "2026-12-08T19:00:00+00:00",
-   "sent_at": "2026-12-08T19:00:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZAp9kUWUAAIFoI.jpg"
   },
   {
    "id": "2130371959573660083",
@@ -79,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 2,
-   "like_count": 11,
+   "like_count": 12,
    "image": "https://pbs.twimg.com/media/HZCDQrgXYAAaLf9.jpg"
   },
   {
@@ -133,9 +147,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 6,
+   "reply_count": 7,
    "repost_count": 2,
-   "like_count": 115,
+   "like_count": 119,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HZBDhmIWAAAmJ1v.jpg"
   },
   {
