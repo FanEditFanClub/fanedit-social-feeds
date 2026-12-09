@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T06:21:41+00:00",
+ "updated_at": "2026-12-09T06:36:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2130550511342424388",
+   "text": "S1 E11 'Nobody Knows Anything' | 163 of 652",
+   "url": "https://x.com/SopranosOrder/status/2130550511342424388",
+   "created_at": "2026-12-09T06:30:00+00:00",
+   "sent_at": "2026-12-09T06:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZDmv5tWAAAblEH.jpg"
+  },
+  {
    "id": "2130548181658140738",
    "text": "This wouldn\u2019t shock me & it would fit with what I\u2019ve said DC should do. Fix the fanbase first give us ZSJL legacy sequel, if MOT does well let Gunn do Superman 3, release Ayer & Schumacher cuts, if The Batman Part 2 is huge make 3 etc.\n\nThen reboot with the shared universe",
    "url": "https://x.com/StebobM/status/2130548181658140738",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HZE6Rr9W8AATfk5.jpg"
   },
   {
@@ -51,22 +65,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HZDmtm8XYAAfD7t.jpg"
-  },
-  {
-   "id": "2130542966565744978",
-   "text": "S1 E11 'Nobody Knows Anything' | 161 of 652",
-   "url": "https://x.com/SopranosOrder/status/2130542966565744978",
-   "created_at": "2026-12-09T06:00:01+00:00",
-   "sent_at": "2026-12-09T06:00:01+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HZDmrT-W4AAwIwS.jpg"
   },
   {
    "id": "2130531511321362536",
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 3,
    "repost_count": 1,
-   "like_count": 28,
+   "like_count": 29,
    "image": ""
   }
  ]
