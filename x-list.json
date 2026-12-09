@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T13:51:45+00:00",
+ "updated_at": "2026-12-09T14:06:42+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2130663766463545361",
+   "text": "S1 E11 'Nobody Knows Anything' | 193 of 652",
+   "url": "https://x.com/SopranosOrder/status/2130663766463545361",
+   "created_at": "2026-12-09T14:00:02+00:00",
+   "sent_at": "2026-12-09T14:00:02+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZDoPq5XUAEayvn.jpg"
+  },
   {
    "id": "2130659731186270330",
    "text": "S1 E11 'Nobody Knows Anything' | 192 of 652",
@@ -27,20 +41,6 @@
    "image": "https://pbs.twimg.com/media/HZDoMWgXMAAnUjY.jpg"
   },
   {
-   "id": "2130656208138973495",
-   "text": "S1 E11 'Nobody Knows Anything' | 191 of 652",
-   "url": "https://x.com/SopranosOrder/status/2130656208138973495",
-   "created_at": "2026-12-09T13:30:00+00:00",
-   "sent_at": "2026-12-09T13:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZDoJabWUAAJrTi.jpg"
-  },
-  {
    "id": "2130633750627467760",
    "text": "Well deserved \ud83d\udc4f",
    "url": "https://x.com/StebobM/status/2130633750627467760",
@@ -51,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 3,
    "image": ""
   },
   {
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 5,
    "repost_count": 3,
-   "like_count": 57,
+   "like_count": 58,
    "image": ""
   }
  ]
