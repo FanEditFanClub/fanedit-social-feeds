@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T23:21:39+00:00",
+ "updated_at": "2026-12-09T23:36:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2130807203879633012",
+   "text": "S1 E11 'Nobody Knows Anything' | 231 of 652",
+   "url": "https://x.com/SopranosOrder/status/2130807203879633012",
+   "created_at": "2026-12-09T23:30:00+00:00",
+   "sent_at": "2026-12-09T23:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HZDqFgQW4AAPBdO.jpg"
+  },
+  {
+   "id": "2130806454424883283",
+   "text": "\u201cTHE FAM\u201d \u2639\ufe0f\u2639\ufe0f\u2639\ufe0f\u2639\ufe0f\u2639\ufe0f\u2639\ufe0f",
+   "url": "https://x.com/uhbucky/status/2130806454424883283",
+   "created_at": "2026-12-09T23:27:01+00:00",
+   "sent_at": "2026-12-09T23:27:01+00:00",
+   "author_name": "mellie",
+   "author_handle": "uhbucky",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
+   "reply_count": 1,
+   "repost_count": 8,
+   "like_count": 117,
+   "image": "https://pbs.twimg.com/media/HZIlLVKX0AApxzJ.jpg"
+  },
+  {
    "id": "2130803428641435798",
    "text": "S1 E11 'Nobody Knows Anything' | 230 of 652",
    "url": "https://x.com/SopranosOrder/status/2130803428641435798",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZDqC5NXoAA71HI.jpg"
-  },
-  {
-   "id": "2130799663003414923",
-   "text": "S1 E11 'Nobody Knows Anything' | 229 of 652",
-   "url": "https://x.com/SopranosOrder/status/2130799663003414923",
-   "created_at": "2026-12-09T23:00:02+00:00",
-   "sent_at": "2026-12-09T23:00:02+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
    "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HZDp_y8X0AApRNO.jpg"
+   "image": "https://pbs.twimg.com/media/HZDqC5NXoAA71HI.jpg"
   },
   {
    "id": "2130795218652008959",
@@ -77,9 +91,9 @@
    "author_name": "Man of Stevenmas \ud83c\udf84",
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 1,
    "repost_count": 1,
-   "like_count": 12,
+   "like_count": 17,
    "image": "https://pbs.twimg.com/media/HZIQrQYW0AAhveD.jpg"
   },
   {
@@ -93,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 6,
-   "like_count": 31,
+   "like_count": 32,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HZILeAXXAAAsbSj.jpg"
   },
   {
@@ -120,23 +134,9 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
-   "repost_count": 41,
-   "like_count": 633,
+   "repost_count": 40,
+   "like_count": 641,
    "image": "https://pbs.twimg.com/media/HZH8iGwWAAAvU4M.jpg"
-  },
-  {
-   "id": "2130760830866296882",
-   "text": "MY FAMILYYYY \u2639\ufe0f\u2639\ufe0f\u2639\ufe0f",
-   "url": "https://x.com/uhbucky/status/2130760830866296882",
-   "created_at": "2026-12-09T20:25:44+00:00",
-   "sent_at": "2026-12-09T20:25:44+00:00",
-   "author_name": "mellie",
-   "author_handle": "uhbucky",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 18,
-   "like_count": 270,
-   "image": "https://pbs.twimg.com/amplify_video_thumb/2130760188135129088/img/eyJj5AkQ_1lGw3M5.jpg"
   },
   {
    "id": "2130694215269339481",
