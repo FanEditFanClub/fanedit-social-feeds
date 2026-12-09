@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T15:36:44+00:00",
+ "updated_at": "2026-12-09T15:51:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2130690181514788903",
+   "text": "S1 E11 'Nobody Knows Anything' | 200 of 652",
+   "url": "https://x.com/SopranosOrder/status/2130690181514788903",
+   "created_at": "2026-12-09T15:45:00+00:00",
+   "sent_at": "2026-12-09T15:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZDolZqWoAE98S7.jpg"
+  },
   {
    "id": "2130686411682496517",
    "text": "S1 E11 'Nobody Knows Anything' | 199 of 652",
@@ -35,24 +49,10 @@
    "author_name": "mellie",
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 1,
    "repost_count": 0,
-   "like_count": 22,
+   "like_count": 47,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HZG2wJgWgAAEOAY.jpg"
-  },
-  {
-   "id": "2130682633336049962",
-   "text": "S1 E11 'Nobody Knows Anything' | 198 of 652",
-   "url": "https://x.com/SopranosOrder/status/2130682633336049962",
-   "created_at": "2026-12-09T15:15:00+00:00",
-   "sent_at": "2026-12-09T15:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HZDoehRXwAAZgdZ.jpg"
   },
   {
    "id": "2130633750627467760",
@@ -64,7 +64,7 @@
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
+   "repost_count": 1,
    "like_count": 3,
    "image": ""
   },
@@ -121,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 6,
    "repost_count": 3,
-   "like_count": 75,
+   "like_count": 77,
    "image": ""
   }
  ]
