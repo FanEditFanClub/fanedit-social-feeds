@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T21:36:41+00:00",
+ "updated_at": "2026-12-09T21:51:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2130781030013673565",
+   "text": "S1 E11 'Nobody Knows Anything' | 224 of 652",
+   "url": "https://x.com/SopranosOrder/status/2130781030013673565",
+   "created_at": "2026-12-09T21:46:00+00:00",
+   "sent_at": "2026-12-09T21:46:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZDpvuKXEAAsHZl.jpg"
+  },
+  {
    "id": "2130778196119363988",
    "text": "Oh man. Oh the music turned out PERFECT. Oh this is going to be good. I can't believe it. EXACTLY what I had in mind. And the images I'm curating for the video. Just phenomenal. Simply sublime.",
    "url": "https://x.com/TheManlet_King/status/2130778196119363988",
@@ -22,8 +36,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
+   "repost_count": 1,
+   "like_count": 10,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HZILeAXXAAAsbSj.jpg"
   },
   {
@@ -37,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": "https://pbs.twimg.com/media/HZDps9nWwAAoLlP.jpg"
   },
   {
@@ -50,23 +64,9 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 2,
-   "repost_count": 4,
-   "like_count": 43,
+   "repost_count": 5,
+   "like_count": 75,
    "image": "https://pbs.twimg.com/media/HZII91uWsAARKcP.jpg"
-  },
-  {
-   "id": "2130773480387809495",
-   "text": "S1 E11 'Nobody Knows Anything' | 222 of 652",
-   "url": "https://x.com/SopranosOrder/status/2130773480387809495",
-   "created_at": "2026-12-09T21:16:00+00:00",
-   "sent_at": "2026-12-09T21:16:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 5,
-   "image": "https://pbs.twimg.com/media/HZDpohUW4AAJlIX.jpg"
   },
   {
    "id": "2130769139199324462",
@@ -92,8 +92,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
-   "repost_count": 31,
-   "like_count": 453,
+   "repost_count": 33,
+   "like_count": 503,
    "image": "https://pbs.twimg.com/media/HZH8iGwWAAAvU4M.jpg"
   },
   {
@@ -135,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 2,
-   "like_count": 8,
+   "like_count": 9,
    "image": ""
   },
   {
