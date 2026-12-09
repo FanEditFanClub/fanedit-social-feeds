@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T08:21:39+00:00",
+ "updated_at": "2026-12-09T08:36:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2130580716727533590",
+   "text": "S1 E11 'Nobody Knows Anything' | 171 of 652",
+   "url": "https://x.com/SopranosOrder/status/2130580716727533590",
+   "created_at": "2026-12-09T08:30:01+00:00",
+   "sent_at": "2026-12-09T08:30:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZDnIz-XYAAjxOn.jpg"
+  },
   {
    "id": "2130576935826891109",
    "text": "S1 E11 'Nobody Knows Anything' | 170 of 652",
@@ -27,20 +41,6 @@
    "image": "https://pbs.twimg.com/media/HZDnGCmWcAEOcCw.jpg"
   },
   {
-   "id": "2130573175394369884",
-   "text": "S1 E11 'Nobody Knows Anything' | 169 of 652",
-   "url": "https://x.com/SopranosOrder/status/2130573175394369884",
-   "created_at": "2026-12-09T08:00:03+00:00",
-   "sent_at": "2026-12-09T08:00:03+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZDnCwIWkAA1kUZ.jpg"
-  },
-  {
    "id": "2130561296643051752",
    "text": "Something to consider, if Man of Tomorrow does well & Skydance like Gunn\u2019s script for the 3rd film that they may keep his script, give him a producer credit but get a new director on board to make the 3rd one. I think MOT succeeding or failing is gonna have a domino effect.",
    "url": "https://x.com/StebobM/status/2130561296643051752",
@@ -51,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 1,
    "repost_count": 0,
-   "like_count": 3,
+   "like_count": 4,
    "image": ""
   },
   {
@@ -64,8 +64,8 @@
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 8,
+   "repost_count": 2,
+   "like_count": 9,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HZE6Rr9W8AATfk5.jpg"
   },
   {
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 4,
    "repost_count": 1,
-   "like_count": 37,
+   "like_count": 38,
    "image": ""
   }
  ]
