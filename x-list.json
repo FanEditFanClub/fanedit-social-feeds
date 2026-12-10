@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T08:06:41+00:00",
+ "updated_at": "2026-12-10T08:21:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2130938936969048395",
+   "text": "People need to watch this, I\u2019m not a Gunn fan and people know how I feel about the Batman. But some people have gotta start having a common sense approach to things rather than their own biases effecting their look at logic, as Boba breaks down here.",
+   "url": "https://x.com/StebobM/status/2130938936969048395",
+   "created_at": "2026-12-10T08:13:28+00:00",
+   "sent_at": "2026-12-10T08:13:28+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2130935551763136784",
    "text": "S1 E11 'Nobody Knows Anything' | 249 of 652",
    "url": "https://x.com/SopranosOrder/status/2130935551763136784",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/media/HZF57JvWUAAAmei.jpg"
   },
   {
@@ -51,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 2,
+   "like_count": 3,
    "image": ""
   },
   {
@@ -65,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 6,
-   "like_count": 62,
+   "like_count": 64,
    "image": "https://pbs.twimg.com/media/HZJvSN-WcAAAQYo.jpg"
   },
   {
@@ -121,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2004577238646145024/FurkFK_C_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 13,
+   "like_count": 14,
    "image": "https://pbs.twimg.com/media/HZIqpo6XMAA_k0Y.jpg"
   },
   {
@@ -134,8 +148,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 2,
-   "repost_count": 83,
-   "like_count": 1650,
+   "repost_count": 84,
+   "like_count": 1683,
    "image": "https://pbs.twimg.com/media/HZIlLVKX0AApxzJ.jpg"
   },
   {
@@ -148,7 +162,7 @@
    "author_handle": "shion93Official",
    "author_avatar": "https://pbs.twimg.com/profile_images/1987868573885407232/tpDBd2fq_normal.jpg",
    "reply_count": 0,
-   "repost_count": 1,
+   "repost_count": 0,
    "like_count": 0,
    "image": ""
   },
@@ -165,20 +179,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2130783914860151277",
-   "text": "Just rewatched #Batman89, for me this is still THE Batman movie. I don\u2019t think Keaton gets enough credit for his performance as Bruce Wayne like he does as Batman.\n\nThere\u2019s such a perfect atmosphere to this film that no other Batman film captures.\n\nI want that feeling again!",
-   "url": "https://x.com/StebobM/status/2130783914860151277",
-   "created_at": "2026-12-09T21:57:28+00:00",
-   "sent_at": "2026-12-09T21:57:28+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 14,
-   "repost_count": 30,
-   "like_count": 345,
-   "image": "https://pbs.twimg.com/media/HZIQrQYW0AAhveD.jpg"
   }
  ]
 }
