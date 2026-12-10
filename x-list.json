@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T23:51:43+00:00",
+ "updated_at": "2026-12-10T00:06:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2130814761201746135",
+   "text": "S1 E11 'Nobody Knows Anything' | 233 of 652",
+   "url": "https://x.com/SopranosOrder/status/2130814761201746135",
+   "created_at": "2026-12-10T00:00:02+00:00",
+   "sent_at": "2026-12-10T00:00:02+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZF5DV3WoAA3Y3P.jpg"
+  },
+  {
+   "id": "2130813053344293061",
+   "text": "Damn it. Now I want to see Agent Stone in the MCU.",
+   "url": "https://x.com/JoshNitsche/status/2130813053344293061",
+   "created_at": "2026-12-09T23:53:15+00:00",
+   "sent_at": "2026-12-09T23:53:15+00:00",
+   "author_name": "Feline Good, P.I.",
+   "author_handle": "JoshNitsche",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2111277439284654080/QcJnHeIg_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2130812472424595823",
    "text": "typa shit that leaks that mcu fans swear will save cinema",
    "url": "https://x.com/soulfulbodyedit/status/2130812472424595823",
@@ -23,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2004577238646145024/FurkFK_C_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HZIqpo6XMAA_k0Y.jpg"
   },
   {
@@ -41,20 +69,6 @@
    "image": "https://pbs.twimg.com/media/HZDqIb2XMAAbp5z.jpg"
   },
   {
-   "id": "2130807203879633012",
-   "text": "S1 E11 'Nobody Knows Anything' | 231 of 652",
-   "url": "https://x.com/SopranosOrder/status/2130807203879633012",
-   "created_at": "2026-12-09T23:30:00+00:00",
-   "sent_at": "2026-12-09T23:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZDqFgQW4AAPBdO.jpg"
-  },
-  {
    "id": "2130806454424883283",
    "text": "\u201cTHE FAM\u201d \u2639\ufe0f\u2639\ufe0f\u2639\ufe0f\u2639\ufe0f\u2639\ufe0f\u2639\ufe0f",
    "url": "https://x.com/uhbucky/status/2130806454424883283",
@@ -63,9 +77,9 @@
    "author_name": "mellie",
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 22,
-   "like_count": 271,
+   "reply_count": 2,
+   "repost_count": 25,
+   "like_count": 432,
    "image": "https://pbs.twimg.com/media/HZIlLVKX0AApxzJ.jpg"
   },
   {
@@ -107,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 1,
    "repost_count": 1,
-   "like_count": 20,
+   "like_count": 25,
    "image": "https://pbs.twimg.com/media/HZIQrQYW0AAhveD.jpg"
   },
   {
@@ -121,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 6,
-   "like_count": 32,
+   "like_count": 34,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HZILeAXXAAAsbSj.jpg"
   },
   {
@@ -148,8 +162,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
-   "repost_count": 41,
-   "like_count": 645,
+   "repost_count": 42,
+   "like_count": 651,
    "image": "https://pbs.twimg.com/media/HZH8iGwWAAAvU4M.jpg"
   },
   {
