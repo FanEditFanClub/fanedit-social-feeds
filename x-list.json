@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T08:21:40+00:00",
+ "updated_at": "2026-12-10T08:36:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2130943350035407147",
+   "text": "S1 E11 'Nobody Knows Anything' | 250 of 652",
+   "url": "https://x.com/SopranosOrder/status/2130943350035407147",
+   "created_at": "2026-12-10T08:31:00+00:00",
+   "sent_at": "2026-12-10T08:31:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZF5-BJWMAA6GLO.jpg"
+  },
   {
    "id": "2130938936969048395",
    "text": "People need to watch this, I\u2019m not a Gunn fan and people know how I feel about the Batman. But some people have gotta start having a common sense approach to things rather than their own biases effecting their look at logic, as Boba breaks down here.",
@@ -41,20 +55,6 @@
    "image": "https://pbs.twimg.com/media/HZF57JvWUAAAmei.jpg"
   },
   {
-   "id": "2130927998408827005",
-   "text": "S1 E11 'Nobody Knows Anything' | 248 of 652",
-   "url": "https://x.com/SopranosOrder/status/2130927998408827005",
-   "created_at": "2026-12-10T07:30:00+00:00",
-   "sent_at": "2026-12-10T07:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HZF53x0XkAE8FqH.jpg"
-  },
-  {
    "id": "2130915049837564095",
    "text": "\ud83d\udc40 #ManofTomorrow",
    "url": "https://x.com/StebobM/status/2130915049837564095",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 3,
+   "like_count": 4,
    "image": ""
   },
   {
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 6,
-   "like_count": 64,
+   "like_count": 68,
    "image": "https://pbs.twimg.com/media/HZJvSN-WcAAAQYo.jpg"
   },
   {
@@ -148,8 +148,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 2,
-   "repost_count": 84,
-   "like_count": 1683,
+   "repost_count": 85,
+   "like_count": 1707,
    "image": "https://pbs.twimg.com/media/HZIlLVKX0AApxzJ.jpg"
   },
   {
