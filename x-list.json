@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T13:51:41+00:00",
+ "updated_at": "2026-12-10T14:06:39+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2131026150625571047",
+   "text": "S1 E11 'Nobody Knows Anything' | 261 of 652",
+   "url": "https://x.com/SopranosOrder/status/2131026150625571047",
+   "created_at": "2026-12-10T14:00:01+00:00",
+   "sent_at": "2026-12-10T14:00:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HZF6itmWAAAI3OH.jpg"
+  },
+  {
    "id": "2131018597741068711",
    "text": "S1 E11 'Nobody Knows Anything' | 260 of 652",
    "url": "https://x.com/SopranosOrder/status/2131018597741068711",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 1,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HZF6fQmXwAA6Ev4.jpg"
   },
   {
@@ -37,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 2,
    "image": ""
   },
   {
@@ -69,20 +83,6 @@
    "image": ""
   },
   {
-   "id": "2131011056432504836",
-   "text": "S1 E11 'Nobody Knows Anything' | 259 of 652",
-   "url": "https://x.com/SopranosOrder/status/2131011056432504836",
-   "created_at": "2026-12-10T13:00:02+00:00",
-   "sent_at": "2026-12-10T13:00:02+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZF6cOEWwAAhJvG.jpg"
-  },
-  {
    "id": "2130938936969048395",
    "text": "People need to watch this, I\u2019m not a Gunn fan and people know how I feel about the Batman. But some people have gotta start having a common sense approach to things rather than their own biases effecting their look at logic, as Boba breaks down here.",
    "url": "https://x.com/StebobM/status/2130938936969048395",
@@ -106,8 +106,8 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
-   "repost_count": 9,
-   "like_count": 107,
+   "repost_count": 10,
+   "like_count": 111,
    "image": "https://pbs.twimg.com/media/HZJvSN-WcAAAQYo.jpg"
   },
   {
@@ -135,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 3,
    "repost_count": 1,
-   "like_count": 127,
+   "like_count": 128,
    "image": "https://pbs.twimg.com/media/HZJYMc_XsAAylAt.jpg"
   },
   {
@@ -177,7 +177,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 2,
    "repost_count": 93,
-   "like_count": 1994,
+   "like_count": 2001,
    "image": "https://pbs.twimg.com/media/HZIlLVKX0AApxzJ.jpg"
   }
  ]
