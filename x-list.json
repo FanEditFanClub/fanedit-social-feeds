@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T16:36:42+00:00",
+ "updated_at": "2026-12-11T16:51:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2131430057256112631",
+   "text": "S1 E11 'Nobody Knows Anything' | 352 of 655",
+   "url": "https://x.com/SopranosOrder/status/2131430057256112631",
+   "created_at": "2026-12-11T16:45:00+00:00",
+   "sent_at": "2026-12-11T16:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZNOpiyWsAA4nHy.jpg"
+  },
+  {
+   "id": "2131428548049060001",
+   "text": "this is the most 14 year old boy shit I\u2019ve ever seen actually it\u2019s the demigod equivalent of jumping to hit the doorframe in front of your friends",
+   "url": "https://x.com/uhbucky/status/2131428548049060001",
+   "created_at": "2026-12-11T16:39:00+00:00",
+   "sent_at": "2026-12-11T16:39:00+00:00",
+   "author_name": "mellie",
+   "author_handle": "uhbucky",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 17,
+   "image": ""
+  },
+  {
    "id": "2131426286161600973",
    "text": "S1 E11 'Nobody Knows Anything' | 351 of 655",
    "url": "https://x.com/SopranosOrder/status/2131426286161600973",
@@ -23,36 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HZNOmesX0AATEuN.jpg"
-  },
-  {
-   "id": "2131426251889836534",
-   "text": "THE POINT IS INSANE",
-   "url": "https://x.com/uhbucky/status/2131426251889836534",
-   "created_at": "2026-12-11T16:29:53+00:00",
-   "sent_at": "2026-12-11T16:29:53+00:00",
-   "author_name": "mellie",
-   "author_handle": "uhbucky",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 5,
-   "image": "https://pbs.twimg.com/amplify_video_thumb/2131426238367465472/img/sTgaqHlY1l-Ui1ll.jpg"
-  },
-  {
-   "id": "2131422507844473170",
-   "text": "S1 E11 'Nobody Knows Anything' | 350 of 655",
-   "url": "https://x.com/SopranosOrder/status/2131422507844473170",
-   "created_at": "2026-12-11T16:15:00+00:00",
-   "sent_at": "2026-12-11T16:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HZNOjqeXQAACYia.jpg"
   },
   {
    "id": "2131412524364870138",
@@ -78,8 +78,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
-   "repost_count": 30,
-   "like_count": 184,
+   "repost_count": 50,
+   "like_count": 338,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HZRMPGIWoAAt07a.jpg"
   },
   {
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2058641541611040768/eo77umox_normal.jpg",
    "reply_count": 2,
    "repost_count": 1,
-   "like_count": 26,
+   "like_count": 29,
    "image": "https://pbs.twimg.com/media/HZQuTLxWQAA-zaf.jpg"
   },
   {
@@ -105,9 +105,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 5,
-   "repost_count": 17,
-   "like_count": 156,
+   "reply_count": 7,
+   "repost_count": 19,
+   "like_count": 173,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2131357041654460416/img/4CxZwUlZjRIKhfgu.jpg"
   },
   {
@@ -177,7 +177,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 5,
    "repost_count": 79,
-   "like_count": 1671,
+   "like_count": 1679,
    "image": "https://pbs.twimg.com/media/HZOtw1TWMAAjX-K.jpg"
   }
  ]
