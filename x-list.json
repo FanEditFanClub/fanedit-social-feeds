@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T10:06:41+00:00",
+ "updated_at": "2026-12-11T10:21:49+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2131331911117324446",
+   "text": "S1 E11 'Nobody Knows Anything' | 326 of 655",
+   "url": "https://x.com/SopranosOrder/status/2131331911117324446",
+   "created_at": "2026-12-11T10:15:00+00:00",
+   "sent_at": "2026-12-11T10:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZNNaGcXIAEbI5c.jpg"
+  },
+  {
    "id": "2131328387390300541",
    "text": "S1 E11 'Nobody Knows Anything' | 325 of 655",
    "url": "https://x.com/SopranosOrder/status/2131328387390300541",
@@ -22,8 +36,8 @@
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 1,
+   "repost_count": 2,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HZNNXZEWEAAvz_R.jpg"
   },
   {
@@ -53,20 +67,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2131324360514498928",
-   "text": "S1 E11 'Nobody Knows Anything' | 324 of 655",
-   "url": "https://x.com/SopranosOrder/status/2131324360514498928",
-   "created_at": "2026-12-11T09:45:00+00:00",
-   "sent_at": "2026-12-11T09:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HZNNUAqXoAAianU.jpg"
   },
   {
    "id": "2131289829677601020",
@@ -106,8 +106,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
-   "repost_count": 47,
-   "like_count": 936,
+   "repost_count": 48,
+   "like_count": 943,
    "image": "https://pbs.twimg.com/media/HZOtw1TWMAAjX-K.jpg"
   },
   {
