@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T22:51:40+00:00",
+ "updated_at": "2026-12-11T23:06:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2131524432841543981",
+   "text": "S1 E11 'Nobody Knows Anything' | 377 of 655",
+   "url": "https://x.com/SopranosOrder/status/2131524432841543981",
+   "created_at": "2026-12-11T23:00:01+00:00",
+   "sent_at": "2026-12-11T23:00:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HZNP-etXQAAQgb0.jpg"
+  },
+  {
    "id": "2131520653547405325",
    "text": "S1 E11 'Nobody Knows Anything' | 376 of 655",
    "url": "https://x.com/SopranosOrder/status/2131520653547405325",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 1,
    "image": "https://pbs.twimg.com/media/HZNPzbWWQAAKN-9.jpg"
-  },
-  {
-   "id": "2131516882113155245",
-   "text": "S1 E11 'Nobody Knows Anything' | 375 of 655",
-   "url": "https://x.com/SopranosOrder/status/2131516882113155245",
-   "created_at": "2026-12-11T22:30:01+00:00",
-   "sent_at": "2026-12-11T22:30:01+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HZNPwwLXEAAV8uE.jpg"
   },
   {
    "id": "2131497119248990613",
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
    "repost_count": 9,
-   "like_count": 204,
+   "like_count": 231,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2131484555840217088/img/uLEEIUIj6NFBzbgi.jpg"
   },
   {
@@ -92,8 +92,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 4,
-   "repost_count": 37,
-   "like_count": 631,
+   "repost_count": 39,
+   "like_count": 662,
    "image": ""
   },
   {
@@ -120,8 +120,8 @@
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 2,
-   "repost_count": 4,
-   "like_count": 88,
+   "repost_count": 5,
+   "like_count": 94,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2131419014819721218/img/DVIwbGNu9HOO6VWA.jpg"
   },
   {
@@ -134,8 +134,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
-   "repost_count": 390,
-   "like_count": 5169,
+   "repost_count": 405,
+   "like_count": 5305,
    "image": ""
   },
   {
@@ -148,23 +148,9 @@
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 2,
-   "repost_count": 1,
+   "repost_count": 0,
    "like_count": 5,
    "image": ""
-  },
-  {
-   "id": "2131389619350438096",
-   "text": "The Avengers: Infinity Dawn (2026)\n\nFan Edit\nA darker, grounded 130-min 4K HDR10 cut of The Avengers.\n- 500 cuts\n- 300 (17%) lines of dialogue/quippy bathos trimmed\n- Deleted scene opening\n- Snyder/Phase 1-inspired 35mm-textured grading\n- 7.1.4 Atmos mix with continuity motifs",
-   "url": "https://x.com/T800s_Batcave/status/2131389619350438096",
-   "created_at": "2026-12-11T14:04:19+00:00",
-   "sent_at": "2026-12-11T14:04:19+00:00",
-   "author_name": "T-800",
-   "author_handle": "T800s_Batcave",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2058641541611040768/eo77umox_normal.jpg",
-   "reply_count": 3,
-   "repost_count": 3,
-   "like_count": 150,
-   "image": "https://pbs.twimg.com/media/HZQuTLxWQAA-zaf.jpg"
   }
  ]
 }
