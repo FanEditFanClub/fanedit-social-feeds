@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T18:21:41+00:00",
+ "updated_at": "2026-12-11T18:36:39+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2131456229062946979",
+   "text": "S1 E11 'Nobody Knows Anything' | 359 of 655",
+   "url": "https://x.com/SopranosOrder/status/2131456229062946979",
+   "created_at": "2026-12-11T18:29:00+00:00",
+   "sent_at": "2026-12-11T18:29:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZNO-o8XYAAhWoc.jpg"
+  },
+  {
    "id": "2131453139635327316",
    "text": "the most feared demigod in the world by even the gods who will have a kill count in the thousands soon btw",
    "url": "https://x.com/uhbucky/status/2131453139635327316",
@@ -22,8 +36,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
-   "repost_count": 0,
-   "like_count": 7,
+   "repost_count": 1,
+   "like_count": 16,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2131309692047458304/img/NHbBI9Plud5LLXIq.jpg"
   },
   {
@@ -41,20 +55,6 @@
    "image": "https://pbs.twimg.com/media/HZNO8B6WIAAYQsC.jpg"
   },
   {
-   "id": "2131448941111836881",
-   "text": "S1 E11 'Nobody Knows Anything' | 357 of 655",
-   "url": "https://x.com/SopranosOrder/status/2131448941111836881",
-   "created_at": "2026-12-11T18:00:02+00:00",
-   "sent_at": "2026-12-11T18:00:02+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HZNO5R_WQAALrPb.jpg"
-  },
-  {
    "id": "2131444860670329202",
    "text": "One of my favourite touches in Casino Royale is Bond casually keeping his left hand in his pocket after he's lost everything, like when he first arrives, still trying to look cool and keep it together\n\nIt's only when he decides to kill Le Chiffre that his demeanour changes",
    "url": "https://x.com/tomsmason91/status/2131444860670329202",
@@ -63,9 +63,9 @@
    "author_name": "Tom Mason",
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 2,
    "repost_count": 1,
-   "like_count": 10,
+   "like_count": 16,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2131419014819721218/img/DVIwbGNu9HOO6VWA.jpg"
   },
   {
@@ -78,8 +78,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
-   "repost_count": 65,
-   "like_count": 860,
+   "repost_count": 91,
+   "like_count": 1226,
    "image": ""
   },
   {
@@ -91,9 +91,9 @@
    "author_name": "Man of Stevenmas \ud83c\udf84",
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 1,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 2,
    "image": ""
   },
   {
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2058641541611040768/eo77umox_normal.jpg",
    "reply_count": 3,
    "repost_count": 1,
-   "like_count": 74,
+   "like_count": 76,
    "image": "https://pbs.twimg.com/media/HZQuTLxWQAA-zaf.jpg"
   },
   {
