@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T03:21:40+00:00",
+ "updated_at": "2026-12-11T03:36:42+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2131229993376379285",
+   "text": "S1 E11 'Nobody Knows Anything' | 300 of 652",
+   "url": "https://x.com/SopranosOrder/status/2131229993376379285",
+   "created_at": "2026-12-11T03:30:01+00:00",
+   "sent_at": "2026-12-11T03:30:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZNLtk9WIAAMzBx.jpg"
+  },
+  {
    "id": "2131226572107710813",
    "text": "Tesla Florida Fam at Cybercab Launch! \ud83e\udd16\ud83d\ude95 @TesLatino @TampaTerpy",
    "url": "https://x.com/CarsonGallo/status/2131226572107710813",
@@ -21,9 +35,9 @@
    "author_name": "Carson J Gallo",
    "author_handle": "CarsonGallo",
    "author_avatar": "https://pbs.twimg.com/profile_images/1266408873159729158/K_iCWtor_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
+   "reply_count": 2,
+   "repost_count": 2,
+   "like_count": 6,
    "image": "https://pbs.twimg.com/media/HZOjRWIWUAEUkqd.jpg"
   },
   {
@@ -39,20 +53,6 @@
    "repost_count": 0,
    "like_count": 4,
    "image": "https://pbs.twimg.com/media/HZNLqPCXsAEPxyf.jpg"
-  },
-  {
-   "id": "2131218664447783162",
-   "text": "S1 E11 'Nobody Knows Anything' | 298 of 652",
-   "url": "https://x.com/SopranosOrder/status/2131218664447783162",
-   "created_at": "2026-12-11T02:45:00+00:00",
-   "sent_at": "2026-12-11T02:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HZNLmXTWUAAdB4U.jpg"
   },
   {
    "id": "2131210975839744329",
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 32,
+   "like_count": 34,
    "image": "https://pbs.twimg.com/media/HZOCUxOXoAAUtP5.jpg"
   },
   {
@@ -134,8 +134,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
-   "repost_count": 14,
-   "like_count": 431,
+   "repost_count": 15,
+   "like_count": 433,
    "image": ""
   },
   {
@@ -149,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 4,
    "repost_count": 80,
-   "like_count": 1060,
+   "like_count": 1063,
    "image": "https://pbs.twimg.com/media/HZMJCUYXsAEjzdR.jpg"
   },
   {
