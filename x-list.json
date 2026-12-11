@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T06:21:41+00:00",
+ "updated_at": "2026-12-11T06:36:39+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2131275286780227667",
+   "text": "S1 E11 'Nobody Knows Anything' | 311 of 655",
+   "url": "https://x.com/SopranosOrder/status/2131275286780227667",
+   "created_at": "2026-12-11T06:30:00+00:00",
+   "sent_at": "2026-12-11T06:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZNMq51WkAAQQDI.jpg"
+  },
+  {
    "id": "2131271511931539748",
    "text": "S1 E11 'Nobody Knows Anything' | 310 of 655",
    "url": "https://x.com/SopranosOrder/status/2131271511931539748",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 3,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/media/HZNMnlqXYAA5TCn.jpg"
   },
   {
@@ -41,20 +55,6 @@
    "image": "https://pbs.twimg.com/media/HZPIxPVWEAAUBG9.png"
   },
   {
-   "id": "2131267740510077395",
-   "text": "S1 E11 'Nobody Knows Anything' | 309 of 655",
-   "url": "https://x.com/SopranosOrder/status/2131267740510077395",
-   "created_at": "2026-12-11T06:00:01+00:00",
-   "sent_at": "2026-12-11T06:00:01+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 6,
-   "image": "https://pbs.twimg.com/media/HZNMkrWWgAAUmJi.jpg"
-  },
-  {
    "id": "2131238116002283879",
    "text": "\"Easiest game ever award\"",
    "url": "https://x.com/TheManlet_King/status/2131238116002283879",
@@ -64,8 +64,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
-   "repost_count": 26,
-   "like_count": 525,
+   "repost_count": 27,
+   "like_count": 568,
    "image": "https://pbs.twimg.com/media/HZOtw1TWMAAjX-K.jpg"
   },
   {
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 42,
+   "like_count": 43,
    "image": "https://pbs.twimg.com/media/HZOCUxOXoAAUtP5.jpg"
   },
   {
@@ -136,20 +136,6 @@
    "reply_count": 0,
    "repost_count": 1,
    "like_count": 4,
-   "image": ""
-  },
-  {
-   "id": "2131083969190125932",
-   "text": "New video!\n\nInside Casino Royale's early script drafts, including quotes from an interview I had with Neal Purvis and Robert Wade earlier this year!\n\nIncluding some interesting discoveries on Felix, Pierce Brosnan, and Bond's cut mentor...\n\nhttps://youtu.be/N3E-sBKW5Kk",
-   "url": "https://x.com/tomsmason91/status/2131083969190125932",
-   "created_at": "2026-12-10T17:49:46+00:00",
-   "sent_at": "2026-12-10T17:49:46+00:00",
-   "author_name": "Tom Mason",
-   "author_handle": "tomsmason91",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
-   "reply_count": 2,
-   "repost_count": 4,
-   "like_count": 30,
    "image": ""
   }
  ]
