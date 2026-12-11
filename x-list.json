@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T10:36:45+00:00",
+ "updated_at": "2026-12-11T10:51:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2131339208149066039",
+   "text": "S1 E11 'Nobody Knows Anything' | 328 of 655",
+   "url": "https://x.com/SopranosOrder/status/2131339208149066039",
+   "created_at": "2026-12-11T10:44:00+00:00",
+   "sent_at": "2026-12-11T10:44:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZNNgAaW8AA38Dz.jpg"
+  },
+  {
    "id": "2131335690466033869",
    "text": "S1 E11 'Nobody Knows Anything' | 327 of 655",
    "url": "https://x.com/SopranosOrder/status/2131335690466033869",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 2,
    "image": "https://pbs.twimg.com/media/HZNNc_OWsAAGidh.jpg"
-  },
-  {
-   "id": "2131331911117324446",
-   "text": "S1 E11 'Nobody Knows Anything' | 326 of 655",
-   "url": "https://x.com/SopranosOrder/status/2131331911117324446",
-   "created_at": "2026-12-11T10:15:00+00:00",
-   "sent_at": "2026-12-11T10:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZNNaGcXIAEbI5c.jpg"
   },
   {
    "id": "2131327383974171022",
@@ -106,8 +106,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
-   "repost_count": 51,
-   "like_count": 969,
+   "repost_count": 52,
+   "like_count": 997,
    "image": "https://pbs.twimg.com/media/HZOtw1TWMAAjX-K.jpg"
   },
   {
