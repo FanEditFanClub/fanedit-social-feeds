@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T11:51:40+00:00",
+ "updated_at": "2026-12-11T12:06:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2131358337392402861",
+   "text": "S1 E11 'Nobody Knows Anything' | 333 of 655",
+   "url": "https://x.com/SopranosOrder/status/2131358337392402861",
+   "created_at": "2026-12-11T12:00:01+00:00",
+   "sent_at": "2026-12-11T12:00:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZNNwOKWkAAIZxz.jpg"
+  },
+  {
+   "id": "2131357630547333601",
+   "text": "The Coal Mines are getting bigger and so is Theo.",
+   "url": "https://x.com/TheManlet_King/status/2131357630547333601",
+   "created_at": "2026-12-11T11:57:12+00:00",
+   "sent_at": "2026-12-11T11:57:12+00:00",
+   "author_name": "Manlet King \u2629",
+   "author_handle": "TheManlet_King",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 3,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2131357041654460416/img/4CxZwUlZjRIKhfgu.jpg"
+  },
+  {
    "id": "2131354559456973089",
    "text": "S1 E11 'Nobody Knows Anything' | 332 of 655",
    "url": "https://x.com/SopranosOrder/status/2131354559456973089",
@@ -25,34 +53,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": "https://pbs.twimg.com/media/HZNNsEhW4AAqa6s.jpg"
-  },
-  {
-   "id": "2131351027722883492",
-   "text": "Nigga is Houngry",
-   "url": "https://x.com/TheManlet_King/status/2131351027722883492",
-   "created_at": "2026-12-11T11:30:58+00:00",
-   "sent_at": "2026-12-11T11:30:58+00:00",
-   "author_name": "Manlet King \u2629",
-   "author_handle": "TheManlet_King",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/amplify_video_thumb/2131349716365422592/img/5R5TDR9590H34MCQ.jpg"
-  },
-  {
-   "id": "2131350786806579457",
-   "text": "S1 E11 'Nobody Knows Anything' | 331 of 655",
-   "url": "https://x.com/SopranosOrder/status/2131350786806579457",
-   "created_at": "2026-12-11T11:30:00+00:00",
-   "sent_at": "2026-12-11T11:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HZNNpnmWUAAB9sc.jpg"
   },
   {
    "id": "2131342486568058972",
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 5,
+   "like_count": 6,
    "image": ""
   },
   {
@@ -120,8 +120,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 2,
-   "repost_count": 57,
-   "like_count": 1165,
+   "repost_count": 61,
+   "like_count": 1216,
    "image": "https://pbs.twimg.com/media/HZOtw1TWMAAjX-K.jpg"
   },
   {
@@ -135,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1266408873159729158/K_iCWtor_normal.jpg",
    "reply_count": 3,
    "repost_count": 3,
-   "like_count": 19,
+   "like_count": 21,
    "image": "https://pbs.twimg.com/media/HZOjRWIWUAEUkqd.jpg"
   },
   {
