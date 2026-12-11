@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T09:36:41+00:00",
+ "updated_at": "2026-12-11T09:52:06+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2131324360514498928",
+   "text": "S1 E11 'Nobody Knows Anything' | 324 of 655",
+   "url": "https://x.com/SopranosOrder/status/2131324360514498928",
+   "created_at": "2026-12-11T09:45:00+00:00",
+   "sent_at": "2026-12-11T09:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZNNUAqXoAAianU.jpg"
+  },
+  {
    "id": "2131320589210042515",
    "text": "S1 E11 'Nobody Knows Anything' | 323 of 655",
    "url": "https://x.com/SopranosOrder/status/2131320589210042515",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": "https://pbs.twimg.com/media/HZNNRLIXAAI95Li.jpg"
-  },
-  {
-   "id": "2131316811626934737",
-   "text": "S1 E11 'Nobody Knows Anything' | 322 of 655",
-   "url": "https://x.com/SopranosOrder/status/2131316811626934737",
-   "created_at": "2026-12-11T09:15:00+00:00",
-   "sent_at": "2026-12-11T09:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HZNNOVCXUAAIvkn.jpg"
   },
   {
    "id": "2131312253659906221",
@@ -106,8 +106,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
-   "repost_count": 45,
-   "like_count": 904,
+   "repost_count": 46,
+   "like_count": 924,
    "image": "https://pbs.twimg.com/media/HZOtw1TWMAAjX-K.jpg"
   },
   {
@@ -121,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1266408873159729158/K_iCWtor_normal.jpg",
    "reply_count": 3,
    "repost_count": 3,
-   "like_count": 17,
+   "like_count": 18,
    "image": "https://pbs.twimg.com/media/HZOjRWIWUAEUkqd.jpg"
   },
   {
