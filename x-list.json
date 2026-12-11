@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T20:51:47+00:00",
+ "updated_at": "2026-12-11T21:06:46+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2131494240089772468",
+   "text": "S1 E11 'Nobody Knows Anything' | 369 of 655",
+   "url": "https://x.com/SopranosOrder/status/2131494240089772468",
+   "created_at": "2026-12-11T21:00:02+00:00",
+   "sent_at": "2026-12-11T21:00:02+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZNPgJBXkAAp1WC.jpg"
+  },
   {
    "id": "2131490454713577805",
    "text": "S1 E11 'Nobody Knows Anything' | 368 of 655",
@@ -41,20 +55,6 @@
    "image": ""
   },
   {
-   "id": "2131486427968119012",
-   "text": "S1 E11 'Nobody Knows Anything' | 367 of 655",
-   "url": "https://x.com/SopranosOrder/status/2131486427968119012",
-   "created_at": "2026-12-11T20:29:00+00:00",
-   "sent_at": "2026-12-11T20:29:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HZNPX7ZWcAEK1ce.jpg"
-  },
-  {
    "id": "2131484570826453002",
    "text": "percy falling by himself\u2026\u2026 into a dangerous place\u2026.. I know that story\u2026\u2026 it comes to me like an old friend in papa\u2019s orchard",
    "url": "https://x.com/uhbucky/status/2131484570826453002",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
    "repost_count": 2,
-   "like_count": 20,
+   "like_count": 28,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2131484555840217088/img/uLEEIUIj6NFBzbgi.jpg"
   },
   {
@@ -78,8 +78,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 3,
-   "repost_count": 10,
-   "like_count": 192,
+   "repost_count": 14,
+   "like_count": 239,
    "image": ""
   },
   {
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 10,
+   "like_count": 12,
    "image": "https://pbs.twimg.com/media/HZR-_4XXgAE_uzK.jpg"
   },
   {
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 2,
    "repost_count": 4,
-   "like_count": 53,
+   "like_count": 56,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2131419014819721218/img/DVIwbGNu9HOO6VWA.jpg"
   },
   {
@@ -120,8 +120,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
-   "repost_count": 262,
-   "like_count": 3527,
+   "repost_count": 277,
+   "like_count": 3748,
    "image": ""
   },
   {
@@ -149,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2058641541611040768/eo77umox_normal.jpg",
    "reply_count": 3,
    "repost_count": 2,
-   "like_count": 122,
+   "like_count": 125,
    "image": "https://pbs.twimg.com/media/HZQuTLxWQAA-zaf.jpg"
   },
   {
