@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T12:06:39+00:00",
+ "updated_at": "2026-12-12T12:21:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2131724497547878853",
+   "text": "S1 E11 'Nobody Knows Anything' | 430 of 655",
+   "url": "https://x.com/SopranosOrder/status/2131724497547878853",
+   "created_at": "2026-12-12T12:15:00+00:00",
+   "sent_at": "2026-12-12T12:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZTE24qWMAAQxKK.jpg"
+  },
+  {
    "id": "2131720732820553783",
    "text": "S1 E11 'Nobody Knows Anything' | 429 of 655",
    "url": "https://x.com/SopranosOrder/status/2131720732820553783",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": "https://pbs.twimg.com/media/HZTEz5nWAAAIBoL.jpg"
-  },
-  {
-   "id": "2131716947167637727",
-   "text": "S1 E11 'Nobody Knows Anything' | 428 of 655",
-   "url": "https://x.com/SopranosOrder/status/2131716947167637727",
-   "created_at": "2026-12-12T11:45:00+00:00",
-   "sent_at": "2026-12-12T11:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HZTEwgyXIAAPg8S.jpg"
   },
   {
    "id": "2131696047952970136",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 2,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HZU2SdiWoAA1vnW.jpg"
   },
   {
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 1,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 3,
    "image": ""
   },
   {
@@ -121,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 11,
    "repost_count": 1,
-   "like_count": 91,
+   "like_count": 92,
    "image": ""
   }
  ]
