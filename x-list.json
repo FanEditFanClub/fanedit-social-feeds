@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T20:06:41+00:00",
+ "updated_at": "2026-12-12T20:21:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2131845293431980330",
+   "text": "S1 E11 'Nobody Knows Anything' | 462 of 655",
+   "url": "https://x.com/SopranosOrder/status/2131845293431980330",
+   "created_at": "2026-12-12T20:15:00+00:00",
+   "sent_at": "2026-12-12T20:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 4,
+   "image": "https://pbs.twimg.com/media/HZTGUiQW4AA4D2W.jpg"
+  },
+  {
    "id": "2131841520001331529",
    "text": "S1 E11 'Nobody Knows Anything' | 461 of 655",
    "url": "https://x.com/SopranosOrder/status/2131841520001331529",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 9,
+   "like_count": 16,
    "image": "https://pbs.twimg.com/media/HZTGR5PX0AEmOTx.jpg"
   },
   {
@@ -37,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 0,
-   "like_count": 6,
+   "like_count": 14,
    "image": ""
-  },
-  {
-   "id": "2131837742925443298",
-   "text": "S1 E11 'Nobody Knows Anything' | 460 of 655",
-   "url": "https://x.com/SopranosOrder/status/2131837742925443298",
-   "created_at": "2026-12-12T19:45:00+00:00",
-   "sent_at": "2026-12-12T19:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HZTGOd6W8AACFk9.jpg"
   },
   {
    "id": "2131837689246912537",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 1,
    "repost_count": 1,
-   "like_count": 2,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HZXPEyWXUAA9_Le.jpg"
   },
   {
@@ -77,9 +77,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 2,
+   "reply_count": 4,
    "repost_count": 3,
-   "like_count": 75,
+   "like_count": 86,
    "image": ""
   },
   {
@@ -92,8 +92,8 @@
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 1,
-   "repost_count": 13,
-   "like_count": 100,
+   "repost_count": 14,
+   "like_count": 103,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2131805588522774528/img/pKcUk8_rMdoUO5Pd.jpg"
   },
   {
@@ -119,9 +119,9 @@
    "author_name": "mellie",
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 152,
-   "like_count": 1223,
+   "reply_count": 2,
+   "repost_count": 163,
+   "like_count": 1319,
    "image": ""
   },
   {
@@ -158,20 +158,6 @@
    "url": "https://x.com/FanEditFanClub/status/2131647426540847276",
    "created_at": "2026-12-12T07:08:45+00:00",
    "sent_at": "2026-12-12T07:08:45+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": ""
-  },
-  {
-   "id": "2131632326861791422",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Dragon Ball Z Battle of Gods/Divine Cut (Trailer).\n\nhttps://www.reddit.com/r/fanedits/comments/1yh5a56/dragon_ball_z_battle_of_godsdivine_cut_trailer/",
-   "url": "https://x.com/FanEditFanClub/status/2131632326861791422",
-   "created_at": "2026-12-12T06:08:45+00:00",
-   "sent_at": "2026-12-12T06:08:45+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
    "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
