@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T19:51:40+00:00",
+ "updated_at": "2026-12-12T20:06:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2131841520001331529",
+   "text": "S1 E11 'Nobody Knows Anything' | 461 of 655",
+   "url": "https://x.com/SopranosOrder/status/2131841520001331529",
+   "created_at": "2026-12-12T20:00:00+00:00",
+   "sent_at": "2026-12-12T20:00:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 9,
+   "image": "https://pbs.twimg.com/media/HZTGR5PX0AEmOTx.jpg"
+  },
+  {
+   "id": "2131840590815936930",
+   "text": "Hitler would NEVER replace the view count with a Grok button.",
+   "url": "https://x.com/TheManlet_King/status/2131840590815936930",
+   "created_at": "2026-12-12T19:56:19+00:00",
+   "sent_at": "2026-12-12T19:56:19+00:00",
+   "author_name": "Manlet King \u2629",
+   "author_handle": "TheManlet_King",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
+   "reply_count": 1,
+   "repost_count": 0,
+   "like_count": 6,
+   "image": ""
+  },
+  {
    "id": "2131837742925443298",
    "text": "S1 E11 'Nobody Knows Anything' | 460 of 655",
    "url": "https://x.com/SopranosOrder/status/2131837742925443298",
@@ -23,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 3,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/media/HZTGOd6W8AACFk9.jpg"
   },
   {
@@ -37,22 +65,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 1,
    "repost_count": 1,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/tweet_video_thumb/HZXPEyWXUAA9_Le.jpg"
-  },
-  {
-   "id": "2131833968357949673",
-   "text": "S1 E11 'Nobody Knows Anything' | 459 of 655",
-   "url": "https://x.com/SopranosOrder/status/2131833968357949673",
-   "created_at": "2026-12-12T19:30:00+00:00",
-   "sent_at": "2026-12-12T19:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
    "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZTGLuvWUAAy3sa.jpg"
+   "image": "https://pbs.twimg.com/tweet_video_thumb/HZXPEyWXUAA9_Le.jpg"
   },
   {
    "id": "2131822432981791087",
@@ -64,8 +78,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 2,
-   "repost_count": 2,
-   "like_count": 67,
+   "repost_count": 3,
+   "like_count": 75,
    "image": ""
   },
   {
@@ -79,22 +93,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 1,
    "repost_count": 13,
-   "like_count": 92,
+   "like_count": 100,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2131805588522774528/img/pKcUk8_rMdoUO5Pd.jpg"
-  },
-  {
-   "id": "2131805615622443022",
-   "text": "Giving Christmas tours for visitors in my wonderful little WV town today. I can't wait until I can move here full time.",
-   "url": "https://x.com/TheManlet_King/status/2131805615622443022",
-   "created_at": "2026-12-12T17:37:20+00:00",
-   "sent_at": "2026-12-12T17:37:20+00:00",
-   "author_name": "Manlet King \u2629",
-   "author_handle": "TheManlet_King",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 2,
-   "repost_count": 0,
-   "like_count": 52,
-   "image": "https://pbs.twimg.com/media/HZWx2zuWYAAZJfR.jpg"
   },
   {
    "id": "2131762292731879590",
@@ -120,8 +120,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
-   "repost_count": 137,
-   "like_count": 1150,
+   "repost_count": 152,
+   "like_count": 1223,
    "image": ""
   },
   {
