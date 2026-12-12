@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T17:36:42+00:00",
+ "updated_at": "2026-12-12T17:51:38+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,48 @@
  },
  "posts": [
   {
+   "id": "2131807544238882910",
+   "text": "S1 E11 'Nobody Knows Anything' | 452 of 655",
+   "url": "https://x.com/SopranosOrder/status/2131807544238882910",
+   "created_at": "2026-12-12T17:45:00+00:00",
+   "sent_at": "2026-12-12T17:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HZTF39TWYAAwAXL.jpg"
+  },
+  {
+   "id": "2131806898915873171",
+   "text": "Timothy Dalton tunes into Pierce Brosnan Radio",
+   "url": "https://x.com/tomsmason91/status/2131806898915873171",
+   "created_at": "2026-12-12T17:42:26+00:00",
+   "sent_at": "2026-12-12T17:42:26+00:00",
+   "author_name": "Tom Mason",
+   "author_handle": "tomsmason91",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 7,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2131805588522774528/img/pKcUk8_rMdoUO5Pd.jpg"
+  },
+  {
+   "id": "2131805615622443022",
+   "text": "Giving Christmas tours for visitors in my wonderful little WV town today. I can't wait until I can move here full time.",
+   "url": "https://x.com/TheManlet_King/status/2131805615622443022",
+   "created_at": "2026-12-12T17:37:20+00:00",
+   "sent_at": "2026-12-12T17:37:20+00:00",
+   "author_name": "Manlet King \u2629",
+   "author_handle": "TheManlet_King",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 14,
+   "image": "https://pbs.twimg.com/media/HZWx2zuWYAAZJfR.jpg"
+  },
+  {
    "id": "2131803768983310500",
    "text": "S1 E11 'Nobody Knows Anything' | 451 of 655",
    "url": "https://x.com/SopranosOrder/status/2131803768983310500",
@@ -23,22 +65,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HZTF1KiWoAAKElK.jpg"
-  },
-  {
-   "id": "2131799994479108098",
-   "text": "S1 E11 'Nobody Knows Anything' | 450 of 655",
-   "url": "https://x.com/SopranosOrder/status/2131799994479108098",
-   "created_at": "2026-12-12T17:15:00+00:00",
-   "sent_at": "2026-12-12T17:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
    "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZTFyIjW0AA5gSo.jpg"
+   "image": "https://pbs.twimg.com/media/HZTF1KiWoAAKElK.jpg"
   },
   {
    "id": "2131762292731879590",
@@ -78,8 +106,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
-   "repost_count": 76,
-   "like_count": 595,
+   "repost_count": 82,
+   "like_count": 633,
    "image": ""
   },
   {
@@ -150,20 +178,6 @@
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 0,
-   "image": ""
-  },
-  {
-   "id": "2131612686848856232",
-   "text": "just found out lima ohio is a real place and isn\u2019t just a made up place for glee",
-   "url": "https://x.com/uhbucky/status/2131612686848856232",
-   "created_at": "2026-12-12T04:50:42+00:00",
-   "sent_at": "2026-12-12T04:50:42+00:00",
-   "author_name": "mellie",
-   "author_handle": "uhbucky",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 12,
-   "repost_count": 2,
-   "like_count": 119,
    "image": ""
   }
  ]
