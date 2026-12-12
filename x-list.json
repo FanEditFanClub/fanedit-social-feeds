@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T19:06:40+00:00",
+ "updated_at": "2026-12-12T19:21:48+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2131830193455051171",
+   "text": "S1 E11 'Nobody Knows Anything' | 458 of 655",
+   "url": "https://x.com/SopranosOrder/status/2131830193455051171",
+   "created_at": "2026-12-12T19:15:00+00:00",
+   "sent_at": "2026-12-12T19:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZTGJRPX0AAUwyP.jpg"
+  },
+  {
    "id": "2131826424722190531",
    "text": "S1 E11 'Nobody Knows Anything' | 457 of 655",
    "url": "https://x.com/SopranosOrder/status/2131826424722190531",
@@ -23,22 +37,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 1,
    "repost_count": 0,
-   "like_count": 4,
+   "like_count": 8,
    "image": "https://pbs.twimg.com/media/HZTGGycWkAAiUYS.jpg"
-  },
-  {
-   "id": "2131822643934593429",
-   "text": "S1 E11 'Nobody Knows Anything' | 456 of 655",
-   "url": "https://x.com/SopranosOrder/status/2131822643934593429",
-   "created_at": "2026-12-12T18:45:00+00:00",
-   "sent_at": "2026-12-12T18:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZTGDWyXMAAVPuK.jpg"
   },
   {
    "id": "2131822432981791087",
@@ -51,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 1,
-   "like_count": 34,
+   "like_count": 41,
    "image": ""
   },
   {
@@ -64,8 +64,8 @@
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 1,
-   "repost_count": 11,
-   "like_count": 68,
+   "repost_count": 12,
+   "like_count": 77,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2131805588522774528/img/pKcUk8_rMdoUO5Pd.jpg"
   },
   {
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 2,
    "repost_count": 0,
-   "like_count": 47,
+   "like_count": 50,
    "image": "https://pbs.twimg.com/media/HZWx2zuWYAAZJfR.jpg"
   },
   {
@@ -106,8 +106,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
-   "repost_count": 119,
-   "like_count": 958,
+   "repost_count": 123,
+   "like_count": 1019,
    "image": ""
   },
   {
