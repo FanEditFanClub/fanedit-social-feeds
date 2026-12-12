@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T21:21:40+00:00",
+ "updated_at": "2026-12-12T21:36:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2131865453492330616",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - The Avengers: Infinity Dawn (2026) - Screenshots.\n\nhttps://www.reddit.com/r/fanedits/comments/1yhgywl/the_avengers_infinity_dawn_2026_screenshots/",
+   "url": "https://x.com/FanEditFanClub/status/2131865453492330616",
+   "created_at": "2026-12-12T21:35:06+00:00",
+   "sent_at": "2026-12-12T21:35:06+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
+   "id": "2131863915424535030",
+   "text": "S1 E11 'Nobody Knows Anything' | 467 of 655",
+   "url": "https://x.com/SopranosOrder/status/2131863915424535030",
+   "created_at": "2026-12-12T21:29:00+00:00",
+   "sent_at": "2026-12-12T21:29:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZTGlR2W8AA5h13.jpg"
+  },
+  {
    "id": "2131860392255066221",
    "text": "S1 E11 'Nobody Knows Anything' | 466 of 655",
    "url": "https://x.com/SopranosOrder/status/2131860392255066221",
@@ -21,24 +49,10 @@
    "author_name": "Every Moment of The Sopranos in Order",
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 1,
+   "reply_count": 2,
    "repost_count": 1,
-   "like_count": 9,
+   "like_count": 18,
    "image": "https://pbs.twimg.com/media/HZTGiJ7XwAAPv2S.jpg"
-  },
-  {
-   "id": "2131856626428854322",
-   "text": "S1 E11 'Nobody Knows Anything' | 465 of 655",
-   "url": "https://x.com/SopranosOrder/status/2131856626428854322",
-   "created_at": "2026-12-12T21:00:02+00:00",
-   "sent_at": "2026-12-12T21:00:02+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 0,
-   "like_count": 17,
-   "image": "https://pbs.twimg.com/media/HZTGdu3XgAAj98w.jpg"
   },
   {
    "id": "2131840590815936930",
@@ -65,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 1,
    "repost_count": 2,
-   "like_count": 6,
+   "like_count": 7,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HZXPEyWXUAA9_Le.jpg"
   },
   {
@@ -79,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 5,
    "repost_count": 3,
-   "like_count": 120,
+   "like_count": 124,
    "image": ""
   },
   {
@@ -91,9 +105,9 @@
    "author_name": "Tom Mason",
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
-   "reply_count": 2,
-   "repost_count": 16,
-   "like_count": 137,
+   "reply_count": 3,
+   "repost_count": 18,
+   "like_count": 146,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2131805588522774528/img/pKcUk8_rMdoUO5Pd.jpg"
   },
   {
@@ -120,8 +134,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 3,
-   "repost_count": 199,
-   "like_count": 1723,
+   "repost_count": 210,
+   "like_count": 1838,
    "image": ""
   },
   {
