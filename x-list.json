@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T19:36:44+00:00",
+ "updated_at": "2026-12-12T19:51:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2131837742925443298",
+   "text": "S1 E11 'Nobody Knows Anything' | 460 of 655",
+   "url": "https://x.com/SopranosOrder/status/2131837742925443298",
+   "created_at": "2026-12-12T19:45:00+00:00",
+   "sent_at": "2026-12-12T19:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 3,
+   "image": "https://pbs.twimg.com/media/HZTGOd6W8AACFk9.jpg"
+  },
+  {
+   "id": "2131837689246912537",
+   "text": "Just watched Die Hard with my eldest. He said it\u2019s his favourite movie he\u2019s ever watched \ud83e\udd23",
+   "url": "https://x.com/StebobM/status/2131837689246912537",
+   "created_at": "2026-12-12T19:44:47+00:00",
+   "sent_at": "2026-12-12T19:44:47+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 1,
+   "repost_count": 1,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/tweet_video_thumb/HZXPEyWXUAA9_Le.jpg"
+  },
+  {
    "id": "2131833968357949673",
    "text": "S1 E11 'Nobody Knows Anything' | 459 of 655",
    "url": "https://x.com/SopranosOrder/status/2131833968357949673",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HZTGLuvWUAAy3sa.jpg"
-  },
-  {
-   "id": "2131830193455051171",
-   "text": "S1 E11 'Nobody Knows Anything' | 458 of 655",
-   "url": "https://x.com/SopranosOrder/status/2131830193455051171",
-   "created_at": "2026-12-12T19:15:00+00:00",
-   "sent_at": "2026-12-12T19:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 5,
-   "image": "https://pbs.twimg.com/media/HZTGJRPX0AAUwyP.jpg"
   },
   {
    "id": "2131822432981791087",
@@ -49,9 +63,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 1,
+   "reply_count": 2,
    "repost_count": 2,
-   "like_count": 54,
+   "like_count": 67,
    "image": ""
   },
   {
@@ -64,8 +78,8 @@
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 1,
-   "repost_count": 12,
-   "like_count": 88,
+   "repost_count": 13,
+   "like_count": 92,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2131805588522774528/img/pKcUk8_rMdoUO5Pd.jpg"
   },
   {
@@ -106,8 +120,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
-   "repost_count": 129,
-   "like_count": 1072,
+   "repost_count": 137,
+   "like_count": 1150,
    "image": ""
   },
   {
@@ -137,20 +151,6 @@
    "repost_count": 1,
    "like_count": 3,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HZU2SdiWoAA1vnW.jpg"
-  },
-  {
-   "id": "2131650489997742270",
-   "text": "What is with all these video clips where it plays you a part of what the person says later then goes back to the beginning for the whole thing? Am I the only one who finds it annoying?",
-   "url": "https://x.com/StebobM/status/2131650489997742270",
-   "created_at": "2026-12-12T07:20:55+00:00",
-   "sent_at": "2026-12-12T07:20:55+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 0,
-   "like_count": 6,
-   "image": ""
   },
   {
    "id": "2131647426540847276",
