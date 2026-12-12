@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T06:36:41+00:00",
+ "updated_at": "2026-12-12T06:51:43+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2131641449569481060",
+   "text": "S1 E11 'Nobody Knows Anything' | 408 of 655",
+   "url": "https://x.com/SopranosOrder/status/2131641449569481060",
+   "created_at": "2026-12-12T06:45:00+00:00",
+   "sent_at": "2026-12-12T06:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HZTDpS1WkAI5Kfw.jpg"
+  },
+  {
    "id": "2131637677225128217",
    "text": "S1 E11 'Nobody Knows Anything' | 407 of 655",
    "url": "https://x.com/SopranosOrder/status/2131637677225128217",
@@ -23,22 +37,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 2,
+   "like_count": 5,
    "image": "https://pbs.twimg.com/media/HZTDmRAXcAATOV0.jpg"
-  },
-  {
-   "id": "2131633900288086154",
-   "text": "S1 E11 'Nobody Knows Anything' | 406 of 655",
-   "url": "https://x.com/SopranosOrder/status/2131633900288086154",
-   "created_at": "2026-12-12T06:15:00+00:00",
-   "sent_at": "2026-12-12T06:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HZTDkArXUAAvLHY.jpg"
   },
   {
    "id": "2131632326861791422",
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 8,
    "repost_count": 1,
-   "like_count": 45,
+   "like_count": 51,
    "image": ""
   },
   {
