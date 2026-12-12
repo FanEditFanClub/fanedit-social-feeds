@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T08:36:40+00:00",
+ "updated_at": "2026-12-12T08:51:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2131671648533106716",
+   "text": "S1 E11 'Nobody Knows Anything' | 416 of 655",
+   "url": "https://x.com/SopranosOrder/status/2131671648533106716",
+   "created_at": "2026-12-12T08:45:00+00:00",
+   "sent_at": "2026-12-12T08:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 5,
+   "image": "https://pbs.twimg.com/media/HZTEB5IXEAAQx5D.jpg"
+  },
+  {
+   "id": "2131669697196331281",
+   "text": "If there is no Man of Tomorrow teaser this month while I think it\u2019s a mistake, if it means we get one in Jan, I will be grateful for something to get me out of the post Christmas Blues.\n\nBut not releasing a teaser with Dune & Doomsday would be a huge missed opportunity",
+   "url": "https://x.com/StebobM/status/2131669697196331281",
+   "created_at": "2026-12-12T08:37:14+00:00",
+   "sent_at": "2026-12-12T08:37:14+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/tweet_video_thumb/HZU2SdiWoAA1vnW.jpg"
+  },
+  {
    "id": "2131667876591604065",
    "text": "S1 E11 'Nobody Knows Anything' | 415 of 655",
    "url": "https://x.com/SopranosOrder/status/2131667876591604065",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/media/HZTD-9yXMAAIzMz.jpg"
-  },
-  {
-   "id": "2131664099486359825",
-   "text": "S1 E11 'Nobody Knows Anything' | 414 of 655",
-   "url": "https://x.com/SopranosOrder/status/2131664099486359825",
-   "created_at": "2026-12-12T08:15:00+00:00",
-   "sent_at": "2026-12-12T08:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HZTD8S3WEAAUUke.jpg"
   },
   {
    "id": "2131650489997742270",
@@ -51,21 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 1,
    "repost_count": 0,
-   "like_count": 0,
-   "image": ""
-  },
-  {
-   "id": "2131649386421879033",
-   "text": "The Wrap are terrible honestly. Only believe if they report a casting for something. Other then that they just put bollocks into their articles.",
-   "url": "https://x.com/StebobM/status/2131649386421879033",
-   "created_at": "2026-12-12T07:16:32+00:00",
-   "sent_at": "2026-12-12T07:16:32+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": ""
   },
   {
