@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T18:36:39+00:00",
+ "updated_at": "2026-12-12T18:51:39+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2131822643934593429",
+   "text": "S1 E11 'Nobody Knows Anything' | 456 of 655",
+   "url": "https://x.com/SopranosOrder/status/2131822643934593429",
+   "created_at": "2026-12-12T18:45:00+00:00",
+   "sent_at": "2026-12-12T18:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZTGDWyXMAAVPuK.jpg"
+  },
+  {
+   "id": "2131822432981791087",
+   "text": "PLEASE just let it be during the war. We NEED it to show Kyle being sent back, and John reprogramming his own T-800. Close the loop and show us how humanity wins.",
+   "url": "https://x.com/TheManlet_King/status/2131822432981791087",
+   "created_at": "2026-12-12T18:44:10+00:00",
+   "sent_at": "2026-12-12T18:44:10+00:00",
+   "author_name": "Manlet King \u2629",
+   "author_handle": "TheManlet_King",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 10,
+   "image": ""
+  },
+  {
    "id": "2131818872663912515",
    "text": "S1 E11 'Nobody Knows Anything' | 455 of 655",
    "url": "https://x.com/SopranosOrder/status/2131818872663912515",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 4,
+   "like_count": 6,
    "image": "https://pbs.twimg.com/media/HZTGAubWQAAbSRl.jpg"
-  },
-  {
-   "id": "2131815093692486105",
-   "text": "S1 E11 'Nobody Knows Anything' | 454 of 655",
-   "url": "https://x.com/SopranosOrder/status/2131815093692486105",
-   "created_at": "2026-12-12T18:15:00+00:00",
-   "sent_at": "2026-12-12T18:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 2,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HZTF-M8XAAAFqe4.jpg"
   },
   {
    "id": "2131806898915873171",
@@ -51,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 1,
    "repost_count": 9,
-   "like_count": 46,
+   "like_count": 57,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2131805588522774528/img/pKcUk8_rMdoUO5Pd.jpg"
   },
   {
@@ -63,9 +77,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 1,
+   "reply_count": 2,
    "repost_count": 0,
-   "like_count": 34,
+   "like_count": 42,
    "image": "https://pbs.twimg.com/media/HZWx2zuWYAAZJfR.jpg"
   },
   {
@@ -83,20 +97,6 @@
    "image": ""
   },
   {
-   "id": "2131758273111953568",
-   "text": "I'm a little surprised chunky Theo Von didn't pop off. No love for Thiccy Von?",
-   "url": "https://x.com/TheManlet_King/status/2131758273111953568",
-   "created_at": "2026-12-12T14:29:13+00:00",
-   "sent_at": "2026-12-12T14:29:13+00:00",
-   "author_name": "Manlet King \u2629",
-   "author_handle": "TheManlet_King",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 3,
-   "repost_count": 0,
-   "like_count": 27,
-   "image": "https://pbs.twimg.com/media/HZWG2cuXYAIm9zv.jpg"
-  },
-  {
    "id": "2131749885900956068",
    "text": "I wish I could describe the feeling that came over me when I heard the first notes of this song begin to play because it was truly an out of body experience",
    "url": "https://x.com/uhbucky/status/2131749885900956068",
@@ -106,8 +106,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
-   "repost_count": 103,
-   "like_count": 822,
+   "repost_count": 113,
+   "like_count": 899,
    "image": ""
   },
   {
