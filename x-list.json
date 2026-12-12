@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T12:36:41+00:00",
+ "updated_at": "2026-12-12T12:51:46+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2131732046964052435",
+   "text": "S1 E11 'Nobody Knows Anything' | 432 of 655",
+   "url": "https://x.com/SopranosOrder/status/2131732046964052435",
+   "created_at": "2026-12-12T12:45:00+00:00",
+   "sent_at": "2026-12-12T12:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HZTE9TwXAAAMgpy.jpg"
+  },
   {
    "id": "2131728273759699451",
    "text": "S1 E11 'Nobody Knows Anything' | 431 of 655",
@@ -27,20 +41,6 @@
    "image": "https://pbs.twimg.com/media/HZTE56KXEAEYEaP.jpg"
   },
   {
-   "id": "2131724497547878853",
-   "text": "S1 E11 'Nobody Knows Anything' | 430 of 655",
-   "url": "https://x.com/SopranosOrder/status/2131724497547878853",
-   "created_at": "2026-12-12T12:15:00+00:00",
-   "sent_at": "2026-12-12T12:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HZTE24qWMAAQxKK.jpg"
-  },
-  {
    "id": "2131696047952970136",
    "text": "I'll take the Zack Snyder comparison as a massive compliment. Thanks for sharing it around!",
    "url": "https://x.com/T800s_Batcave/status/2131696047952970136",
@@ -51,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2058641541611040768/eo77umox_normal.jpg",
    "reply_count": 1,
    "repost_count": 1,
-   "like_count": 2,
+   "like_count": 3,
    "image": ""
   },
   {
