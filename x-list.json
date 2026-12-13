@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T11:51:38+00:00",
+ "updated_at": "2026-12-13T12:06:39+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2132083120522272943",
+   "text": "S1 E11 'Nobody Knows Anything' | 525 of 655",
+   "url": "https://x.com/SopranosOrder/status/2132083120522272943",
+   "created_at": "2026-12-13T12:00:02+00:00",
+   "sent_at": "2026-12-13T12:00:02+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZXFBUFWcAAfhFd.jpg"
+  },
+  {
    "id": "2132079334928322796",
    "text": "S1 E11 'Nobody Knows Anything' | 524 of 655",
    "url": "https://x.com/SopranosOrder/status/2132079334928322796",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": "https://pbs.twimg.com/media/HZXE9QsWkAAH-Ep.jpg"
   },
   {
@@ -39,20 +53,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2132075564274176327",
-   "text": "S1 E11 'Nobody Knows Anything' | 523 of 655",
-   "url": "https://x.com/SopranosOrder/status/2132075564274176327",
-   "created_at": "2026-12-13T11:30:01+00:00",
-   "sent_at": "2026-12-13T11:30:01+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HZXE4_KWAAA5TxY.jpg"
   },
   {
    "id": "2132074995740279084",
@@ -77,9 +77,9 @@
    "author_name": "Peter Ncseventeen (Scanners Inc)",
    "author_handle": "NCseventeen",
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 1,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2132064147399393280/img/YQrJQGx9t_OyndrO.jpg"
   },
   {
