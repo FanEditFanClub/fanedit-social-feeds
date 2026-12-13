@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T06:51:42+00:00",
+ "updated_at": "2026-12-13T07:06:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2132007613613166842",
+   "text": "S1 E11 'Nobody Knows Anything' | 505 of 655",
+   "url": "https://x.com/SopranosOrder/status/2132007613613166842",
+   "created_at": "2026-12-13T07:00:00+00:00",
+   "sent_at": "2026-12-13T07:00:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZXD-cBXMAAc-yW.jpg"
+  },
+  {
    "id": "2132003837313708272",
    "text": "S1 E11 'Nobody Knows Anything' | 504 of 655",
    "url": "https://x.com/SopranosOrder/status/2132003837313708272",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 3,
    "image": "https://pbs.twimg.com/media/HZXD6k_W0AAxa2O.jpg"
-  },
-  {
-   "id": "2132000064381882488",
-   "text": "S1 E11 'Nobody Knows Anything' | 503 of 655",
-   "url": "https://x.com/SopranosOrder/status/2132000064381882488",
-   "created_at": "2026-12-13T06:30:00+00:00",
-   "sent_at": "2026-12-13T06:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HZXD3auW4AABG2h.jpg"
   },
   {
    "id": "2131949811423211933",
