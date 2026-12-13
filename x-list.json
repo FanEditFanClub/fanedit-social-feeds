@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T18:06:45+00:00",
+ "updated_at": "2026-12-13T18:21:39+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2132178021306028293",
+   "text": "I can see both sides to this:\n\n- release it now you get it ahead of Dune/Doomsday but it would be forgotten in a matter of days\n- release it later give it its own time to be seen & raise hype but you miss the opportunity to get it infront of the largest CBM audience possible",
+   "url": "https://x.com/StebobM/status/2132178021306028293",
+   "created_at": "2026-12-13T18:17:08+00:00",
+   "sent_at": "2026-12-13T18:17:08+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
+   "id": "2132177481717145836",
+   "text": "S1 E11 'Nobody Knows Anything' | 550 of 655",
+   "url": "https://x.com/SopranosOrder/status/2132177481717145836",
+   "created_at": "2026-12-13T18:15:00+00:00",
+   "sent_at": "2026-12-13T18:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZXGT7XWoAAxT0E.jpg"
+  },
+  {
    "id": "2132173707053342776",
    "text": "S1 E11 'Nobody Knows Anything' | 549 of 655",
    "url": "https://x.com/SopranosOrder/status/2132173707053342776",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 3,
+   "like_count": 5,
    "image": "https://pbs.twimg.com/media/HZXGQsmXgAEVhUG.jpg"
-  },
-  {
-   "id": "2132169931945107521",
-   "text": "S1 E11 'Nobody Knows Anything' | 548 of 655",
-   "url": "https://x.com/SopranosOrder/status/2132169931945107521",
-   "created_at": "2026-12-13T17:45:00+00:00",
-   "sent_at": "2026-12-13T17:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZXGMbdXwAAToSL.jpg"
   },
   {
    "id": "2132169344490881109",
@@ -50,8 +64,8 @@
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
+   "repost_count": 1,
+   "like_count": 3,
    "image": ""
   },
   {
@@ -69,20 +83,6 @@
    "image": ""
   },
   {
-   "id": "2132153504655393180",
-   "text": "I definitely think we\u2019re getting a shirt rip in Man of Tomorrow",
-   "url": "https://x.com/StebobM/status/2132153504655393180",
-   "created_at": "2026-12-13T16:39:43+00:00",
-   "sent_at": "2026-12-13T16:39:43+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/tweet_video_thumb/HZbuTx3XAAAGvp1.jpg"
-  },
-  {
    "id": "2132139547651624997",
    "text": "Some obscure bits of past James Bond Themes I'd love to hear come back in the upcoming Pattinson film:",
    "url": "https://x.com/tomsmason91/status/2132139547651624997",
@@ -91,9 +91,9 @@
    "author_name": "Tom Mason",
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
-   "reply_count": 10,
-   "repost_count": 24,
-   "like_count": 202,
+   "reply_count": 11,
+   "repost_count": 28,
+   "like_count": 215,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2132139146055442432/img/zk7i50i2CD-n5Kx5.jpg"
   },
   {
