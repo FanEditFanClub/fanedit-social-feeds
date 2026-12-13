@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T23:21:40+00:00",
+ "updated_at": "2026-12-13T23:36:39+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2132256756520611855",
+   "text": "S1 E11 'Nobody Knows Anything' | 571 of 655",
+   "url": "https://x.com/SopranosOrder/status/2132256756520611855",
+   "created_at": "2026-12-13T23:30:00+00:00",
+   "sent_at": "2026-12-13T23:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZXHjsVXsAAweWI.jpg"
+  },
+  {
+   "id": "2132256409307742583",
+   "text": "An Agent 9 Fan Edit: Ahsoka Season 1: As a 135min Feature Film. With many changes and improvements including lots of new Music, Sound and completely Re-Colored. Available in 4K.",
+   "url": "https://x.com/Agent9Editor/status/2132256409307742583",
+   "created_at": "2026-12-13T23:28:38+00:00",
+   "sent_at": "2026-12-13T23:28:38+00:00",
+   "author_name": "Agent9.Editor",
+   "author_handle": "Agent9Editor",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1860062244240760832/dujDW8Rm_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZdL29MWEAAbwrd.jpg"
+  },
+  {
    "id": "2132253117421060513",
    "text": "I\u2019m kind of confused by the whole Cillian theory. Like why would he need to disguise himself as Tony from another universe? Just seems like one of those silly fan theories that has no logic",
    "url": "https://x.com/StebobM/status/2132253117421060513",
@@ -21,9 +49,9 @@
    "author_name": "Man of Stevenmas \ud83c\udf84",
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 1,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 2,
    "image": ""
   },
   {
@@ -37,22 +65,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HZXHguMWsAAHbrr.jpg"
-  },
-  {
-   "id": "2132249217351426210",
-   "text": "S1 E11 'Nobody Knows Anything' | 569 of 655",
-   "url": "https://x.com/SopranosOrder/status/2132249217351426210",
-   "created_at": "2026-12-13T23:00:03+00:00",
-   "sent_at": "2026-12-13T23:00:03+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HZXHdt3XwAI-g9v.jpg"
   },
   {
    "id": "2132239092536525039",
@@ -92,8 +106,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 13,
-   "repost_count": 18,
-   "like_count": 646,
+   "repost_count": 19,
+   "like_count": 680,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2132206044147245056/img/vuS_FXCu6XdIiHSS.jpg"
   },
   {
@@ -121,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 13,
    "repost_count": 58,
-   "like_count": 447,
+   "like_count": 452,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2132139146055442432/img/zk7i50i2CD-n5Kx5.jpg"
   },
   {
@@ -135,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 1,
+   "like_count": 0,
    "image": ""
   },
   {
