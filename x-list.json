@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T20:06:39+00:00",
+ "updated_at": "2026-12-13T20:21:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,62 @@
  },
  "posts": [
   {
+   "id": "2132207428938707405",
+   "text": "S1 E11 'Nobody Knows Anything' | 558 of 655",
+   "url": "https://x.com/SopranosOrder/status/2132207428938707405",
+   "created_at": "2026-12-13T20:14:00+00:00",
+   "sent_at": "2026-12-13T20:14:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HZXGyhiXEAA2uiN.jpg"
+  },
+  {
+   "id": "2132207371636052307",
+   "text": "I'm still laughing at this and barely anybody else has even seen it.",
+   "url": "https://x.com/TheManlet_King/status/2132207371636052307",
+   "created_at": "2026-12-13T20:13:46+00:00",
+   "sent_at": "2026-12-13T20:13:46+00:00",
+   "author_name": "Manlet King \u2629",
+   "author_handle": "TheManlet_King",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 3,
+   "image": ""
+  },
+  {
+   "id": "2132206382526918733",
+   "text": "Really not feeling RDJs accent at all",
+   "url": "https://x.com/StebobM/status/2132206382526918733",
+   "created_at": "2026-12-13T20:09:50+00:00",
+   "sent_at": "2026-12-13T20:09:50+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
+   "id": "2132206057237651756",
+   "text": "this is going to take me a painful amount of time and it better be worth it",
+   "url": "https://x.com/uhbucky/status/2132206057237651756",
+   "created_at": "2026-12-13T20:08:33+00:00",
+   "sent_at": "2026-12-13T20:08:33+00:00",
+   "author_name": "mellie",
+   "author_handle": "uhbucky",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
+   "reply_count": 1,
+   "repost_count": 0,
+   "like_count": 21,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2132206044147245056/img/vuS_FXCu6XdIiHSS.jpg"
+  },
+  {
    "id": "2132203908286103778",
    "text": "S1 E11 'Nobody Knows Anything' | 557 of 655",
    "url": "https://x.com/SopranosOrder/status/2132203908286103778",
@@ -23,22 +79,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 3,
+   "like_count": 8,
    "image": "https://pbs.twimg.com/media/HZXGvy9WsAAPVwZ.jpg"
-  },
-  {
-   "id": "2132199879157878935",
-   "text": "S1 E11 'Nobody Knows Anything' | 556 of 655",
-   "url": "https://x.com/SopranosOrder/status/2132199879157878935",
-   "created_at": "2026-12-13T19:44:00+00:00",
-   "sent_at": "2026-12-13T19:44:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HZXGrySX0AAc5kL.jpg"
   },
   {
    "id": "2132178021306028293",
@@ -49,9 +91,9 @@
    "author_name": "Man of Stevenmas \ud83c\udf84",
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 2,
-   "repost_count": 0,
-   "like_count": 8,
+   "reply_count": 3,
+   "repost_count": 2,
+   "like_count": 11,
    "image": ""
   },
   {
@@ -69,20 +111,6 @@
    "image": ""
   },
   {
-   "id": "2132166607673999665",
-   "text": "I predict if Superman 3 happens Gunn won\u2019t direct but they\u2019ll use his script (which of course will be changed) with a new director",
-   "url": "https://x.com/StebobM/status/2132166607673999665",
-   "created_at": "2026-12-13T17:31:47+00:00",
-   "sent_at": "2026-12-13T17:31:47+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 0,
-   "like_count": 6,
-   "image": ""
-  },
-  {
    "id": "2132139547651624997",
    "text": "Some obscure bits of past James Bond Themes I'd love to hear come back in the upcoming Pattinson film:",
    "url": "https://x.com/tomsmason91/status/2132139547651624997",
@@ -93,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 11,
    "repost_count": 45,
-   "like_count": 319,
+   "like_count": 331,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2132139146055442432/img/zk7i50i2CD-n5Kx5.jpg"
   },
   {
