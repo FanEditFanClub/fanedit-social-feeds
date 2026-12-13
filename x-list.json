@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T05:51:47+00:00",
+ "updated_at": "2026-12-13T06:06:39+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2131992515716980946",
+   "text": "S1 E11 'Nobody Knows Anything' | 501 of 655",
+   "url": "https://x.com/SopranosOrder/status/2131992515716980946",
+   "created_at": "2026-12-13T06:00:00+00:00",
+   "sent_at": "2026-12-13T06:00:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HZXDxT4W8AAHhZl.jpg"
+  },
   {
    "id": "2131988738456560081",
    "text": "S1 E11 'Nobody Knows Anything' | 500 of 655",
@@ -27,20 +41,6 @@
    "image": "https://pbs.twimg.com/media/HZXDtx3WsAIWQQy.jpg"
   },
   {
-   "id": "2131984964346614199",
-   "text": "S1 E11 'Nobody Knows Anything' | 499 of 655",
-   "url": "https://x.com/SopranosOrder/status/2131984964346614199",
-   "created_at": "2026-12-13T05:30:00+00:00",
-   "sent_at": "2026-12-13T05:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HZXDqF3XEAA047L.jpg"
-  },
-  {
    "id": "2131949811423211933",
    "text": "Saddest gag in cinema. We are WEEPING",
    "url": "https://x.com/TheManlet_King/status/2131949811423211933",
@@ -51,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 0,
-   "like_count": 35,
+   "like_count": 37,
    "image": ""
   },
   {
@@ -95,20 +95,6 @@
    "repost_count": 0,
    "like_count": 32,
    "image": ""
-  },
-  {
-   "id": "2131837689246912537",
-   "text": "Just watched Die Hard with my eldest. He said it\u2019s his favourite movie he\u2019s ever watched \ud83e\udd23",
-   "url": "https://x.com/StebobM/status/2131837689246912537",
-   "created_at": "2026-12-12T19:44:47+00:00",
-   "sent_at": "2026-12-12T19:44:47+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 2,
-   "like_count": 12,
-   "image": "https://pbs.twimg.com/tweet_video_thumb/HZXPEyWXUAA9_Le.jpg"
   }
  ]
 }
