@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T07:21:40+00:00",
+ "updated_at": "2026-12-13T07:36:39+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2132015162689298778",
+   "text": "S1 E11 'Nobody Knows Anything' | 507 of 655",
+   "url": "https://x.com/SopranosOrder/status/2132015162689298778",
+   "created_at": "2026-12-13T07:30:00+00:00",
+   "sent_at": "2026-12-13T07:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HZXEEqhWYAA-9hH.jpg"
+  },
+  {
+   "id": "2132013137402495163",
+   "text": "Absolutely disgusting",
+   "url": "https://x.com/StebobM/status/2132013137402495163",
+   "created_at": "2026-12-13T07:21:57+00:00",
+   "sent_at": "2026-12-13T07:21:57+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/tweet_video_thumb/HZZupVtXIAAIQcL.jpg"
+  },
+  {
    "id": "2132011387455209901",
    "text": "S1 E11 'Nobody Knows Anything' | 506 of 655",
    "url": "https://x.com/SopranosOrder/status/2132011387455209901",
@@ -22,23 +50,9 @@
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HZXEBk3WkAAjuux.jpg"
-  },
-  {
-   "id": "2132007613613166842",
-   "text": "S1 E11 'Nobody Knows Anything' | 505 of 655",
-   "url": "https://x.com/SopranosOrder/status/2132007613613166842",
-   "created_at": "2026-12-13T07:00:00+00:00",
-   "sent_at": "2026-12-13T07:00:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
+   "repost_count": 1,
    "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZXD-cBXMAAc-yW.jpg"
+   "image": "https://pbs.twimg.com/media/HZXEBk3WkAAjuux.jpg"
   },
   {
    "id": "2131949811423211933",
@@ -51,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 0,
-   "like_count": 43,
+   "like_count": 44,
    "image": ""
   },
   {
