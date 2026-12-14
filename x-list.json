@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T12:51:40+00:00",
+ "updated_at": "2026-12-14T13:06:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2132460597531033837",
+   "text": "S1 E11 'Nobody Knows Anything' | 625 of 655",
+   "url": "https://x.com/SopranosOrder/status/2132460597531033837",
+   "created_at": "2026-12-14T13:00:00+00:00",
+   "sent_at": "2026-12-14T13:00:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZayuTzXoAIL8Ge.jpg"
+  },
+  {
    "id": "2132456822661628196",
    "text": "S1 E11 'Nobody Knows Anything' | 624 of 655",
    "url": "https://x.com/SopranosOrder/status/2132456822661628196",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": "https://pbs.twimg.com/media/HZaypuGXoAAkzW0.jpg"
-  },
-  {
-   "id": "2132453052753797186",
-   "text": "S1 E11 'Nobody Knows Anything' | 623 of 655",
-   "url": "https://x.com/SopranosOrder/status/2132453052753797186",
-   "created_at": "2026-12-14T12:30:01+00:00",
-   "sent_at": "2026-12-14T12:30:01+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HZaymG-XsAASwTC.jpg"
   },
   {
    "id": "2132343953533829218",
@@ -78,8 +78,8 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 1,
-   "repost_count": 43,
-   "like_count": 391,
+   "repost_count": 44,
+   "like_count": 393,
    "image": "https://pbs.twimg.com/media/HZd6okFXUAAkLor.jpg"
   },
   {
@@ -94,34 +94,6 @@
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 1,
-   "image": ""
-  },
-  {
-   "id": "2132256409307742583",
-   "text": "An Agent 9 Fan Edit: Ahsoka Season 1: As a 135min Feature Film. With many changes and improvements including lots of new Music, Sound and completely Re-Colored. Available in 4K.",
-   "url": "https://x.com/Agent9Editor/status/2132256409307742583",
-   "created_at": "2026-12-13T23:28:38+00:00",
-   "sent_at": "2026-12-13T23:28:38+00:00",
-   "author_name": "Agent9.Editor",
-   "author_handle": "Agent9Editor",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1860062244240760832/dujDW8Rm_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HZdL29MWEAAbwrd.jpg"
-  },
-  {
-   "id": "2132253117421060513",
-   "text": "I\u2019m kind of confused by the whole Cillian theory. Like why would he need to disguise himself as Tony from another universe? Just seems like one of those silly fan theories that has no logic",
-   "url": "https://x.com/StebobM/status/2132253117421060513",
-   "created_at": "2026-12-13T23:15:33+00:00",
-   "sent_at": "2026-12-13T23:15:33+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 0,
-   "like_count": 7,
    "image": ""
   }
  ]
