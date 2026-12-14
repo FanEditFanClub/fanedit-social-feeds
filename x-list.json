@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T09:36:40+00:00",
+ "updated_at": "2026-12-14T09:52:27+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2132411524287476138",
+   "text": "S1 E11 'Nobody Knows Anything' | 612 of 655",
+   "url": "https://x.com/SopranosOrder/status/2132411524287476138",
+   "created_at": "2026-12-14T09:45:00+00:00",
+   "sent_at": "2026-12-14T09:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZayDSKWkAAgGN1.jpg"
+  },
+  {
    "id": "2132407751271923896",
    "text": "S1 E11 'Nobody Knows Anything' | 611 of 655",
    "url": "https://x.com/SopranosOrder/status/2132407751271923896",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 1,
    "image": "https://pbs.twimg.com/media/HZayAHtWUAAg3NJ.jpg"
-  },
-  {
-   "id": "2132404225741377989",
-   "text": "S1 E11 'Nobody Knows Anything' | 610 of 655",
-   "url": "https://x.com/SopranosOrder/status/2132404225741377989",
-   "created_at": "2026-12-14T09:16:00+00:00",
-   "sent_at": "2026-12-14T09:16:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HZax9fKWcAAyCXJ.jpg"
   },
   {
    "id": "2132343953533829218",
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 1,
    "repost_count": 38,
-   "like_count": 338,
+   "like_count": 342,
    "image": "https://pbs.twimg.com/media/HZd6okFXUAAkLor.jpg"
   },
   {
@@ -137,20 +137,6 @@
    "repost_count": 0,
    "like_count": 2,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HZc8JplXIAAtPdq.jpg"
-  },
-  {
-   "id": "2132223616821436815",
-   "text": "The furthest southern spotted Cybercab? \ud83e\udd16\ud83d\ude95 Big Pine Key \ud83d\udd11 Florida @robotaxi @RobotaxiRadar",
-   "url": "https://x.com/CarsonGallo/status/2132223616821436815",
-   "created_at": "2026-12-13T21:18:19+00:00",
-   "sent_at": "2026-12-13T21:18:19+00:00",
-   "author_name": "Carson J Gallo",
-   "author_handle": "CarsonGallo",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1266408873159729158/K_iCWtor_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 0,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HZcuEwUW8AA19vU.jpg"
   }
  ]
 }
