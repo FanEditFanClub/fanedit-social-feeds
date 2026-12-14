@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T19:06:50+00:00",
+ "updated_at": "2026-12-14T19:21:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2132554970151207102",
+   "text": "S1 E11 'Nobody Knows Anything' | 650 of 655",
+   "url": "https://x.com/SopranosOrder/status/2132554970151207102",
+   "created_at": "2026-12-14T19:15:00+00:00",
+   "sent_at": "2026-12-14T19:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 3,
+   "image": "https://pbs.twimg.com/media/HZa0HgcWMAEM3Ps.jpg"
+  },
+  {
    "id": "2132552854875337006",
    "text": "And on this note, Avengers Age of Ultron is as bad as it was when it came out. The pacing of the film is terrible and I believe only reason it did well was because it was in a flourishing MCU on the back of the far superior first movie.",
    "url": "https://x.com/StebobM/status/2132552854875337006",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 2,
    "image": ""
   },
   {
@@ -35,9 +49,9 @@
    "author_name": "Every Moment of The Sopranos in Order",
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 1,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": "https://pbs.twimg.com/media/HZa0ENTWcAAZWG1.jpg"
   },
   {
@@ -53,20 +67,6 @@
    "repost_count": 0,
    "like_count": 4,
    "image": ""
-  },
-  {
-   "id": "2132547420152311838",
-   "text": "S1 E11 'Nobody Knows Anything' | 648 of 655",
-   "url": "https://x.com/SopranosOrder/status/2132547420152311838",
-   "created_at": "2026-12-14T18:45:00+00:00",
-   "sent_at": "2026-12-14T18:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HZaz_23XEAAK1kN.jpg"
   },
   {
    "id": "2132546881473610030",
@@ -92,8 +92,8 @@
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 23,
+   "repost_count": 2,
+   "like_count": 24,
    "image": "https://pbs.twimg.com/media/HZhEeHiXgAAm7aH.jpg"
   },
   {
