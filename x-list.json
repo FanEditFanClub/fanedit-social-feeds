@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T17:36:40+00:00",
+ "updated_at": "2026-12-14T17:51:39+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2132532320364367922",
+   "text": "S1 E11 'Nobody Knows Anything' | 644 of 655",
+   "url": "https://x.com/SopranosOrder/status/2132532320364367922",
+   "created_at": "2026-12-14T17:45:00+00:00",
+   "sent_at": "2026-12-14T17:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HZazwpLW4AAtwrM.jpg"
+  },
+  {
    "id": "2132529712865935834",
    "text": "It's was all me, James...it's always been me...the bringer of all your gifts",
    "url": "https://x.com/tomsmason91/status/2132529712865935834",
@@ -22,8 +36,8 @@
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
+   "repost_count": 1,
+   "like_count": 7,
    "image": "https://pbs.twimg.com/media/HZhEeHiXgAAm7aH.jpg"
   },
   {
@@ -35,9 +49,9 @@
    "author_name": "Every Moment of The Sopranos in Order",
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
+   "reply_count": 2,
+   "repost_count": 1,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HZazsyvXIAATOB-.jpg"
   },
   {
@@ -53,20 +67,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2132524769929011539",
-   "text": "S1 E11 'Nobody Knows Anything' | 642 of 655",
-   "url": "https://x.com/SopranosOrder/status/2132524769929011539",
-   "created_at": "2026-12-14T17:15:00+00:00",
-   "sent_at": "2026-12-14T17:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HZazpkqWIAAIfMM.jpg"
   },
   {
    "id": "2132486039906271702",
@@ -119,9 +119,9 @@
    "author_name": "florentdrive2",
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
-   "reply_count": 1,
+   "reply_count": 2,
    "repost_count": 51,
-   "like_count": 468,
+   "like_count": 471,
    "image": "https://pbs.twimg.com/media/HZd6okFXUAAkLor.jpg"
   },
   {
