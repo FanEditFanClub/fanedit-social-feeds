@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T11:21:40+00:00",
+ "updated_at": "2026-12-14T11:53:54+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,32 +13,32 @@
  },
  "posts": [
   {
-   "id": "2132434172996383189",
-   "text": "S1 E11 'Nobody Knows Anything' | 618 of 655",
-   "url": "https://x.com/SopranosOrder/status/2132434172996383189",
-   "created_at": "2026-12-14T11:15:00+00:00",
-   "sent_at": "2026-12-14T11:15:00+00:00",
+   "id": "2132441723024617946",
+   "text": "S1 E11 'Nobody Knows Anything' | 620 of 655",
+   "url": "https://x.com/SopranosOrder/status/2132441723024617946",
+   "created_at": "2026-12-14T11:45:00+00:00",
+   "sent_at": "2026-12-14T11:45:00+00:00",
    "author_name": "Every Moment of The Sopranos in Order",
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HZayXH2XAAAlLsn.jpg"
+   "image": "https://pbs.twimg.com/media/HZayc71W8AEYAjm.jpg"
   },
   {
-   "id": "2132430415868944737",
-   "text": "S1 E11 'Nobody Knows Anything' | 617 of 655",
-   "url": "https://x.com/SopranosOrder/status/2132430415868944737",
-   "created_at": "2026-12-14T11:00:04+00:00",
-   "sent_at": "2026-12-14T11:00:04+00:00",
+   "id": "2132437947861627064",
+   "text": "S1 E11 'Nobody Knows Anything' | 619 of 655",
+   "url": "https://x.com/SopranosOrder/status/2132437947861627064",
+   "created_at": "2026-12-14T11:30:00+00:00",
+   "sent_at": "2026-12-14T11:30:00+00:00",
    "author_name": "Every Moment of The Sopranos in Order",
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 1,
    "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HZayUfUWUAAkoKr.jpg"
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZayZxhWEAA1vHT.jpg"
   },
   {
    "id": "2132343953533829218",
@@ -78,8 +78,8 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 1,
-   "repost_count": 40,
-   "like_count": 369,
+   "repost_count": 42,
+   "like_count": 377,
    "image": "https://pbs.twimg.com/media/HZd6okFXUAAkLor.jpg"
   },
   {
@@ -123,20 +123,6 @@
    "repost_count": 0,
    "like_count": 7,
    "image": ""
-  },
-  {
-   "id": "2132239092536525039",
-   "text": "You literally accused me of engagement farming",
-   "url": "https://x.com/StebobM/status/2132239092536525039",
-   "created_at": "2026-12-13T22:19:49+00:00",
-   "sent_at": "2026-12-13T22:19:49+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/tweet_video_thumb/HZc8JplXIAAtPdq.jpg"
   }
  ]
 }
