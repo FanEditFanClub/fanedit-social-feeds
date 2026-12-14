@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T21:36:40+00:00",
+ "updated_at": "2026-12-14T21:51:39+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2132592718173835585",
+   "text": "S1 E12 'Isabella' | 4 of 532",
+   "url": "https://x.com/SopranosOrder/status/2132592718173835585",
+   "created_at": "2026-12-14T21:45:00+00:00",
+   "sent_at": "2026-12-14T21:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZa014kWkAAFzSL.jpg"
+  },
+  {
+   "id": "2132591798719562000",
+   "text": "whenever I remember jacob saying this is like a puppy learning how to play I wanna cry like shane really just wanted to make his baby laugh :(",
+   "url": "https://x.com/uhbucky/status/2132591798719562000",
+   "created_at": "2026-12-14T21:41:21+00:00",
+   "sent_at": "2026-12-14T21:41:21+00:00",
+   "author_name": "mellie",
+   "author_handle": "uhbucky",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 10,
+   "like_count": 86,
+   "image": "https://pbs.twimg.com/tweet_video_thumb/HY9RhbCbUAAeg-y.jpg"
+  },
+  {
    "id": "2132588946680946697",
    "text": "S1 E12 'Isabella' | 3 of 532",
    "url": "https://x.com/SopranosOrder/status/2132588946680946697",
@@ -21,7 +49,7 @@
    "author_name": "Every Moment of The Sopranos in Order",
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 1,
    "repost_count": 0,
    "like_count": 1,
    "image": "https://pbs.twimg.com/media/HZa0y2XWgAA_mmS.jpg"
@@ -37,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 5,
+   "like_count": 8,
    "image": ""
   },
   {
@@ -53,20 +81,6 @@
    "repost_count": 0,
    "like_count": 4,
    "image": ""
-  },
-  {
-   "id": "2132585168435060907",
-   "text": "S1 E12 'Isabella' | 2 of 532",
-   "url": "https://x.com/SopranosOrder/status/2132585168435060907",
-   "created_at": "2026-12-14T21:15:00+00:00",
-   "sent_at": "2026-12-14T21:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 2,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZa0vaGXwAANVWE.jpg"
   },
   {
    "id": "2132548872039813393",
@@ -93,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 2,
    "repost_count": 3,
-   "like_count": 39,
+   "like_count": 40,
    "image": "https://pbs.twimg.com/media/HZhEeHiXgAAm7aH.jpg"
   },
   {
