@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T09:51:39+00:00",
+ "updated_at": "2026-12-15T10:06:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2132777688184090733",
+   "text": "S1 E12 'Isabella' | 53 of 532",
+   "url": "https://x.com/SopranosOrder/status/2132777688184090733",
+   "created_at": "2026-12-15T10:00:00+00:00",
+   "sent_at": "2026-12-15T10:00:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HZiJqvGW0AAmRBS.jpg"
+  },
+  {
    "id": "2132773912320843945",
    "text": "S1 E12 'Isabella' | 52 of 532",
    "url": "https://x.com/SopranosOrder/status/2132773912320843945",
@@ -21,24 +35,10 @@
    "author_name": "Every Moment of The Sopranos in Order",
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZiJnFXWAAAkb80.jpg"
-  },
-  {
-   "id": "2132770142870245781",
-   "text": "S1 E12 'Isabella' | 51 of 532",
-   "url": "https://x.com/SopranosOrder/status/2132770142870245781",
-   "created_at": "2026-12-15T09:30:01+00:00",
-   "sent_at": "2026-12-15T09:30:01+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 1,
    "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HZiJkLAXYAAbmmi.jpg"
+   "like_count": 4,
+   "image": "https://pbs.twimg.com/media/HZiJnFXWAAAkb80.jpg"
   },
   {
    "id": "2132740997327344105",
