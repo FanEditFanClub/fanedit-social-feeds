@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T13:51:39+00:00",
+ "updated_at": "2026-12-15T14:06:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2132838088611172409",
+   "text": "S1 E12 'Isabella' | 69 of 532",
+   "url": "https://x.com/SopranosOrder/status/2132838088611172409",
+   "created_at": "2026-12-15T14:00:01+00:00",
+   "sent_at": "2026-12-15T14:00:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZiKdtxWIAETaZB.jpg"
+  },
+  {
    "id": "2132834310776393783",
    "text": "S1 E12 'Isabella' | 68 of 532",
    "url": "https://x.com/SopranosOrder/status/2132834310776393783",
@@ -23,22 +37,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": "https://pbs.twimg.com/media/HZiKaM_WgAA1aD1.jpg"
-  },
-  {
-   "id": "2132830283166527709",
-   "text": "S1 E12 'Isabella' | 67 of 532",
-   "url": "https://x.com/SopranosOrder/status/2132830283166527709",
-   "created_at": "2026-12-15T13:29:00+00:00",
-   "sent_at": "2026-12-15T13:29:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HZiKXUeXcAASDqQ.jpg"
   },
   {
    "id": "2132819926142632132",
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 10,
+   "like_count": 11,
    "image": ""
   },
   {
@@ -91,20 +91,6 @@
    "author_name": "onyx",
    "author_handle": "Onyx_Tw",
    "author_avatar": "https://pbs.twimg.com/profile_images/2050445504882884608/rdoqP-2h_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": ""
-  },
-  {
-   "id": "2132665636228563317",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Blade Runner 2099 | The Final Cut | Progress Update #1.\n\nhttps://www.reddit.com/r/starlightfanedits/comments/1yjlftz/blade_runner_2099_the_final_cut_progress_update_1/",
-   "url": "https://x.com/FanEditFanClub/status/2132665636228563317",
-   "created_at": "2026-12-15T02:34:45+00:00",
-   "sent_at": "2026-12-15T02:34:45+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 0,
