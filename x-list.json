@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T05:06:40+00:00",
+ "updated_at": "2026-12-15T05:21:42+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2132705963840827569",
+   "text": "S1 E12 'Isabella' | 34 of 532",
+   "url": "https://x.com/SopranosOrder/status/2132705963840827569",
+   "created_at": "2026-12-15T05:15:00+00:00",
+   "sent_at": "2026-12-15T05:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 1,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZiIqGrXcAA3lMR.jpg"
+  },
+  {
    "id": "2132702193136337115",
    "text": "S1 E12 'Isabella' | 33 of 532",
    "url": "https://x.com/SopranosOrder/status/2132702193136337115",
@@ -21,24 +35,10 @@
    "author_name": "Every Moment of The Sopranos in Order",
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 2,
+   "reply_count": 3,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 5,
    "image": "https://pbs.twimg.com/media/HZiInX0WsAAVF7d.jpg"
-  },
-  {
-   "id": "2132698414374678728",
-   "text": "S1 E12 'Isabella' | 32 of 532",
-   "url": "https://x.com/SopranosOrder/status/2132698414374678728",
-   "created_at": "2026-12-15T04:45:00+00:00",
-   "sent_at": "2026-12-15T04:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HZiIj41WcAACFPD.jpg"
   },
   {
    "id": "2132665636228563317",
@@ -106,8 +106,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 2,
-   "repost_count": 111,
-   "like_count": 2285,
+   "repost_count": 112,
+   "like_count": 2325,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HY9RhbCbUAAeg-y.jpg"
   },
   {
@@ -149,22 +149,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 2,
    "repost_count": 5,
-   "like_count": 60,
+   "like_count": 61,
    "image": "https://pbs.twimg.com/media/HZhEeHiXgAAm7aH.jpg"
-  },
-  {
-   "id": "2132527869305966888",
-   "text": "Koi toh mujhe expose ya troll kardo please?",
-   "url": "https://x.com/CUTSMITHRT/status/2132527869305966888",
-   "created_at": "2026-12-14T17:27:19+00:00",
-   "sent_at": "2026-12-14T17:27:19+00:00",
-   "author_name": "Relapso Tucuste",
-   "author_handle": "CUTSMITHRT",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2075313928964644864/5WnbUgFc_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": ""
   }
  ]
 }
