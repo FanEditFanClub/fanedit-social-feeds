@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T01:51:48+00:00",
+ "updated_at": "2026-12-15T02:06:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2132656896419172404",
+   "text": "S1 E12 'Isabella' | 21 of 532",
+   "url": "https://x.com/SopranosOrder/status/2132656896419172404",
+   "created_at": "2026-12-15T02:00:01+00:00",
+   "sent_at": "2026-12-15T02:00:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZiICRaXEAAB8EI.jpg"
+  },
+  {
    "id": "2132653115648131157",
    "text": "S1 E12 'Isabella' | 20 of 532",
    "url": "https://x.com/SopranosOrder/status/2132653115648131157",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/media/HZiH-ubW8AEKnre.jpg"
   },
   {
@@ -37,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 8,
+   "like_count": 12,
    "image": "https://pbs.twimg.com/media/HZixxdVXsAAVJWz.jpg"
   },
   {
@@ -53,20 +67,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2132649342259408910",
-   "text": "S1 E12 'Isabella' | 19 of 532",
-   "url": "https://x.com/SopranosOrder/status/2132649342259408910",
-   "created_at": "2026-12-15T01:30:00+00:00",
-   "sent_at": "2026-12-15T01:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HZiH7khXkAETAY_.jpg"
   },
   {
    "id": "2132638426629615999",
@@ -120,8 +120,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 2,
-   "repost_count": 80,
-   "like_count": 1486,
+   "repost_count": 83,
+   "like_count": 1557,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HY9RhbCbUAAeg-y.jpg"
   },
   {
