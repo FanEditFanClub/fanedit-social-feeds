@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T02:21:48+00:00",
+ "updated_at": "2026-12-15T02:36:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2132665636228563317",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Blade Runner 2099 | The Final Cut | Progress Update #1.\n\nhttps://www.reddit.com/r/starlightfanedits/comments/1yjlftz/blade_runner_2099_the_final_cut_progress_update_1/",
+   "url": "https://x.com/FanEditFanClub/status/2132665636228563317",
+   "created_at": "2026-12-15T02:34:45+00:00",
+   "sent_at": "2026-12-15T02:34:45+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
+   "id": "2132664441636340036",
+   "text": "S1 E12 'Isabella' | 23 of 532",
+   "url": "https://x.com/SopranosOrder/status/2132664441636340036",
+   "created_at": "2026-12-15T02:30:00+00:00",
+   "sent_at": "2026-12-15T02:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 1,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZiIISUXUAAGL2z.jpg"
+  },
+  {
    "id": "2132660665408204946",
    "text": "S1 E12 'Isabella' | 22 of 532",
    "url": "https://x.com/SopranosOrder/status/2132660665408204946",
@@ -25,34 +53,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": "https://pbs.twimg.com/media/HZiIFK_XkAAtQTs.jpg"
-  },
-  {
-   "id": "2132656896419172404",
-   "text": "S1 E12 'Isabella' | 21 of 532",
-   "url": "https://x.com/SopranosOrder/status/2132656896419172404",
-   "created_at": "2026-12-15T02:00:01+00:00",
-   "sent_at": "2026-12-15T02:00:01+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 0,
-   "like_count": 5,
-   "image": "https://pbs.twimg.com/media/HZiICRaXEAAB8EI.jpg"
-  },
-  {
-   "id": "2132652408341758239",
-   "text": "finished at 234 clips!! super excited to post this :) I\u2019ll post it tomorrow afternoon!!",
-   "url": "https://x.com/uhbucky/status/2132652408341758239",
-   "created_at": "2026-12-15T01:42:11+00:00",
-   "sent_at": "2026-12-15T01:42:11+00:00",
-   "author_name": "mellie",
-   "author_handle": "uhbucky",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 20,
-   "image": "https://pbs.twimg.com/media/HZixxdVXsAAVJWz.jpg"
   },
   {
    "id": "2132650537224962052",
@@ -83,20 +83,6 @@
    "image": ""
   },
   {
-   "id": "2132635395296821564",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Requesting Home Alone Tarantula-Free Cut.\n\nhttps://www.reddit.com/r/fanedits/comments/1yjg05w/requesting_home_alone_tarantulafree_cut/",
-   "url": "https://x.com/FanEditFanClub/status/2132635395296821564",
-   "created_at": "2026-12-15T00:34:35+00:00",
-   "sent_at": "2026-12-15T00:34:35+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": ""
-  },
-  {
    "id": "2132604777167192310",
    "text": "Yessss!",
    "url": "https://x.com/StebobM/status/2132604777167192310",
@@ -120,8 +106,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 2,
-   "repost_count": 84,
-   "like_count": 1623,
+   "repost_count": 89,
+   "like_count": 1708,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HY9RhbCbUAAeg-y.jpg"
   },
   {
@@ -163,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 2,
    "repost_count": 4,
-   "like_count": 51,
+   "like_count": 52,
    "image": "https://pbs.twimg.com/media/HZhEeHiXgAAm7aH.jpg"
   },
   {
