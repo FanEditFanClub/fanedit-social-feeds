@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T17:21:41+00:00",
+ "updated_at": "2026-12-16T17:36:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2133254634554687863",
+   "text": "I really don\u2019t get why any are up in arms about what he is saying here. Zack did take a risk, one of which paid off imo. I also think it was something that would benefit future adaptions of Superman because they wouldn\u2019t have to ask those questions.",
+   "url": "https://x.com/StebobM/status/2133254634554687863",
+   "created_at": "2026-12-16T17:35:13+00:00",
+   "sent_at": "2026-12-16T17:35:13+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 1,
+   "image": ""
+  },
+  {
+   "id": "2133253068972085531",
+   "text": "S1 E12 'Isabella' | 179 of 532",
+   "url": "https://x.com/SopranosOrder/status/2133253068972085531",
+   "created_at": "2026-12-16T17:29:00+00:00",
+   "sent_at": "2026-12-16T17:29:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZlgtlvWwAAF7tT.jpg"
+  },
+  {
    "id": "2133249798304051481",
    "text": "S1 E12 'Isabella' | 178 of 532",
    "url": "https://x.com/SopranosOrder/status/2133249798304051481",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 6,
+   "like_count": 8,
    "image": "https://pbs.twimg.com/media/HZlgq-wXYAAfSsf.jpg"
-  },
-  {
-   "id": "2133245772267159641",
-   "text": "S1 E12 'Isabella' | 177 of 532",
-   "url": "https://x.com/SopranosOrder/status/2133245772267159641",
-   "created_at": "2026-12-16T17:00:00+00:00",
-   "sent_at": "2026-12-16T17:00:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HZlgoDlWgAAg5Of.jpg"
   },
   {
    "id": "2133241295090970688",
@@ -78,8 +92,8 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
-   "repost_count": 3,
-   "like_count": 64,
+   "repost_count": 5,
+   "like_count": 74,
    "image": "https://pbs.twimg.com/media/HZrJIBjX0AAwtwe.jpg"
   },
   {
@@ -105,9 +119,9 @@
    "author_name": "florentdrive2",
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
-   "reply_count": 2,
+   "reply_count": 3,
    "repost_count": 6,
-   "like_count": 127,
+   "like_count": 135,
    "image": ""
   },
   {
@@ -120,8 +134,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 56,
-   "repost_count": 135,
-   "like_count": 4277,
+   "repost_count": 144,
+   "like_count": 4497,
    "image": "https://pbs.twimg.com/media/HZqcmLmWEAAvg5J.jpg"
   },
   {
@@ -136,20 +150,6 @@
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 0,
-   "image": ""
-  },
-  {
-   "id": "2133147676011340054",
-   "text": "Nobody should have to trust anything other than their own feelings. Whatever score is given by critics or the audience is irrelevant. It also doesn\u2019t make those people right/wrong end of the day it\u2019s all subjective opinions.",
-   "url": "https://x.com/StebobM/status/2133147676011340054",
-   "created_at": "2026-12-16T10:30:12+00:00",
-   "sent_at": "2026-12-16T10:30:12+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 5,
    "image": ""
   }
  ]
