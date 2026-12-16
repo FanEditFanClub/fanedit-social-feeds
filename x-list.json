@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T00:36:40+00:00",
+ "updated_at": "2026-12-16T00:51:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2133000404283576540",
+   "text": "S1 E12 'Isabella' | 112 of 532",
+   "url": "https://x.com/SopranosOrder/status/2133000404283576540",
+   "created_at": "2026-12-16T00:45:00+00:00",
+   "sent_at": "2026-12-16T00:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZlc9buXkAAjJEF.jpg"
+  },
+  {
    "id": "2132996630408495407",
    "text": "S1 E12 'Isabella' | 111 of 532",
    "url": "https://x.com/SopranosOrder/status/2132996630408495407",
@@ -22,23 +36,9 @@
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
+   "repost_count": 1,
    "like_count": 4,
    "image": "https://pbs.twimg.com/media/HZlc5TGXEAE5e6W.jpg"
-  },
-  {
-   "id": "2132992854377320529",
-   "text": "S1 E12 'Isabella' | 110 of 532",
-   "url": "https://x.com/SopranosOrder/status/2132992854377320529",
-   "created_at": "2026-12-16T00:15:00+00:00",
-   "sent_at": "2026-12-16T00:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HZlc1fiWMAAnFXM.jpg"
   },
   {
    "id": "2132962424789643647",
@@ -92,8 +92,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 3,
-   "repost_count": 201,
-   "like_count": 3037,
+   "repost_count": 204,
+   "like_count": 3125,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HZb5DjIXAAAGH7A.jpg"
   },
   {
