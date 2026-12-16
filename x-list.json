@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T07:06:40+00:00",
+ "updated_at": "2026-12-16T07:21:39+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2133099795548102668",
+   "text": "It has and always will be irrelevant but seeing some people who weaponised it when the movies they care about were getting high scores now switching up on it is hilarious to me",
+   "url": "https://x.com/StebobM/status/2133099795548102668",
+   "created_at": "2026-12-16T07:19:56+00:00",
+   "sent_at": "2026-12-16T07:19:56+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
+   "id": "2133098550842069029",
+   "text": "S1 E12 'Isabella' | 138 of 532",
+   "url": "https://x.com/SopranosOrder/status/2133098550842069029",
+   "created_at": "2026-12-16T07:15:00+00:00",
+   "sent_at": "2026-12-16T07:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZlefhlWYAA4JKy.jpg"
+  },
+  {
    "id": "2133094776090005839",
    "text": "S1 E12 'Isabella' | 137 of 532",
    "url": "https://x.com/SopranosOrder/status/2133094776090005839",
@@ -23,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/media/HZlecp1XgAAogNJ.jpg"
   },
   {
@@ -41,20 +69,6 @@
    "image": "https://pbs.twimg.com/media/HZpEqQ4XYAA3ksO.jpg"
   },
   {
-   "id": "2133091001279332696",
-   "text": "S1 E12 'Isabella' | 136 of 532",
-   "url": "https://x.com/SopranosOrder/status/2133091001279332696",
-   "created_at": "2026-12-16T06:45:00+00:00",
-   "sent_at": "2026-12-16T06:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZleZSvW4AIRyVs.jpg"
-  },
-  {
    "id": "2133088286235308466",
    "text": "People who are attacking others online because they didn\u2019t like Doomsday and you haven\u2019t even seen it yourself yet?",
    "url": "https://x.com/StebobM/status/2133088286235308466",
@@ -65,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 1,
    "repost_count": 0,
-   "like_count": 3,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HZpAfOgXUAAqAij.jpg"
   },
   {
@@ -119,24 +133,10 @@
    "author_name": "florentdrive2",
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
-   "reply_count": 2,
-   "repost_count": 18,
-   "like_count": 117,
+   "reply_count": 3,
+   "repost_count": 19,
+   "like_count": 120,
    "image": "https://pbs.twimg.com/media/HZn33ttXEAA1Hju.jpg"
-  },
-  {
-   "id": "2132962424789643647",
-   "text": "One of the best Christmas episodes ever made of any series",
-   "url": "https://x.com/StebobM/status/2132962424789643647",
-   "created_at": "2026-12-15T22:14:05+00:00",
-   "sent_at": "2026-12-15T22:14:05+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 1,
-   "image": ""
   }
  ]
 }
