@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T16:36:41+00:00",
+ "updated_at": "2026-12-16T16:51:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2133241997804577062",
+   "text": "S1 E12 'Isabella' | 176 of 532",
+   "url": "https://x.com/SopranosOrder/status/2133241997804577062",
+   "created_at": "2026-12-16T16:45:00+00:00",
+   "sent_at": "2026-12-16T16:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 3,
+   "image": "https://pbs.twimg.com/media/HZlgj3MX0AAqJdX.jpg"
+  },
+  {
+   "id": "2133241295090970688",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - The Boys: Proper Ending.\n\nhttps://www.reddit.com/r/fanedits/comments/1ykcro4/the_boys_proper_ending/",
+   "url": "https://x.com/FanEditFanClub/status/2133241295090970688",
+   "created_at": "2026-12-16T16:42:13+00:00",
+   "sent_at": "2026-12-16T16:42:13+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2133239666094506276",
    "text": "Builder brought coffee and donuts for us today.",
    "url": "https://x.com/TheManlet_King/status/2133239666094506276",
@@ -21,9 +49,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
+   "reply_count": 1,
+   "repost_count": 1,
+   "like_count": 28,
    "image": "https://pbs.twimg.com/media/HZrKKxBXUAAYVio.jpg"
   },
   {
@@ -36,8 +64,8 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
+   "repost_count": 1,
+   "like_count": 26,
    "image": "https://pbs.twimg.com/media/HZrJIBjX0AAwtwe.jpg"
   },
   {
@@ -51,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": "https://pbs.twimg.com/media/HZlgckiXUAAF1Dd.jpg"
   },
   {
@@ -65,22 +93,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 2,
    "image": ""
-  },
-  {
-   "id": "2133234447495381174",
-   "text": "S1 E12 'Isabella' | 174 of 532",
-   "url": "https://x.com/SopranosOrder/status/2133234447495381174",
-   "created_at": "2026-12-16T16:15:00+00:00",
-   "sent_at": "2026-12-16T16:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HZlgZ_5WgAADmmx.jpg"
   },
   {
    "id": "2133218435907870791",
@@ -93,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 2,
    "repost_count": 3,
-   "like_count": 106,
+   "like_count": 113,
    "image": ""
   },
   {
@@ -105,9 +119,9 @@
    "author_name": "mellie",
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 51,
-   "repost_count": 116,
-   "like_count": 3572,
+   "reply_count": 53,
+   "repost_count": 121,
+   "like_count": 3817,
    "image": "https://pbs.twimg.com/media/HZqcmLmWEAAvg5J.jpg"
   },
   {
@@ -135,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 4,
+   "like_count": 5,
    "image": ""
   }
  ]
