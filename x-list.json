@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T07:21:39+00:00",
+ "updated_at": "2026-12-16T07:36:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2133102325615186212",
+   "text": "S1 E12 'Isabella' | 139 of 532",
+   "url": "https://x.com/SopranosOrder/status/2133102325615186212",
+   "created_at": "2026-12-16T07:30:00+00:00",
+   "sent_at": "2026-12-16T07:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZlejW4WYAASJv7.jpg"
+  },
   {
    "id": "2133099795548102668",
    "text": "It has and always will be irrelevant but seeing some people who weaponised it when the movies they care about were getting high scores now switching up on it is hilarious to me",
@@ -41,20 +55,6 @@
    "image": "https://pbs.twimg.com/media/HZlefhlWYAA4JKy.jpg"
   },
   {
-   "id": "2133094776090005839",
-   "text": "S1 E12 'Isabella' | 137 of 532",
-   "url": "https://x.com/SopranosOrder/status/2133094776090005839",
-   "created_at": "2026-12-16T07:00:00+00:00",
-   "sent_at": "2026-12-16T07:00:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HZlecp1XgAAogNJ.jpg"
-  },
-  {
    "id": "2133092868419915905",
    "text": "\ud83c\udfac 10 years of Rogue One! Released Dec 16, 2016. To mark it, we're spotlighting our Star Wars - Rogue One: A Star Wars Story - Hal9000 Cut - Fan Edit. DM us for the link!",
    "url": "https://x.com/FanEditFanClub/status/2133092868419915905",
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 1,
    "repost_count": 0,
-   "like_count": 4,
+   "like_count": 5,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HZpAfOgXUAAqAij.jpg"
   },
   {
@@ -135,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 3,
    "repost_count": 19,
-   "like_count": 120,
+   "like_count": 125,
    "image": "https://pbs.twimg.com/media/HZn33ttXEAA1Hju.jpg"
   }
  ]
