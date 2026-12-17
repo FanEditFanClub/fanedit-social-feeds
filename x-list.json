@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T01:06:39+00:00",
+ "updated_at": "2026-12-17T01:21:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2133370341682495965",
+   "text": "S1 E12 'Isabella' | 210 of 532",
+   "url": "https://x.com/SopranosOrder/status/2133370341682495965",
+   "created_at": "2026-12-17T01:15:00+00:00",
+   "sent_at": "2026-12-17T01:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZqmxbcWMAEdOGA.jpg"
+  },
+  {
+   "id": "2133369351080186070",
+   "text": "Things that are spiritually Christmas that don't have anything to do with Christmas:\n\nLotR\nFallout 3\nMortal Kombat (1995)\nThe Digimon movie\nRocky 1-4\nSnatch",
+   "url": "https://x.com/TheManlet_King/status/2133369351080186070",
+   "created_at": "2026-12-17T01:11:04+00:00",
+   "sent_at": "2026-12-17T01:11:04+00:00",
+   "author_name": "Manlet King \u2629",
+   "author_handle": "TheManlet_King",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
+   "reply_count": 1,
+   "repost_count": 0,
+   "like_count": 4,
+   "image": ""
+  },
+  {
    "id": "2133366576850375020",
    "text": "S1 E12 'Isabella' | 209 of 532",
    "url": "https://x.com/SopranosOrder/status/2133366576850375020",
@@ -25,20 +53,6 @@
    "repost_count": 0,
    "like_count": 3,
    "image": "https://pbs.twimg.com/media/HZqmutlWsAET4z-.jpg"
-  },
-  {
-   "id": "2133362792384368734",
-   "text": "S1 E12 'Isabella' | 208 of 532",
-   "url": "https://x.com/SopranosOrder/status/2133362792384368734",
-   "created_at": "2026-12-17T00:45:00+00:00",
-   "sent_at": "2026-12-17T00:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HZqmqknW4AEjzwA.jpg"
   },
   {
    "id": "2133360734503321866",
@@ -135,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 25,
+   "like_count": 26,
    "image": "https://pbs.twimg.com/media/HZsCsX-XYAAnEGj.jpg"
   },
   {
@@ -148,23 +162,9 @@
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 4,
-   "repost_count": 0,
+   "repost_count": 1,
    "like_count": 32,
    "image": ""
-  },
-  {
-   "id": "2133239666094506276",
-   "text": "Builder brought coffee and donuts for us today.",
-   "url": "https://x.com/TheManlet_King/status/2133239666094506276",
-   "created_at": "2026-12-16T16:35:44+00:00",
-   "sent_at": "2026-12-16T16:35:44+00:00",
-   "author_name": "Manlet King \u2629",
-   "author_handle": "TheManlet_King",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 1,
-   "like_count": 49,
-   "image": "https://pbs.twimg.com/media/HZrKKxBXUAAYVio.jpg"
   },
   {
    "id": "2133239242419748982",
@@ -177,7 +177,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 12,
-   "like_count": 173,
+   "like_count": 175,
    "image": "https://pbs.twimg.com/media/HZrJIBjX0AAwtwe.jpg"
   }
  ]
