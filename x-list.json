@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T04:06:49+00:00",
+ "updated_at": "2026-12-17T04:21:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2133415640413458843",
+   "text": "S1 E12 'Isabella' | 222 of 532",
+   "url": "https://x.com/SopranosOrder/status/2133415640413458843",
+   "created_at": "2026-12-17T04:15:00+00:00",
+   "sent_at": "2026-12-17T04:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 4,
+   "image": "https://pbs.twimg.com/media/HZqnfO6WoAAwLdJ.jpg"
+  },
   {
    "id": "2133411868069056588",
    "text": "S1 E12 'Isabella' | 221 of 532",
@@ -27,20 +41,6 @@
    "image": "https://pbs.twimg.com/media/HZqncblWsAASZ7R.jpg"
   },
   {
-   "id": "2133408090418454549",
-   "text": "S1 E12 'Isabella' | 220 of 532",
-   "url": "https://x.com/SopranosOrder/status/2133408090418454549",
-   "created_at": "2026-12-17T03:45:00+00:00",
-   "sent_at": "2026-12-17T03:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 6,
-   "image": "https://pbs.twimg.com/media/HZqnYuXWkAAetk5.jpg"
-  },
-  {
    "id": "2133389920748323192",
    "text": "LET THEM FIGHT",
    "url": "https://x.com/uhbucky/status/2133389920748323192",
@@ -50,8 +50,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
-   "repost_count": 4,
-   "like_count": 55,
+   "repost_count": 5,
+   "like_count": 65,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HZtS0bhWwAAPRyk.jpg"
   },
   {
@@ -64,8 +64,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 4,
-   "repost_count": 5,
-   "like_count": 132,
+   "repost_count": 8,
+   "like_count": 161,
    "image": "https://pbs.twimg.com/media/HZtRy_UWcAAHSFV.jpg"
   },
   {
