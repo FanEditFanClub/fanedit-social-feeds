@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T14:22:04+00:00",
+ "updated_at": "2026-12-17T14:37:09+00:00",
  "source": "syndication, buffer fallback",
  "profile": {
   "name": "Fan Edit Fan Club",
@@ -7,6 +7,21 @@
   "picture": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2133568837517738116",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Dune - The Baliscon Cut UHD.\n\nhttps://www.reddit.com/r/fanedits/comments/1ylmd1l/dune_the_baliscon_cut_uhd/",
+   "url": "https://x.com/FanEditFanClub/status/2133568837517738116",
+   "sent_at": "2026-12-17T14:23:45+00:00",
+   "created_at": "2026-12-17T14:23:45+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "",
+   "source": "syndication"
+  },
   {
    "id": "2133553738291741078",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - Yu-Gi-Oh!: Millennium Origin | A Duel Monsters Movie.\n\nhttps://www.reddit.com/r/fanedits/comments/1yllja9/yugioh_millennium_origin_a_duel_monsters_movie/",
@@ -133,21 +148,6 @@
    "url": "https://x.com/2072539271450312704/status/2133271504615842047",
    "sent_at": "2026-12-16T18:42:15+00:00",
    "created_at": "2026-12-16T18:42:15+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "",
-   "source": "buffer"
-  },
-  {
-   "id": "2133256405582799277",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Hello..\n\nhttps://www.reddit.com/r/fanedits/comments/1ykczrq/hello/",
-   "url": "https://x.com/2072539271450312704/status/2133256405582799277",
-   "sent_at": "2026-12-16T17:42:15+00:00",
-   "created_at": "2026-12-16T17:42:15+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
    "author_avatar": "",
