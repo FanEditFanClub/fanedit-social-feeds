@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T13:36:42+00:00",
+ "updated_at": "2026-12-17T13:51:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2133559086369120752",
+   "text": "S1 E12 'Isabella' | 260 of 532",
+   "url": "https://x.com/SopranosOrder/status/2133559086369120752",
+   "created_at": "2026-12-17T13:45:00+00:00",
+   "sent_at": "2026-12-17T13:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZqpeA9WgAARf4n.jpg"
+  },
   {
    "id": "2133555310711517187",
    "text": "S1 E12 'Isabella' | 259 of 532",
@@ -39,20 +53,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2133551535749574934",
-   "text": "S1 E12 'Isabella' | 258 of 532",
-   "url": "https://x.com/SopranosOrder/status/2133551535749574934",
-   "created_at": "2026-12-17T13:15:00+00:00",
-   "sent_at": "2026-12-17T13:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZqpXnAWIAAZr4Y.jpg"
   },
   {
    "id": "2133538623936921633",
@@ -93,22 +93,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 6,
+   "like_count": 7,
    "image": ""
-  },
-  {
-   "id": "2133389920748323192",
-   "text": "LET THEM FIGHT",
-   "url": "https://x.com/uhbucky/status/2133389920748323192",
-   "created_at": "2026-12-17T02:32:48+00:00",
-   "sent_at": "2026-12-17T02:32:48+00:00",
-   "author_name": "mellie",
-   "author_handle": "uhbucky",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 11,
-   "like_count": 120,
-   "image": "https://pbs.twimg.com/tweet_video_thumb/HZtS0bhWwAAPRyk.jpg"
   }
  ]
 }
