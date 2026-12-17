@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T06:06:42+00:00",
+ "updated_at": "2026-12-17T06:21:48+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2133445840031379584",
+   "text": "S1 E12 'Isabella' | 230 of 532",
+   "url": "https://x.com/SopranosOrder/status/2133445840031379584",
+   "created_at": "2026-12-17T06:15:00+00:00",
+   "sent_at": "2026-12-17T06:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZqn5foXIAA7U1P.jpg"
+  },
+  {
+   "id": "2133445641875689671",
+   "text": "I gotta stop arguing with burners and bots it\u2019s what they want",
+   "url": "https://x.com/StebobM/status/2133445641875689671",
+   "created_at": "2026-12-17T06:14:13+00:00",
+   "sent_at": "2026-12-17T06:14:13+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/tweet_video_thumb/HZuFgDCWQAAHK6P.jpg"
+  },
+  {
    "id": "2133442064368935024",
    "text": "S1 E12 'Isabella' | 229 of 532",
    "url": "https://x.com/SopranosOrder/status/2133442064368935024",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 3,
+   "like_count": 5,
    "image": "https://pbs.twimg.com/media/HZqn2hEXoAAqsz_.jpg"
-  },
-  {
-   "id": "2133438289751491043",
-   "text": "S1 E12 'Isabella' | 228 of 532",
-   "url": "https://x.com/SopranosOrder/status/2133438289751491043",
-   "created_at": "2026-12-17T05:45:00+00:00",
-   "sent_at": "2026-12-17T05:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZqnyvRXoAA0uyZ.jpg"
   },
   {
    "id": "2133437472004555168",
@@ -79,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
    "repost_count": 8,
-   "like_count": 92,
+   "like_count": 94,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HZtS0bhWwAAPRyk.jpg"
   },
   {
@@ -92,8 +106,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 5,
-   "repost_count": 41,
-   "like_count": 547,
+   "repost_count": 45,
+   "like_count": 619,
    "image": "https://pbs.twimg.com/media/HZtRy_UWcAAHSFV.jpg"
   },
   {
@@ -150,20 +164,6 @@
    "reply_count": 1,
    "repost_count": 0,
    "like_count": 2,
-   "image": ""
-  },
-  {
-   "id": "2133308782125932776",
-   "text": "Absolutely brilliant scene, as far as first reveals go it\u2019s one of the best of all time",
-   "url": "https://x.com/StebobM/status/2133308782125932776",
-   "created_at": "2026-12-16T21:10:23+00:00",
-   "sent_at": "2026-12-16T21:10:23+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 4,
-   "like_count": 24,
    "image": ""
   },
   {
