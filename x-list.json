@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T19:06:40+00:00",
+ "updated_at": "2026-12-17T19:21:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2133642132464246970",
+   "text": "S1 E12 'Isabella' | 282 of 532",
+   "url": "https://x.com/SopranosOrder/status/2133642132464246970",
+   "created_at": "2026-12-17T19:15:00+00:00",
+   "sent_at": "2026-12-17T19:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZqqi4dWYAA9Ixo.jpg"
+  },
+  {
+   "id": "2133641750614827260",
+   "text": "That\u2019s great casting",
+   "url": "https://x.com/StebobM/status/2133641750614827260",
+   "created_at": "2026-12-17T19:13:29+00:00",
+   "sent_at": "2026-12-17T19:13:29+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": ""
+  },
+  {
    "id": "2133638365446639903",
    "text": "S1 E12 'Isabella' | 281 of 532",
    "url": "https://x.com/SopranosOrder/status/2133638365446639903",
@@ -23,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 3,
+   "like_count": 5,
    "image": "https://pbs.twimg.com/media/HZqqf1XW4AAvXoY.jpg"
   },
   {
@@ -39,20 +67,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": "https://pbs.twimg.com/media/HZwxmxCXoAA4xz8.jpg"
-  },
-  {
-   "id": "2133634582842921040",
-   "text": "S1 E12 'Isabella' | 280 of 532",
-   "url": "https://x.com/SopranosOrder/status/2133634582842921040",
-   "created_at": "2026-12-17T18:45:00+00:00",
-   "sent_at": "2026-12-17T18:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HZqqcVsWIAEtAOQ.jpg"
   },
   {
    "id": "2133630164492050766",
@@ -93,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 2,
-   "like_count": 73,
+   "like_count": 78,
    "image": "https://pbs.twimg.com/media/HZwYAS6WgAAc-Hm.jpg"
   },
   {
@@ -106,23 +120,9 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 1,
-   "repost_count": 24,
-   "like_count": 260,
+   "repost_count": 27,
+   "like_count": 283,
    "image": "https://pbs.twimg.com/media/HZwWTnYXMAASjYJ.jpg"
-  },
-  {
-   "id": "2133572988406583472",
-   "text": "No Immortals? That film is so underrated",
-   "url": "https://x.com/StebobM/status/2133572988406583472",
-   "created_at": "2026-12-17T14:40:14+00:00",
-   "sent_at": "2026-12-17T14:40:14+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/tweet_video_thumb/HZv5TztWMAArVKW.jpg"
   },
   {
    "id": "2133568837517738116",
