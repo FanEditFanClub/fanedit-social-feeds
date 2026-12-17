@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T21:37:06+00:00",
+ "updated_at": "2026-12-17T21:51:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,34 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2133680513684492691",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Dune - The Baliscon Cut UHD.\n\nhttps://www.reddit.com/r/moviesremastered/comments/1ylmiq0/dune_the_baliscon_cut_uhd/",
+   "url": "https://x.com/FanEditFanClub/status/2133680513684492691",
+   "created_at": "2026-12-17T21:47:30+00:00",
+   "sent_at": "2026-12-17T21:47:30+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
+   "id": "2133679882450116988",
+   "text": "S1 E12 'Isabella' | 292 of 532",
+   "url": "https://x.com/SopranosOrder/status/2133679882450116988",
+   "created_at": "2026-12-17T21:45:00+00:00",
+   "sent_at": "2026-12-17T21:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZqrDcsXkAAs5N5.jpg"
+  },
   {
    "id": "2133676109833060458",
    "text": "S1 E12 'Isabella' | 291 of 532",
@@ -27,20 +55,6 @@
    "image": "https://pbs.twimg.com/media/HZqq_3fWYAEIyDQ.jpg"
   },
   {
-   "id": "2133672332057096674",
-   "text": "S1 E12 'Isabella' | 290 of 532",
-   "url": "https://x.com/SopranosOrder/status/2133672332057096674",
-   "created_at": "2026-12-17T21:15:00+00:00",
-   "sent_at": "2026-12-17T21:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HZqq9EDWsAEvFlq.jpg"
-  },
-  {
    "id": "2133656314064806185",
    "text": "1999 kids toy infomercial type meal.",
    "url": "https://x.com/TheManlet_King/status/2133656314064806185",
@@ -51,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 2,
    "repost_count": 0,
-   "like_count": 25,
+   "like_count": 28,
    "image": ""
   },
   {
@@ -107,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 2,
    "repost_count": 0,
-   "like_count": 5,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HZwl2iwWkAADlpq.jpg"
   },
   {
@@ -121,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 3,
-   "like_count": 104,
+   "like_count": 108,
    "image": "https://pbs.twimg.com/media/HZwYAS6WgAAc-Hm.jpg"
   },
   {
@@ -134,23 +148,9 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 1,
-   "repost_count": 47,
-   "like_count": 591,
+   "repost_count": 52,
+   "like_count": 625,
    "image": "https://pbs.twimg.com/media/HZwWTnYXMAASjYJ.jpg"
-  },
-  {
-   "id": "2133568837517738116",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Dune - The Baliscon Cut UHD.\n\nhttps://www.reddit.com/r/fanedits/comments/1ylmd1l/dune_the_baliscon_cut_uhd/",
-   "url": "https://x.com/FanEditFanClub/status/2133568837517738116",
-   "created_at": "2026-12-17T14:23:45+00:00",
-   "sent_at": "2026-12-17T14:23:45+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": ""
   }
  ]
 }
