@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T12:06:48+00:00",
+ "updated_at": "2026-12-18T12:21:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2133898825454456908",
+   "text": "S1 E12 'Isabella' | 350 of 532",
+   "url": "https://x.com/SopranosOrder/status/2133898825454456908",
+   "created_at": "2026-12-18T12:15:00+00:00",
+   "sent_at": "2026-12-18T12:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZvp7KPWYAAllIW.jpg"
+  },
+  {
+   "id": "2133898205448605719",
+   "text": "Star Wars Force Arena Arcade 2 V 2 General Grievous - 01 https://youtu.be/76Kp3_8SkZE?si=r_VziPJBDOzIZdRk via @YouTube",
+   "url": "https://x.com/shion93Official/status/2133898205448605719",
+   "created_at": "2026-12-18T12:12:32+00:00",
+   "sent_at": "2026-12-18T12:12:32+00:00",
+   "author_name": "Shion",
+   "author_handle": "shion93Official",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1987868573885407232/tpDBd2fq_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2133895060370714671",
    "text": "S1 E12 'Isabella' | 349 of 532",
    "url": "https://x.com/SopranosOrder/status/2133895060370714671",
@@ -23,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/media/HZvp342XUAAsTWJ.jpg"
   },
   {
@@ -39,20 +67,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2133891274944159971",
-   "text": "S1 E12 'Isabella' | 348 of 532",
-   "url": "https://x.com/SopranosOrder/status/2133891274944159971",
-   "created_at": "2026-12-18T11:45:00+00:00",
-   "sent_at": "2026-12-18T11:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HZvpz8YXgAAHCcH.jpg"
   },
   {
    "id": "2133889546077303177",
