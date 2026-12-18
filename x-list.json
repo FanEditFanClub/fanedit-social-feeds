@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T19:51:45+00:00",
+ "updated_at": "2026-12-18T20:21:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2134019620164305035",
+   "text": "S1 E12 'Isabella' | 382 of 532",
+   "url": "https://x.com/SopranosOrder/status/2134019620164305035",
+   "created_at": "2026-12-18T20:15:00+00:00",
+   "sent_at": "2026-12-18T20:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 3,
+   "image": "https://pbs.twimg.com/media/HZvsLaeX0AEdL7S.jpg"
+  },
+  {
+   "id": "2134015849547915577",
+   "text": "S1 E12 'Isabella' | 381 of 532",
+   "url": "https://x.com/SopranosOrder/status/2134015849547915577",
+   "created_at": "2026-12-18T20:00:01+00:00",
+   "sent_at": "2026-12-18T20:00:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 3,
+   "image": "https://pbs.twimg.com/media/HZvsIFDWMAErRDO.jpg"
+  },
+  {
    "id": "2134013321380848049",
    "text": "You can listen directly now.",
    "url": "https://x.com/TheManlet_King/status/2134013321380848049",
@@ -25,20 +53,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2134013283740930048/img/3Sz1ZafgmwDPo_W8.jpg"
-  },
-  {
-   "id": "2134012070253441180",
-   "text": "S1 E12 'Isabella' | 380 of 532",
-   "url": "https://x.com/SopranosOrder/status/2134012070253441180",
-   "created_at": "2026-12-18T19:45:00+00:00",
-   "sent_at": "2026-12-18T19:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZvsCAQWEAEBlgM.jpg"
   },
   {
    "id": "2134010371706920982",
@@ -55,20 +69,6 @@
    "image": ""
   },
   {
-   "id": "2134008297510576267",
-   "text": "S1 E12 'Isabella' | 379 of 532",
-   "url": "https://x.com/SopranosOrder/status/2134008297510576267",
-   "created_at": "2026-12-18T19:30:00+00:00",
-   "sent_at": "2026-12-18T19:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZvr-QlXIAAegnq.jpg"
-  },
-  {
    "id": "2134006905378857313",
    "text": "Even though I think it\u2019s a huge mistake to not get your CBM in front of the biggest audience possible with Doomsday people need to relax over it from the POV that you were somehow needing the dopamine hit. Just enjoy Christmas and look forward to new year.",
    "url": "https://x.com/StebobM/status/2134006905378857313",
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 2,
    "image": ""
   },
   {
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 2,
    "repost_count": 0,
-   "like_count": 5,
+   "like_count": 7,
    "image": ""
   },
   {
@@ -120,8 +120,8 @@
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 1,
-   "repost_count": 17,
-   "like_count": 161,
+   "repost_count": 20,
+   "like_count": 196,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2133985182575116288/img/jvxNqyXcvn0ZxZhf.jpg"
   },
   {
@@ -135,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 3,
    "image": ""
   },
   {
@@ -149,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 8,
+   "like_count": 9,
    "image": ""
   },
   {
