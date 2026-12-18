@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T06:21:44+00:00",
+ "updated_at": "2026-12-18T06:36:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2133812003000942839",
+   "text": "S1 E12 'Isabella' | 327 of 532",
+   "url": "https://x.com/SopranosOrder/status/2133812003000942839",
+   "created_at": "2026-12-18T06:30:00+00:00",
+   "sent_at": "2026-12-18T06:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 3,
+   "image": "https://pbs.twimg.com/media/HZvmID_XIAArg29.jpg"
+  },
+  {
+   "id": "2133810224586715493",
+   "text": "Gunn and his niche grabs again",
+   "url": "https://x.com/StebobM/status/2133810224586715493",
+   "created_at": "2026-12-18T06:22:56+00:00",
+   "sent_at": "2026-12-18T06:22:56+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 1,
+   "repost_count": 1,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/tweet_video_thumb/HZzRFj7XgAABE4D.jpg"
+  },
+  {
    "id": "2133808478603125223",
    "text": "S1 E12 'Isabella' | 326 of 532",
    "url": "https://x.com/SopranosOrder/status/2133808478603125223",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 5,
    "image": "https://pbs.twimg.com/media/HZvmFc4XMAIdLGy.jpg"
-  },
-  {
-   "id": "2133804453413236752",
-   "text": "S1 E12 'Isabella' | 325 of 532",
-   "url": "https://x.com/SopranosOrder/status/2133804453413236752",
-   "created_at": "2026-12-18T06:00:00+00:00",
-   "sent_at": "2026-12-18T06:00:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HZvmCSwWQAAkdnB.jpg"
   },
   {
    "id": "2133803822967365820",
@@ -65,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 3,
    "image": ""
   },
   {
@@ -135,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 4,
    "image": ""
   }
  ]
