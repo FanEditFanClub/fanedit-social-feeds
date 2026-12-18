@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T01:51:45+00:00",
+ "updated_at": "2026-12-18T02:06:47+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2133744058912698713",
+   "text": "S1 E12 'Isabella' | 309 of 532",
+   "url": "https://x.com/SopranosOrder/status/2133744058912698713",
+   "created_at": "2026-12-18T02:00:01+00:00",
+   "sent_at": "2026-12-18T02:00:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HZvk7csXYAEdf7K.jpg"
+  },
+  {
    "id": "2133740027729338410",
    "text": "S1 E12 'Isabella' | 308 of 532",
    "url": "https://x.com/SopranosOrder/status/2133740027729338410",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HZvk3QUX0AAesGF.jpg"
   },
   {
@@ -55,20 +69,6 @@
    "image": "https://pbs.twimg.com/media/HZyPb5DWwAAfig2.jpg"
   },
   {
-   "id": "2133736252788862990",
-   "text": "S1 E12 'Isabella' | 307 of 532",
-   "url": "https://x.com/SopranosOrder/status/2133736252788862990",
-   "created_at": "2026-12-18T01:29:00+00:00",
-   "sent_at": "2026-12-18T01:29:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 12,
-   "image": "https://pbs.twimg.com/media/HZvkzQoWcAAr9M_.jpg"
-  },
-  {
    "id": "2133733337240084659",
    "text": "Doing a private screening with friends and family all presented in 35mm Dec 26th to Jan 1st.... Body Heat // Eye Witness // Ms.45 // Basket Case // El Topo // Blair Witch Project (Festival Cut) All the film will be projected by me & help with my mate Ryan...",
    "url": "https://x.com/NCseventeen/status/2133733337240084659",
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 11,
+   "like_count": 15,
    "image": "https://pbs.twimg.com/media/HZyLB86XQAAZ77i.jpg"
   },
   {
@@ -135,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 2,
    "repost_count": 0,
-   "like_count": 50,
+   "like_count": 51,
    "image": ""
   },
   {
