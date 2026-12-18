@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T19:21:53+00:00",
+ "updated_at": "2026-12-18T19:36:42+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2134008297510576267",
+   "text": "S1 E12 'Isabella' | 379 of 532",
+   "url": "https://x.com/SopranosOrder/status/2134008297510576267",
+   "created_at": "2026-12-18T19:30:00+00:00",
+   "sent_at": "2026-12-18T19:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZvr-QlXIAAegnq.jpg"
+  },
+  {
+   "id": "2134006905378857313",
+   "text": "Even though I think it\u2019s a huge mistake to not get your CBM in front of the biggest audience possible with Doomsday people need to relax over it from the POV that you were somehow needing the dopamine hit. Just enjoy Christmas and look forward to new year.",
+   "url": "https://x.com/StebobM/status/2134006905378857313",
+   "created_at": "2026-12-18T19:24:28+00:00",
+   "sent_at": "2026-12-18T19:24:28+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": ""
+  },
+  {
    "id": "2134004521332249062",
    "text": "S1 E12 'Isabella' | 378 of 532",
    "url": "https://x.com/SopranosOrder/status/2134004521332249062",
@@ -23,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 3,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/media/HZvr6XgWAAA1sU1.jpg"
   },
   {
@@ -35,24 +63,10 @@
    "author_name": "Man of Stevenmas \ud83c\udf84",
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 1,
+   "reply_count": 2,
    "repost_count": 0,
-   "like_count": 3,
+   "like_count": 5,
    "image": ""
-  },
-  {
-   "id": "2134000752095895662",
-   "text": "S1 E12 'Isabella' | 377 of 532",
-   "url": "https://x.com/SopranosOrder/status/2134000752095895662",
-   "created_at": "2026-12-18T19:00:01+00:00",
-   "sent_at": "2026-12-18T19:00:01+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZvrwMQXYAA7MVC.jpg"
   },
   {
    "id": "2133995272820711696",
@@ -91,9 +105,9 @@
    "author_name": "Tom Mason",
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 1,
    "repost_count": 15,
-   "like_count": 124,
+   "like_count": 142,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2133985182575116288/img/jvxNqyXcvn0ZxZhf.jpg"
   },
   {
@@ -164,20 +178,6 @@
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 0,
-   "image": ""
-  },
-  {
-   "id": "2133937210856485141",
-   "text": "My favourite BvS trailer",
-   "url": "https://x.com/StebobM/status/2133937210856485141",
-   "created_at": "2026-12-18T14:47:32+00:00",
-   "sent_at": "2026-12-18T14:47:32+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 2,
-   "like_count": 17,
    "image": ""
   }
  ]
