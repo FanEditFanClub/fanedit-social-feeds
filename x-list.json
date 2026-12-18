@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T22:51:43+00:00",
+ "updated_at": "2026-12-18T23:07:01+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2134061972110836222",
+   "text": "No spoiler review, watch here\ud83d\udc47\ud83c\udffc\n\nThe TRUTH about Avengers: Doomsday\nhttps://youtu.be/u90oJfmYuAs",
+   "url": "https://x.com/CurryMorris17/status/2134061972110836222",
+   "created_at": "2026-12-18T23:03:17+00:00",
+   "sent_at": "2026-12-18T23:03:17+00:00",
+   "author_name": "Curry Morris",
+   "author_handle": "CurryMorris17",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1366503506597838848/kvBhgbTh_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZ22C0aXgAAC_-o.jpg"
+  },
+  {
+   "id": "2134061148412510366",
+   "text": "S1 E12 'Isabella' | 393 of 532",
+   "url": "https://x.com/SopranosOrder/status/2134061148412510366",
+   "created_at": "2026-12-18T23:00:01+00:00",
+   "sent_at": "2026-12-18T23:00:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 3,
+   "image": "https://pbs.twimg.com/media/HZvswO1WYAAZdHW.jpg"
+  },
+  {
    "id": "2134058829084332313",
    "text": "I think its safe to @joe_dante saved Christmas this year... I've never seen twitter so happy <3 Big love!!!!",
    "url": "https://x.com/NCseventeen/status/2134058829084332313",
@@ -21,9 +49,9 @@
    "author_name": "Peter Ncseventeen (Scanners Inc)",
    "author_handle": "NCseventeen",
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
+   "reply_count": 1,
+   "repost_count": 1,
+   "like_count": 8,
    "image": "https://pbs.twimg.com/media/HZ2y9qbXQAAsv8S.jpg"
   },
   {
@@ -50,8 +78,8 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 15,
+   "repost_count": 1,
+   "like_count": 38,
    "image": "https://pbs.twimg.com/media/HZ2xRZqWUAAwhMd.png"
   },
   {
@@ -81,20 +109,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2134053342041059338",
-   "text": "S1 E12 'Isabella' | 391 of 532",
-   "url": "https://x.com/SopranosOrder/status/2134053342041059338",
-   "created_at": "2026-12-18T22:29:00+00:00",
-   "sent_at": "2026-12-18T22:29:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HZvspxjWUAAJK6B.jpg"
   },
   {
    "id": "2134040187718062538",
@@ -162,23 +176,9 @@
    "author_handle": "T800s_Batcave",
    "author_avatar": "https://pbs.twimg.com/profile_images/2058641541611040768/eo77umox_normal.jpg",
    "reply_count": 0,
-   "repost_count": 6,
-   "like_count": 34,
+   "repost_count": 7,
+   "like_count": 40,
    "image": "https://pbs.twimg.com/media/HZ2SGSAWEAAe--B.jpg"
-  },
-  {
-   "id": "2134006905378857313",
-   "text": "Even though I think it\u2019s a huge mistake to not get your CBM in front of the biggest audience possible with Doomsday people need to relax over it from the POV that you were somehow needing the dopamine hit. Just enjoy Christmas and look forward to new year.",
-   "url": "https://x.com/StebobM/status/2134006905378857313",
-   "created_at": "2026-12-18T19:24:28+00:00",
-   "sent_at": "2026-12-18T19:24:28+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 2,
-   "repost_count": 0,
-   "like_count": 5,
-   "image": ""
   }
  ]
 }
