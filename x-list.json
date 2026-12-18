@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T12:21:45+00:00",
+ "updated_at": "2026-12-18T12:36:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2133902603197005877",
+   "text": "S1 E12 'Isabella' | 351 of 532",
+   "url": "https://x.com/SopranosOrder/status/2133902603197005877",
+   "created_at": "2026-12-18T12:30:01+00:00",
+   "sent_at": "2026-12-18T12:30:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZvp-O1XQAAMbVy.jpg"
+  },
+  {
    "id": "2133898825454456908",
    "text": "S1 E12 'Isabella' | 350 of 532",
    "url": "https://x.com/SopranosOrder/status/2133898825454456908",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HZvp7KPWYAAllIW.jpg"
   },
   {
@@ -39,20 +53,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2133895060370714671",
-   "text": "S1 E12 'Isabella' | 349 of 532",
-   "url": "https://x.com/SopranosOrder/status/2133895060370714671",
-   "created_at": "2026-12-18T12:00:02+00:00",
-   "sent_at": "2026-12-18T12:00:02+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HZvp342XUAAsTWJ.jpg"
   },
   {
    "id": "2133894818229030964",
@@ -150,20 +150,6 @@
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 3,
-   "image": ""
-  },
-  {
-   "id": "2133774510750867955",
-   "text": "The last movie they made for Marvel was 3 hours long and made like $3 billion dollars. Idk why they felt the film should be trimmed down",
-   "url": "https://x.com/Onyx_Tw/status/2133774510750867955",
-   "created_at": "2026-12-18T04:01:01+00:00",
-   "sent_at": "2026-12-18T04:01:01+00:00",
-   "author_name": "onyx",
-   "author_handle": "Onyx_Tw",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2050445504882884608/rdoqP-2h_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
    "image": ""
   }
  ]
