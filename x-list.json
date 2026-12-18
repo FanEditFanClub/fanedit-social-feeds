@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T23:21:44+00:00",
+ "updated_at": "2026-12-18T23:36:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2134069011809796114",
+   "text": ":)",
+   "url": "https://x.com/NCseventeen/status/2134069011809796114",
+   "created_at": "2026-12-18T23:31:16+00:00",
+   "sent_at": "2026-12-18T23:31:16+00:00",
+   "author_name": "Peter Ncseventeen (Scanners Inc)",
+   "author_handle": "NCseventeen",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": ""
+  },
+  {
+   "id": "2134068695764992204",
+   "text": "S1 E12 'Isabella' | 395 of 532",
+   "url": "https://x.com/SopranosOrder/status/2134068695764992204",
+   "created_at": "2026-12-18T23:30:00+00:00",
+   "sent_at": "2026-12-18T23:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZvs3PgXAAAQ47L.jpg"
+  },
+  {
    "id": "2134064918450102734",
    "text": "S1 E12 'Isabella' | 394 of 532",
    "url": "https://x.com/SopranosOrder/status/2134064918450102734",
@@ -23,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 3,
+   "like_count": 5,
    "image": "https://pbs.twimg.com/media/HZvszT0XQAABNM5.jpg"
   },
   {
@@ -37,22 +65,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1366503506597838848/kvBhgbTh_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": "https://pbs.twimg.com/media/HZ22C0aXgAAC_-o.jpg"
-  },
-  {
-   "id": "2134061148412510366",
-   "text": "S1 E12 'Isabella' | 393 of 532",
-   "url": "https://x.com/SopranosOrder/status/2134061148412510366",
-   "created_at": "2026-12-18T23:00:01+00:00",
-   "sent_at": "2026-12-18T23:00:01+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HZvswO1WYAAZdHW.jpg"
   },
   {
    "id": "2134058829084332313",
@@ -64,8 +78,8 @@
    "author_handle": "NCseventeen",
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 1,
-   "repost_count": 1,
-   "like_count": 10,
+   "repost_count": 2,
+   "like_count": 13,
    "image": "https://pbs.twimg.com/media/HZ2y9qbXQAAsv8S.jpg"
   },
   {
@@ -78,8 +92,8 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
-   "repost_count": 3,
-   "like_count": 60,
+   "repost_count": 6,
+   "like_count": 83,
    "image": "https://pbs.twimg.com/media/HZ2xRZqWUAAwhMd.png"
   },
   {
@@ -165,20 +179,6 @@
    "repost_count": 0,
    "like_count": 4,
    "image": ""
-  },
-  {
-   "id": "2134023494262251755",
-   "text": "Prime 1 Studio 1/2 BvS Armored Batman - Custom gauntlet, Kryptonite Spear and Grapple Gun",
-   "url": "https://x.com/T800s_Batcave/status/2134023494262251755",
-   "created_at": "2026-12-18T20:30:23+00:00",
-   "sent_at": "2026-12-18T20:30:23+00:00",
-   "author_name": "T-800",
-   "author_handle": "T800s_Batcave",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2058641541611040768/eo77umox_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 7,
-   "like_count": 44,
-   "image": "https://pbs.twimg.com/media/HZ2SGSAWEAAe--B.jpg"
   }
  ]
 }
