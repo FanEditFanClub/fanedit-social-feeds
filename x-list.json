@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T21:51:45+00:00",
+ "updated_at": "2026-12-18T22:06:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2134046054605619605",
+   "text": "S1 E12 'Isabella' | 389 of 532",
+   "url": "https://x.com/SopranosOrder/status/2134046054605619605",
+   "created_at": "2026-12-18T22:00:02+00:00",
+   "sent_at": "2026-12-18T22:00:02+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZvsiyWWcAAXIXh.jpg"
+  },
+  {
    "id": "2134042629939830961",
    "text": "\u2022 All 86 episodes - deleted scenes included.\n\u2022 All images are taken directly from the Blu-ray discs.\n\u2022 Total of 48Gb of lossless PNG images.\n\u2022 Closing credits omitted.\n\u2022 No bots or third-party automated tools used.\n\u2022 Posting one frame every 30 minutes.",
    "url": "https://x.com/SopranosOrder/status/2134042629939830961",
@@ -23,22 +37,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 2,
    "image": ""
-  },
-  {
-   "id": "2134042017457995977",
-   "text": "S1 E12 'Isabella' | 388 of 532",
-   "url": "https://x.com/SopranosOrder/status/2134042017457995977",
-   "created_at": "2026-12-18T21:44:00+00:00",
-   "sent_at": "2026-12-18T21:44:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HZvsfXSXUAAXSAA.jpg"
   },
   {
    "id": "2134040187718062538",
@@ -106,8 +106,8 @@
    "author_handle": "T800s_Batcave",
    "author_avatar": "https://pbs.twimg.com/profile_images/2058641541611040768/eo77umox_normal.jpg",
    "reply_count": 0,
-   "repost_count": 4,
-   "like_count": 23,
+   "repost_count": 5,
+   "like_count": 27,
    "image": "https://pbs.twimg.com/media/HZ2SGSAWEAAe--B.jpg"
   },
   {
@@ -148,8 +148,8 @@
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 2,
-   "repost_count": 28,
-   "like_count": 303,
+   "repost_count": 30,
+   "like_count": 312,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2133985182575116288/img/jvxNqyXcvn0ZxZhf.jpg"
   },
   {
