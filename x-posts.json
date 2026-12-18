@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T18:37:04+00:00",
+ "updated_at": "2026-12-18T18:52:05+00:00",
  "source": "syndication, buffer fallback",
  "profile": {
   "name": "Fan Edit Fan Club",
@@ -7,6 +7,21 @@
   "picture": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2133995272820711696",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Rammstein Live in Mexico City - Stabilcut Fan Edit.\n\nhttps://www.reddit.com/r/fanedits/comments/1ymeicv/rammstein_live_in_mexico_city_stabilcut_fan_edit/",
+   "url": "https://x.com/FanEditFanClub/status/2133995272820711696",
+   "sent_at": "2026-12-18T18:38:15+00:00",
+   "created_at": "2026-12-18T18:38:15+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "",
+   "source": "syndication"
+  },
   {
    "id": "2133993673914212814",
    "text": "\ud83c\udf84 Day 5 of our 12 Days of Christmas Fan Edits! Gotham at Christmas \u2014 Penguin, Catwoman, and the darkest holiday in the Burtonverse. Our Batman Returns (1992) - The Smoother Sensical Cut - CK Cut - Fan Edit. DM us for the link!",
@@ -133,21 +148,6 @@
    "url": "https://x.com/2072539271450312704/status/2133710710056133014",
    "sent_at": "2026-12-17T23:47:30+00:00",
    "created_at": "2026-12-17T23:47:30+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "",
-   "source": "buffer"
-  },
-  {
-   "id": "2133695609919910034",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Sicario 2: No red herrings and it respects your time/intelligence.\n\nhttps://www.reddit.com/r/fanedits/comments/1ylsp3w/sicario_2_no_red_herrings_and_it_respects_your/",
-   "url": "https://x.com/2072539271450312704/status/2133695609919910034",
-   "sent_at": "2026-12-17T22:47:30+00:00",
-   "created_at": "2026-12-17T22:47:30+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
    "author_avatar": "",
