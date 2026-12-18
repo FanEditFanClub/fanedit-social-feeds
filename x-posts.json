@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T04:52:44+00:00",
+ "updated_at": "2026-12-18T05:07:45+00:00",
  "source": "syndication, buffer fallback",
  "profile": {
   "name": "Fan Edit Fan Club",
@@ -7,6 +7,21 @@
   "picture": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2133788723938484236",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Thunderbirds (1965-1966) (AV Edit).\n\nhttps://www.reddit.com/r/fanedits/comments/1ylv7ka/thunderbirds_19651966_av_edit/",
+   "url": "https://x.com/FanEditFanClub/status/2133788723938484236",
+   "sent_at": "2026-12-18T04:57:30+00:00",
+   "created_at": "2026-12-18T04:57:30+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "",
+   "source": "syndication"
+  },
   {
    "id": "2133773614704967946",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - A Review of Dragon Ball Z Kai Gaiden: The Saiyan Training Arc by T-202.\n\nhttps://www.reddit.com/r/fanedits/comments/1yluu13/a_review_of_dragon_ball_z_kai_gaiden_the_saiyan/",
@@ -133,21 +148,6 @@
    "url": "https://x.com/2072539271450312704/status/2133452571721277867",
    "sent_at": "2026-12-17T06:41:45+00:00",
    "created_at": "2026-12-17T06:41:45+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "",
-   "source": "buffer"
-  },
-  {
-   "id": "2133437472004555168",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - The Avengers: Endgame - Avengers(2012) & Avengers: Engame (2019/2026).\n\nhttps://www.reddit.com/r/fanedits/comments/1ylj03j/the_avengers_endgame_avengers2012_avengers_engame/",
-   "url": "https://x.com/2072539271450312704/status/2133437472004555168",
-   "sent_at": "2026-12-17T05:41:45+00:00",
-   "created_at": "2026-12-17T05:41:45+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
    "author_avatar": "",
