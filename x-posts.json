@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T19:36:42+00:00",
+ "updated_at": "2026-12-18T19:52:06+00:00",
  "source": "syndication, buffer fallback",
  "profile": {
   "name": "Fan Edit Fan Club",
@@ -7,6 +7,21 @@
   "picture": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2134010371706920982",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - DUNE: THE FINAL EDIT.\n\nhttps://www.reddit.com/r/fanedits/comments/1ymh4dn/dune_the_final_edit/",
+   "url": "https://x.com/FanEditFanClub/status/2134010371706920982",
+   "sent_at": "2026-12-18T19:38:15+00:00",
+   "created_at": "2026-12-18T19:38:15+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "",
+   "source": "syndication"
+  },
   {
    "id": "2133995272820711696",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - Rammstein Live in Mexico City - Stabilcut Fan Edit.\n\nhttps://www.reddit.com/r/fanedits/comments/1ymeicv/rammstein_live_in_mexico_city_stabilcut_fan_edit/",
@@ -133,21 +148,6 @@
    "url": "https://x.com/2072539271450312704/status/2133773614704967946",
    "sent_at": "2026-12-18T03:57:28+00:00",
    "created_at": "2026-12-18T03:57:28+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "",
-   "source": "buffer"
-  },
-  {
-   "id": "2133710710056133014",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - The amazing digital circus Movie Trilogy fan edit update: film grain.\n\nhttps://www.reddit.com/r/fanedits/comments/1yltjaj/the_amazing_digital_circus_movie_trilogy_fan_edit/",
-   "url": "https://x.com/2072539271450312704/status/2133710710056133014",
-   "sent_at": "2026-12-17T23:47:30+00:00",
-   "created_at": "2026-12-17T23:47:30+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
    "author_avatar": "",
