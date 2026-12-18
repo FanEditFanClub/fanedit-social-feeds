@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T09:21:59+00:00",
+ "updated_at": "2026-12-18T09:36:46+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2133857303875195171",
+   "text": "S1 E12 'Isabella' | 339 of 532",
+   "url": "https://x.com/SopranosOrder/status/2133857303875195171",
+   "created_at": "2026-12-18T09:30:01+00:00",
+   "sent_at": "2026-12-18T09:30:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZvpVuXW4AAzeTZ.jpg"
+  },
+  {
    "id": "2133853526275342565",
    "text": "S1 E12 'Isabella' | 338 of 532",
    "url": "https://x.com/SopranosOrder/status/2133853526275342565",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 1,
    "image": "https://pbs.twimg.com/media/HZvnqAAWMAA64t_.jpg"
-  },
-  {
-   "id": "2133849757579694570",
-   "text": "S1 E12 'Isabella' | 337 of 532",
-   "url": "https://x.com/SopranosOrder/status/2133849757579694570",
-   "created_at": "2026-12-18T09:00:01+00:00",
-   "sent_at": "2026-12-18T09:00:01+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HZvnmiwWMAAdarq.jpg"
   },
   {
    "id": "2133821515766604203",
@@ -137,20 +137,6 @@
    "repost_count": 0,
    "like_count": 1,
    "image": ""
-  },
-  {
-   "id": "2133738038064824399",
-   "text": "How is this an 87% movie?",
-   "url": "https://x.com/Onyx_Tw/status/2133738038064824399",
-   "created_at": "2026-12-18T01:36:05+00:00",
-   "sent_at": "2026-12-18T01:36:05+00:00",
-   "author_name": "onyx",
-   "author_handle": "Onyx_Tw",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2050445504882884608/rdoqP-2h_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HZyPb5DWwAAfig2.jpg"
   }
  ]
 }
