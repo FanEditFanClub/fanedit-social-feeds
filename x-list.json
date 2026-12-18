@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T06:51:44+00:00",
+ "updated_at": "2026-12-18T07:07:01+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2133819554564596220",
+   "text": "S1 E12 'Isabella' | 329 of 532",
+   "url": "https://x.com/SopranosOrder/status/2133819554564596220",
+   "created_at": "2026-12-18T07:00:00+00:00",
+   "sent_at": "2026-12-18T07:00:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HZvmPkTWkAAUFWy.jpg"
+  },
+  {
    "id": "2133815777363194002",
    "text": "S1 E12 'Isabella' | 328 of 532",
    "url": "https://x.com/SopranosOrder/status/2133815777363194002",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HZvmLDBXUAAshef.jpg"
   },
   {
@@ -41,20 +55,6 @@
    "image": ""
   },
   {
-   "id": "2133812003000942839",
-   "text": "S1 E12 'Isabella' | 327 of 532",
-   "url": "https://x.com/SopranosOrder/status/2133812003000942839",
-   "created_at": "2026-12-18T06:30:00+00:00",
-   "sent_at": "2026-12-18T06:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HZvmID_XIAArg29.jpg"
-  },
-  {
    "id": "2133810224586715493",
    "text": "Gunn and his niche grabs again",
    "url": "https://x.com/StebobM/status/2133810224586715493",
@@ -63,9 +63,9 @@
    "author_name": "Man of Stevenmas \ud83c\udf84",
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 1,
+   "reply_count": 2,
    "repost_count": 1,
-   "like_count": 2,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HZzRFj7XgAABE4D.jpg"
   },
   {
