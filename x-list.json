@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T09:21:45+00:00",
+ "updated_at": "2026-12-19T09:36:42+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2134219688548696079",
+   "text": "S1 E12 'Isabella' | 416 of 532",
+   "url": "https://x.com/SopranosOrder/status/2134219688548696079",
+   "created_at": "2026-12-19T09:30:00+00:00",
+   "sent_at": "2026-12-19T09:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 3,
+   "image": "https://pbs.twimg.com/media/HZ2atn1WUAADNTJ.jpg"
+  },
+  {
+   "id": "2134218525044777232",
+   "text": "Someone can know way more about a story/character/franchise than you. That doesn\u2019t make their taste objectively correct. Whether a version is good or bad is still subjective, you\u2019re not wrong for liking something that doesn\u2019t match other people\u2019s perception of how it should be.",
+   "url": "https://x.com/StebobM/status/2134218525044777232",
+   "created_at": "2026-12-19T09:25:22+00:00",
+   "sent_at": "2026-12-19T09:25:22+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/tweet_video_thumb/HZ5Eby8WYAEo3tq.jpg"
+  },
+  {
    "id": "2134212150612619374",
    "text": "S1 E12 'Isabella' | 415 of 532",
    "url": "https://x.com/SopranosOrder/status/2134212150612619374",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HZ2aqlJWMAAtOyL.jpg"
-  },
-  {
-   "id": "2134204591386579259",
-   "text": "S1 E12 'Isabella' | 414 of 532",
-   "url": "https://x.com/SopranosOrder/status/2134204591386579259",
-   "created_at": "2026-12-19T08:30:00+00:00",
-   "sent_at": "2026-12-19T08:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 2,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HZ2anIzW0AEo-uk.jpg"
   },
   {
    "id": "2134178519903252791",
@@ -51,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 3,
-   "like_count": 8,
+   "like_count": 10,
    "image": ""
   },
   {
@@ -92,8 +106,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
-   "repost_count": 39,
-   "like_count": 943,
+   "repost_count": 40,
+   "like_count": 990,
    "image": "https://pbs.twimg.com/media/HZ4ENQ7X0AA1lZf.jpg"
   },
   {
@@ -107,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 11,
    "repost_count": 6,
-   "like_count": 253,
+   "like_count": 261,
    "image": ""
   },
   {
@@ -163,21 +177,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 1,
    "repost_count": 9,
-   "like_count": 212,
-   "image": ""
-  },
-  {
-   "id": "2134069011809796114",
-   "text": ":)",
-   "url": "https://x.com/NCseventeen/status/2134069011809796114",
-   "created_at": "2026-12-18T23:31:16+00:00",
-   "sent_at": "2026-12-18T23:31:16+00:00",
-   "author_name": "Peter Ncseventeen (Scanners Inc)",
-   "author_handle": "NCseventeen",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
+   "like_count": 216,
    "image": ""
   }
  ]
