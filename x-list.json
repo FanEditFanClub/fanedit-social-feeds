@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T04:21:44+00:00",
+ "updated_at": "2026-12-19T04:36:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2134144192574001573",
+   "text": "S1 E12 'Isabella' | 406 of 532",
+   "url": "https://x.com/SopranosOrder/status/2134144192574001573",
+   "created_at": "2026-12-19T04:30:00+00:00",
+   "sent_at": "2026-12-19T04:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 4,
+   "image": "https://pbs.twimg.com/media/HZ2aKxXW0AABL8i.jpg"
+  },
+  {
    "id": "2134140539142336998",
    "text": "doomsday spoilers\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\nHE WAS SO IRRELEVANT IN THE MOVIE THAT HE LIVED LMFAOOO LETS GO BUCKY BARNES WE LIVE TO SEE ANOTHER DAY UHBUCKY LIVES",
    "url": "https://x.com/uhbucky/status/2134140539142336998",
@@ -21,9 +35,9 @@
    "author_name": "mellie",
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 1,
+   "reply_count": 3,
    "repost_count": 2,
-   "like_count": 29,
+   "like_count": 60,
    "image": ""
   },
   {
@@ -36,8 +50,8 @@
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
+   "repost_count": 1,
+   "like_count": 5,
    "image": "https://pbs.twimg.com/media/HZ2aHvCXkAAHgRA.jpg"
   },
   {
@@ -83,20 +97,6 @@
    "image": ""
   },
   {
-   "id": "2134129094271070481",
-   "text": "S1 E12 'Isabella' | 404 of 532",
-   "url": "https://x.com/SopranosOrder/status/2134129094271070481",
-   "created_at": "2026-12-19T03:30:00+00:00",
-   "sent_at": "2026-12-19T03:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HZ2aD_zXkAA88t7.jpg"
-  },
-  {
    "id": "2134081820228514115",
    "text": "https://transfer.it/t/fBPpcYllgA4L",
    "url": "https://x.com/coltranefanboy/status/2134081820228514115",
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 2,
-   "like_count": 88,
+   "like_count": 90,
    "image": ""
   },
   {
@@ -121,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 6,
    "repost_count": 2,
-   "like_count": 175,
+   "like_count": 179,
    "image": "https://pbs.twimg.com/media/HZxpFJqWQAAQ4pq.jpg"
   },
   {
@@ -135,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 1,
    "repost_count": 3,
-   "like_count": 132,
+   "like_count": 138,
    "image": ""
   },
   {
@@ -163,7 +163,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1366503506597838848/kvBhgbTh_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HZ22C0aXgAAC_-o.jpg"
   },
   {
@@ -177,7 +177,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 2,
    "repost_count": 9,
-   "like_count": 85,
+   "like_count": 90,
    "image": "https://pbs.twimg.com/media/HZ2y9qbXQAAsv8S.jpg"
   }
  ]
