@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T11:51:54+00:00",
+ "updated_at": "2026-12-19T12:06:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2134257458885386587",
+   "text": "S1 E12 'Isabella' | 421 of 532",
+   "url": "https://x.com/SopranosOrder/status/2134257458885386587",
+   "created_at": "2026-12-19T12:00:05+00:00",
+   "sent_at": "2026-12-19T12:00:05+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZ2a-YfWsAEm-vv.jpg"
+  },
   {
    "id": "2134249896303620266",
    "text": "A New Row has been added to The Fan Edit Central Database - A Fan Edit of Dragon Ball Z called Dragon Ball Z Recut by TeamKienzan.\n\nhttps://faneditcentral.wixsite.com/home",
@@ -55,20 +69,6 @@
    "image": ""
   },
   {
-   "id": "2134242356367089874",
-   "text": "S1 E12 'Isabella' | 419 of 532",
-   "url": "https://x.com/SopranosOrder/status/2134242356367089874",
-   "created_at": "2026-12-19T11:00:04+00:00",
-   "sent_at": "2026-12-19T11:00:04+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZ2a3c8WAAAdr3a.jpg"
-  },
-  {
    "id": "2134218525044777232",
    "text": "Someone can know way more about a story/character/franchise than you. That doesn\u2019t make their taste objectively correct. Whether a version is good or bad is still subjective, you\u2019re not wrong for liking something that doesn\u2019t match other people\u2019s perception of how it should be.",
    "url": "https://x.com/StebobM/status/2134218525044777232",
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HZ5Eby8WYAEo3tq.jpg"
   },
   {
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 43,
-   "like_count": 1221,
+   "like_count": 1235,
    "image": "https://pbs.twimg.com/media/HZ4ENQ7X0AA1lZf.jpg"
   },
   {
@@ -121,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 12,
    "repost_count": 6,
-   "like_count": 327,
+   "like_count": 331,
    "image": ""
   },
   {
@@ -148,8 +148,8 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
-   "repost_count": 7,
-   "like_count": 132,
+   "repost_count": 8,
+   "like_count": 133,
    "image": ""
   },
   {
@@ -163,22 +163,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 6,
    "repost_count": 2,
-   "like_count": 210,
+   "like_count": 212,
    "image": "https://pbs.twimg.com/media/HZxpFJqWQAAQ4pq.jpg"
-  },
-  {
-   "id": "2134075508044284079",
-   "text": "https://transfer.it/t/gGewnKQnELSa",
-   "url": "https://x.com/coltranefanboy/status/2134075508044284079",
-   "created_at": "2026-12-18T23:57:04+00:00",
-   "sent_at": "2026-12-18T23:57:04+00:00",
-   "author_name": "florentdrive2",
-   "author_handle": "coltranefanboy",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 12,
-   "like_count": 253,
-   "image": ""
   }
  ]
 }
