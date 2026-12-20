@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T09:52:03+00:00",
+ "updated_at": "2026-12-20T10:06:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2134589628158009378",
+   "text": "S1 E12 'Isabella' | 485 of 532",
+   "url": "https://x.com/SopranosOrder/status/2134589628158009378",
+   "created_at": "2026-12-20T10:00:00+00:00",
+   "sent_at": "2026-12-20T10:00:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZ8A0LMW0AAbbc-.jpg"
+  },
+  {
    "id": "2134585850927403273",
    "text": "S1 E12 'Isabella' | 484 of 532",
    "url": "https://x.com/SopranosOrder/status/2134585850927403273",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": "https://pbs.twimg.com/media/HZ8AwobWgAAIByw.jpg"
-  },
-  {
-   "id": "2134582076255170989",
-   "text": "S1 E12 'Isabella' | 483 of 532",
-   "url": "https://x.com/SopranosOrder/status/2134582076255170989",
-   "created_at": "2026-12-20T09:30:00+00:00",
-   "sent_at": "2026-12-20T09:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HZ8AuEzWQAAyc63.jpg"
   },
   {
    "id": "2134562451924324762",
