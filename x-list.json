@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T10:36:44+00:00",
+ "updated_at": "2026-12-20T10:51:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2134600951163932787",
+   "text": "S1 E12 'Isabella' | 488 of 532",
+   "url": "https://x.com/SopranosOrder/status/2134600951163932787",
+   "created_at": "2026-12-20T10:45:00+00:00",
+   "sent_at": "2026-12-20T10:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZ8A8U_XsAAYhd_.jpg"
+  },
+  {
    "id": "2134597177091788839",
    "text": "S1 E12 'Isabella' | 487 of 532",
    "url": "https://x.com/SopranosOrder/status/2134597177091788839",
@@ -23,22 +37,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HZ8A5KWWoAAu3Fd.jpg"
-  },
-  {
-   "id": "2134593400985047447",
-   "text": "S1 E12 'Isabella' | 486 of 532",
-   "url": "https://x.com/SopranosOrder/status/2134593400985047447",
-   "created_at": "2026-12-20T10:15:00+00:00",
-   "sent_at": "2026-12-20T10:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HZ8A2fKXYAAaIiT.jpg"
   },
   {
    "id": "2134562451924324762",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 2,
-   "like_count": 6,
+   "like_count": 7,
    "image": "https://pbs.twimg.com/media/HZ9oDC2WMAALf0R.jpg"
   },
   {
@@ -80,34 +80,6 @@
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 5,
-   "image": ""
-  },
-  {
-   "id": "2134452864118391186",
-   "text": "Nailed it",
-   "url": "https://x.com/CurryMorris17/status/2134452864118391186",
-   "created_at": "2026-12-20T00:56:33+00:00",
-   "sent_at": "2026-12-20T00:56:33+00:00",
-   "author_name": "Curry Morris",
-   "author_handle": "CurryMorris17",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1366503506597838848/kvBhgbTh_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": ""
-  },
-  {
-   "id": "2134449738540097745",
-   "text": "It's been 3 days and I can not get the Limp Bizkit Christmas song to work. Getting frustrated tbh.",
-   "url": "https://x.com/TheManlet_King/status/2134449738540097745",
-   "created_at": "2026-12-20T00:44:08+00:00",
-   "sent_at": "2026-12-20T00:44:08+00:00",
-   "author_name": "Manlet King \u2629",
-   "author_handle": "TheManlet_King",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 3,
-   "repost_count": 0,
-   "like_count": 28,
    "image": ""
   }
  ]
