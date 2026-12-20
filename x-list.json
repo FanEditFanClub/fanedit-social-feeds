@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T19:36:45+00:00",
+ "updated_at": "2026-12-20T19:52:01+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2134736846525706733",
+   "text": "S1 E12 'Isabella' | 524 of 532",
+   "url": "https://x.com/SopranosOrder/status/2134736846525706733",
+   "created_at": "2026-12-20T19:45:00+00:00",
+   "sent_at": "2026-12-20T19:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZ8CoSCXcAAAcYu.jpg"
+  },
+  {
    "id": "2134733072331579866",
    "text": "S1 E12 'Isabella' | 523 of 532",
    "url": "https://x.com/SopranosOrder/status/2134733072331579866",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 2,
    "image": "https://pbs.twimg.com/media/HZ8ClUrXcAArKpr.jpg"
-  },
-  {
-   "id": "2134729296271102043",
-   "text": "S1 E12 'Isabella' | 522 of 532",
-   "url": "https://x.com/SopranosOrder/status/2134729296271102043",
-   "created_at": "2026-12-20T19:15:00+00:00",
-   "sent_at": "2026-12-20T19:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HZ8CjICXIAAgezD.jpg"
   },
   {
    "id": "2134718368481472890",
@@ -108,20 +108,6 @@
    "reply_count": 0,
    "repost_count": 1,
    "like_count": 2,
-   "image": ""
-  },
-  {
-   "id": "2134562451924324762",
-   "text": "Apparently WB refused this to be screened a while ago and that seems why it\u2019s leaked now.\n\nWhat is it with Warner Bros and keeping rough/directors cuts in vaults instead of releasing these things for fans? They\u2019re allergic to making money I swear",
-   "url": "https://x.com/StebobM/status/2134562451924324762",
-   "created_at": "2026-12-20T08:12:01+00:00",
-   "sent_at": "2026-12-20T08:12:01+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 2,
-   "repost_count": 0,
-   "like_count": 13,
    "image": ""
   }
  ]
