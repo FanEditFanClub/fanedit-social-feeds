@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T20:51:42+00:00",
+ "updated_at": "2026-12-20T21:06:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2134756547255513426",
+   "text": "how it feels looking back on the october bruins",
+   "url": "https://x.com/uhbucky/status/2134756547255513426",
+   "created_at": "2026-12-20T21:03:17+00:00",
+   "sent_at": "2026-12-20T21:03:17+00:00",
+   "author_name": "mellie",
+   "author_handle": "uhbucky",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 3,
+   "image": "https://pbs.twimg.com/tweet_video_thumb/HaAtwg_WoAAorEm.jpg"
+  },
+  {
+   "id": "2134755721132523937",
+   "text": "S1 E12 'Isabella' | 529 of 532",
+   "url": "https://x.com/SopranosOrder/status/2134755721132523937",
+   "created_at": "2026-12-20T21:00:00+00:00",
+   "sent_at": "2026-12-20T21:00:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HZ8C2nwXcAAM2qw.jpg"
+  },
+  {
    "id": "2134751693623476248",
    "text": "S1 E12 'Isabella' | 528 of 532",
    "url": "https://x.com/SopranosOrder/status/2134751693623476248",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HZ8Cy1LXcAEIjFr.jpg"
-  },
-  {
-   "id": "2134748422368305617",
-   "text": "S1 E12 'Isabella' | 527 of 532",
-   "url": "https://x.com/SopranosOrder/status/2134748422368305617",
-   "created_at": "2026-12-20T20:31:00+00:00",
-   "sent_at": "2026-12-20T20:31:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
    "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZ8CwIWXgAA-1vA.jpg"
+   "image": "https://pbs.twimg.com/media/HZ8Cy1LXcAEIjFr.jpg"
   },
   {
    "id": "2134718368481472890",
@@ -107,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 3,
+   "like_count": 2,
    "image": ""
   }
  ]
