@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T14:21:45+00:00",
+ "updated_at": "2026-12-20T14:36:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2134657575564014048",
+   "text": "S1 E12 'Isabella' | 503 of 532",
+   "url": "https://x.com/SopranosOrder/status/2134657575564014048",
+   "created_at": "2026-12-20T14:30:00+00:00",
+   "sent_at": "2026-12-20T14:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZ8BqybWEAAySt4.jpg"
+  },
+  {
    "id": "2134653799642055019",
    "text": "S1 E12 'Isabella' | 502 of 532",
    "url": "https://x.com/SopranosOrder/status/2134653799642055019",
@@ -23,22 +37,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HZ8Bn7JXIAEa9lP.jpg"
-  },
-  {
-   "id": "2134650032666313140",
-   "text": "S1 E12 'Isabella' | 501 of 532",
-   "url": "https://x.com/SopranosOrder/status/2134650032666313140",
-   "created_at": "2026-12-20T14:00:02+00:00",
-   "sent_at": "2026-12-20T14:00:02+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
    "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZ8Blr1XIAAh6im.jpg"
+   "image": "https://pbs.twimg.com/media/HZ8Bn7JXIAEa9lP.jpg"
   },
   {
    "id": "2134562451924324762",
@@ -67,20 +67,6 @@
    "repost_count": 2,
    "like_count": 8,
    "image": "https://pbs.twimg.com/media/HZ9oDC2WMAALf0R.jpg"
-  },
-  {
-   "id": "2134501446137630819",
-   "text": "Marks the spot",
-   "url": "https://x.com/TheManlet_King/status/2134501446137630819",
-   "created_at": "2026-12-20T04:09:36+00:00",
-   "sent_at": "2026-12-20T04:09:36+00:00",
-   "author_name": "Manlet King \u2629",
-   "author_handle": "TheManlet_King",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 7,
-   "image": ""
   }
  ]
 }
