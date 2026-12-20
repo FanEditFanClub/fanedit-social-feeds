@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T23:21:45+00:00",
+ "updated_at": "2026-12-20T23:36:42+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2134793472678707680",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 7 of 724",
+   "url": "https://x.com/SopranosOrder/status/2134793472678707680",
+   "created_at": "2026-12-20T23:30:01+00:00",
+   "sent_at": "2026-12-20T23:30:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HZ8DjRhWIAAd_R2.jpg"
+  },
+  {
    "id": "2134789694252871913",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 6 of 724",
    "url": "https://x.com/SopranosOrder/status/2134789694252871913",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HZ8DgPPXoAAeYEE.jpg"
   },
   {
@@ -35,24 +49,10 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 1,
    "repost_count": 0,
-   "like_count": 2,
-   "image": ""
-  },
-  {
-   "id": "2134785929306931392",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 5 of 724",
-   "url": "https://x.com/SopranosOrder/status/2134785929306931392",
-   "created_at": "2026-12-20T23:00:02+00:00",
-   "sent_at": "2026-12-20T23:00:02+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
    "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HZ8DdfoXgAAzxi6.jpg"
+   "image": ""
   },
   {
    "id": "2134784770295132302",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2119775894478680064/id7IFFp4_normal.jpg",
    "reply_count": 1,
    "repost_count": 3,
-   "like_count": 13,
+   "like_count": 16,
    "image": "https://pbs.twimg.com/media/HaBHLPLXAAAsH7b.jpg"
   },
   {
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 0,
-   "like_count": 56,
+   "like_count": 63,
    "image": ""
   },
   {
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 2,
    "image": ""
   },
   {
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 16,
+   "like_count": 17,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HaAtwg_WoAAorEm.jpg"
   },
   {
