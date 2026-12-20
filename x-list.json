@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T09:36:42+00:00",
+ "updated_at": "2026-12-20T09:52:03+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2134585850927403273",
+   "text": "S1 E12 'Isabella' | 484 of 532",
+   "url": "https://x.com/SopranosOrder/status/2134585850927403273",
+   "created_at": "2026-12-20T09:45:00+00:00",
+   "sent_at": "2026-12-20T09:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZ8AwobWgAAIByw.jpg"
+  },
   {
    "id": "2134582076255170989",
    "text": "S1 E12 'Isabella' | 483 of 532",
@@ -27,20 +41,6 @@
    "image": "https://pbs.twimg.com/media/HZ8AuEzWQAAyc63.jpg"
   },
   {
-   "id": "2134578301213753807",
-   "text": "S1 E12 'Isabella' | 482 of 532",
-   "url": "https://x.com/SopranosOrder/status/2134578301213753807",
-   "created_at": "2026-12-20T09:15:00+00:00",
-   "sent_at": "2026-12-20T09:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HZ8AqrCWUAAKDUi.jpg"
-  },
-  {
    "id": "2134562451924324762",
    "text": "Apparently WB refused this to be screened a while ago and that seems why it\u2019s leaked now.\n\nWhat is it with Warner Bros and keeping rough/directors cuts in vaults instead of releasing these things for fans? They\u2019re allergic to making money I swear",
    "url": "https://x.com/StebobM/status/2134562451924324762",
@@ -51,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 4,
+   "like_count": 5,
    "image": ""
   },
   {
@@ -108,20 +108,6 @@
    "reply_count": 3,
    "repost_count": 0,
    "like_count": 28,
-   "image": ""
-  },
-  {
-   "id": "2134428763652059620",
-   "text": "Playing some beats - https://www.twitch.tv/ncseventeenscannersinc",
-   "url": "https://x.com/NCseventeen/status/2134428763652059620",
-   "created_at": "2026-12-19T23:20:47+00:00",
-   "sent_at": "2026-12-19T23:20:47+00:00",
-   "author_name": "Peter Ncseventeen (Scanners Inc)",
-   "author_handle": "NCseventeen",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
    "image": ""
   }
  ]
