@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T23:06:43+00:00",
+ "updated_at": "2026-12-20T23:21:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2134789694252871913",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 6 of 724",
+   "url": "https://x.com/SopranosOrder/status/2134789694252871913",
+   "created_at": "2026-12-20T23:15:00+00:00",
+   "sent_at": "2026-12-20T23:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZ8DgPPXoAAeYEE.jpg"
+  },
+  {
    "id": "2134786490190234024",
    "text": "Leave some Bizkits for Santa, cuz Christmas is back on!",
    "url": "https://x.com/TheManlet_King/status/2134786490190234024",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 2,
    "image": ""
   },
   {
@@ -37,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 2,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/media/HZ8DdfoXgAAzxi6.jpg"
   },
   {
@@ -49,24 +63,10 @@
    "author_name": "Sonic The Hedgehog: The 2019 Cut",
    "author_handle": "The2019Cut",
    "author_avatar": "https://pbs.twimg.com/profile_images/2119775894478680064/id7IFFp4_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 10,
+   "reply_count": 1,
+   "repost_count": 3,
+   "like_count": 13,
    "image": "https://pbs.twimg.com/media/HaBHLPLXAAAsH7b.jpg"
-  },
-  {
-   "id": "2134782144379552247",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 4 of 724",
-   "url": "https://x.com/SopranosOrder/status/2134782144379552247",
-   "created_at": "2026-12-20T22:45:00+00:00",
-   "sent_at": "2026-12-20T22:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZ8DZa2WcAAZzB4.jpg"
   },
   {
    "id": "2134776596657545339",
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 0,
-   "like_count": 42,
+   "like_count": 56,
    "image": ""
   },
   {
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 14,
+   "like_count": 16,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HaAtwg_WoAAorEm.jpg"
   },
   {
