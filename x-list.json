@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T21:21:42+00:00",
+ "updated_at": "2026-12-20T21:51:42+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,18 +13,32 @@
  },
  "posts": [
   {
-   "id": "2134759243509375270",
-   "text": "S1 E12 'Isabella' | 530 of 532",
-   "url": "https://x.com/SopranosOrder/status/2134759243509375270",
-   "created_at": "2026-12-20T21:14:00+00:00",
-   "sent_at": "2026-12-20T21:14:00+00:00",
+   "id": "2134767045283877050",
+   "text": "S1 E12 'Isabella' | 532 of 532",
+   "url": "https://x.com/SopranosOrder/status/2134767045283877050",
+   "created_at": "2026-12-20T21:45:00+00:00",
+   "sent_at": "2026-12-20T21:45:00+00:00",
    "author_name": "Every Moment of The Sopranos in Order",
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HZ8C5aZW0AAAvez.jpg"
+   "like_count": 4,
+   "image": "https://pbs.twimg.com/media/HZ8C_F2XYAANV_v.jpg"
+  },
+  {
+   "id": "2134763270498398433",
+   "text": "S1 E12 'Isabella' | 531 of 532",
+   "url": "https://x.com/SopranosOrder/status/2134763270498398433",
+   "created_at": "2026-12-20T21:30:00+00:00",
+   "sent_at": "2026-12-20T21:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HZ8C8XlXQAErz6i.jpg"
   },
   {
    "id": "2134756547255513426",
@@ -37,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 5,
+   "like_count": 11,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HaAtwg_WoAAorEm.jpg"
-  },
-  {
-   "id": "2134755721132523937",
-   "text": "S1 E12 'Isabella' | 529 of 532",
-   "url": "https://x.com/SopranosOrder/status/2134755721132523937",
-   "created_at": "2026-12-20T21:00:00+00:00",
-   "sent_at": "2026-12-20T21:00:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 5,
-   "image": "https://pbs.twimg.com/media/HZ8C2nwXcAAM2qw.jpg"
   },
   {
    "id": "2134718368481472890",
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 1,
    "repost_count": 4,
-   "like_count": 36,
+   "like_count": 37,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2134692154047922176/img/2SB0iPHRVrCeMkXe.jpg"
   },
   {
