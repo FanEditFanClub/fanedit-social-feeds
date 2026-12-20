@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T13:51:50+00:00",
+ "updated_at": "2026-12-20T14:07:03+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2134650032666313140",
+   "text": "S1 E12 'Isabella' | 501 of 532",
+   "url": "https://x.com/SopranosOrder/status/2134650032666313140",
+   "created_at": "2026-12-20T14:00:02+00:00",
+   "sent_at": "2026-12-20T14:00:02+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZ8Blr1XIAAh6im.jpg"
+  },
   {
    "id": "2134646249001566655",
    "text": "S1 E12 'Isabella' | 500 of 532",
@@ -27,20 +41,6 @@
    "image": "https://pbs.twimg.com/media/HZ8BidJXgAAX16w.jpg"
   },
   {
-   "id": "2134642474375090362",
-   "text": "S1 E12 'Isabella' | 499 of 532",
-   "url": "https://x.com/SopranosOrder/status/2134642474375090362",
-   "created_at": "2026-12-20T13:30:00+00:00",
-   "sent_at": "2026-12-20T13:30:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HZ8BfMxXwAAijYh.jpg"
-  },
-  {
    "id": "2134562451924324762",
    "text": "Apparently WB refused this to be screened a while ago and that seems why it\u2019s leaked now.\n\nWhat is it with Warner Bros and keeping rough/directors cuts in vaults instead of releasing these things for fans? They\u2019re allergic to making money I swear",
    "url": "https://x.com/StebobM/status/2134562451924324762",
@@ -49,7 +49,7 @@
    "author_name": "Man of Stevenmas \ud83c\udf84",
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 1,
+   "reply_count": 2,
    "repost_count": 0,
    "like_count": 7,
    "image": ""
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 5,
+   "like_count": 7,
    "image": ""
   }
  ]
