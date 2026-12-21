@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T07:06:54+00:00",
+ "updated_at": "2026-12-21T07:21:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2134910496398606444",
+   "text": "RIP Frankie, absolute legend",
+   "url": "https://x.com/StebobM/status/2134910496398606444",
+   "created_at": "2026-12-21T07:15:01+00:00",
+   "sent_at": "2026-12-21T07:15:01+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
+   "id": "2134910491264770176",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 38 of 724",
+   "url": "https://x.com/SopranosOrder/status/2134910491264770176",
+   "created_at": "2026-12-21T07:15:00+00:00",
+   "sent_at": "2026-12-21T07:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZ8UFBAXUAAggAm.jpg"
+  },
+  {
    "id": "2134906719079944424",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 37 of 724",
    "url": "https://x.com/SopranosOrder/status/2134906719079944424",
@@ -23,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HZ8UBWfWwAAY2cH.jpg"
   },
   {
@@ -50,36 +78,8 @@
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 1,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": ""
-  },
-  {
-   "id": "2134902940737613907",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 36 of 724",
-   "url": "https://x.com/SopranosOrder/status/2134902940737613907",
-   "created_at": "2026-12-21T06:45:00+00:00",
-   "sent_at": "2026-12-21T06:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HZ8T9vHW0AA6wD-.jpg"
-  },
-  {
-   "id": "2134898400260673960",
-   "text": "It\u2019s such a plausible scoop that this could so easily be guess work cause it\u2019s all basic enough without too much detail to make up and likely be correct about\n\n#ManofTomorrow",
-   "url": "https://x.com/StebobM/status/2134898400260673960",
-   "created_at": "2026-12-21T06:26:57+00:00",
-   "sent_at": "2026-12-21T06:26:57+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
+   "repost_count": 1,
+   "like_count": 7,
    "image": ""
   },
   {
