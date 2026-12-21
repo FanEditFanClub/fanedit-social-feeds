@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T02:06:54+00:00",
+ "updated_at": "2026-12-21T02:21:47+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2134834992547303823",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 18 of 724",
+   "url": "https://x.com/SopranosOrder/status/2134834992547303823",
+   "created_at": "2026-12-21T02:15:00+00:00",
+   "sent_at": "2026-12-21T02:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HZ8S69uWQAAiWca.jpg"
+  },
+  {
+   "id": "2134833562289643767",
+   "text": "Playing tunes - https://www.twitch.tv/ncseventeenscannersinc",
+   "url": "https://x.com/NCseventeen/status/2134833562289643767",
+   "created_at": "2026-12-21T02:09:19+00:00",
+   "sent_at": "2026-12-21T02:09:19+00:00",
+   "author_name": "Peter Ncseventeen (Scanners Inc)",
+   "author_handle": "NCseventeen",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2134831221704216834",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 17 of 724",
    "url": "https://x.com/SopranosOrder/status/2134831221704216834",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HZ8S4KOXcAAJ_1h.jpg"
-  },
-  {
-   "id": "2134827442858836123",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 16 of 724",
-   "url": "https://x.com/SopranosOrder/status/2134827442858836123",
-   "created_at": "2026-12-21T01:45:00+00:00",
-   "sent_at": "2026-12-21T01:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
    "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HZ8S0WgX0AAcc6_.jpg"
+   "image": "https://pbs.twimg.com/media/HZ8S4KOXcAAJ_1h.jpg"
   },
   {
    "id": "2134786490190234024",
@@ -79,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 2,
    "repost_count": 1,
-   "like_count": 96,
+   "like_count": 97,
    "image": ""
   },
   {
@@ -107,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 22,
+   "like_count": 23,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HaAtwg_WoAAorEm.jpg"
   },
   {
