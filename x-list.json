@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T02:21:47+00:00",
+ "updated_at": "2026-12-21T02:36:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2134838768813432880",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 19 of 724",
+   "url": "https://x.com/SopranosOrder/status/2134838768813432880",
+   "created_at": "2026-12-21T02:30:00+00:00",
+   "sent_at": "2026-12-21T02:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HZ8S-ODXsAEGvLy.jpg"
+  },
   {
    "id": "2134834992547303823",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 18 of 724",
@@ -41,20 +55,6 @@
    "image": ""
   },
   {
-   "id": "2134831221704216834",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 17 of 724",
-   "url": "https://x.com/SopranosOrder/status/2134831221704216834",
-   "created_at": "2026-12-21T02:00:01+00:00",
-   "sent_at": "2026-12-21T02:00:01+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HZ8S4KOXcAAJ_1h.jpg"
-  },
-  {
    "id": "2134786490190234024",
    "text": "Leave some Bizkits for Santa, cuz Christmas is back on!",
    "url": "https://x.com/TheManlet_King/status/2134786490190234024",
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2119775894478680064/id7IFFp4_normal.jpg",
    "reply_count": 1,
    "repost_count": 6,
-   "like_count": 43,
+   "like_count": 44,
    "image": "https://pbs.twimg.com/media/HaBHLPLXAAAsH7b.jpg"
   },
   {
@@ -123,48 +123,6 @@
    "repost_count": 0,
    "like_count": 23,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HaAtwg_WoAAorEm.jpg"
-  },
-  {
-   "id": "2134718368481472890",
-   "text": "Madame Webb would have seen all of Doomsday happening and prevented it",
-   "url": "https://x.com/Onyx_Tw/status/2134718368481472890",
-   "created_at": "2026-12-20T18:31:34+00:00",
-   "sent_at": "2026-12-20T18:31:34+00:00",
-   "author_name": "onyx",
-   "author_handle": "Onyx_Tw",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2050445504882884608/rdoqP-2h_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/tweet_video_thumb/HaALBvkXUAAFUm7.jpg"
-  },
-  {
-   "id": "2134717287395443166",
-   "text": "John Ottoman's F4 playing over the credits would have been amazing",
-   "url": "https://x.com/Onyx_Tw/status/2134717287395443166",
-   "created_at": "2026-12-20T18:27:17+00:00",
-   "sent_at": "2026-12-20T18:27:17+00:00",
-   "author_name": "onyx",
-   "author_handle": "Onyx_Tw",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2050445504882884608/rdoqP-2h_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": ""
-  },
-  {
-   "id": "2134704394826580445",
-   "text": "Rate me if you are interested to do so",
-   "url": "https://x.com/CUTSMITHRT/status/2134704394826580445",
-   "created_at": "2026-12-20T17:36:03+00:00",
-   "sent_at": "2026-12-20T17:36:03+00:00",
-   "author_name": "Relapso Tucuste",
-   "author_handle": "CUTSMITHRT",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2075313928964644864/5WnbUgFc_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": ""
   }
  ]
 }
