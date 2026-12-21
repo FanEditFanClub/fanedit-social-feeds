@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T10:36:44+00:00",
+ "updated_at": "2026-12-21T10:51:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2134961817772528037",
+   "text": "Oh no. This guy was awesome he manages to completely steal the brief scene he has in Fright Night too\n\nRIP",
+   "url": "https://x.com/StebobM/status/2134961817772528037",
+   "created_at": "2026-12-21T10:38:57+00:00",
+   "sent_at": "2026-12-21T10:38:57+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2134959568644112515",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 51 of 724",
    "url": "https://x.com/SopranosOrder/status/2134959568644112515",
@@ -22,8 +36,8 @@
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
+   "repost_count": 1,
+   "like_count": 1,
    "image": "https://pbs.twimg.com/media/HZ8UxX1XAAAevpa.jpg"
   },
   {
@@ -52,20 +66,6 @@
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 0,
-   "image": ""
-  },
-  {
-   "id": "2134903056240099456",
-   "text": "My first thought was it\u2019s a plausible scoop that could so easily be guess work cause it\u2019s all so basic without too much detail that it\u2019s likely correct BUT then I saw it was a summary of a larger leak & now I\u2019m like \ud83d\ude33 If true that sounds incredible.\n\n#ManofTomorrow",
-   "url": "https://x.com/StebobM/status/2134903056240099456",
-   "created_at": "2026-12-21T06:45:27+00:00",
-   "sent_at": "2026-12-21T06:45:27+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 2,
-   "repost_count": 1,
-   "like_count": 13,
    "image": ""
   },
   {
