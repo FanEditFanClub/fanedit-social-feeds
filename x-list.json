@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T00:21:44+00:00",
+ "updated_at": "2026-12-21T00:36:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2134808820207792176",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 11 of 724",
+   "url": "https://x.com/SopranosOrder/status/2134808820207792176",
+   "created_at": "2026-12-21T00:31:00+00:00",
+   "sent_at": "2026-12-21T00:31:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZ8SkGpWYAE7cGW.jpg"
+  },
+  {
    "id": "2134804793633972559",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 10 of 724",
    "url": "https://x.com/SopranosOrder/status/2134804793633972559",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": "https://pbs.twimg.com/media/HZ8ShFuW4AAP5UN.jpg"
-  },
-  {
-   "id": "2134801021918457947",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 9 of 724",
-   "url": "https://x.com/SopranosOrder/status/2134801021918457947",
-   "created_at": "2026-12-21T00:00:00+00:00",
-   "sent_at": "2026-12-21T00:00:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HZ8Sd1GXEAAkHfU.jpg"
   },
   {
    "id": "2134786490190234024",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2119775894478680064/id7IFFp4_normal.jpg",
    "reply_count": 1,
    "repost_count": 4,
-   "like_count": 28,
+   "like_count": 32,
    "image": "https://pbs.twimg.com/media/HaBHLPLXAAAsH7b.jpg"
   },
   {
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 2,
    "repost_count": 1,
-   "like_count": 79,
+   "like_count": 82,
    "image": ""
   },
   {
