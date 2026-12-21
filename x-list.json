@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T11:06:45+00:00",
+ "updated_at": "2026-12-21T11:22:00+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2134970888181166409",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 54 of 724",
+   "url": "https://x.com/SopranosOrder/status/2134970888181166409",
+   "created_at": "2026-12-21T11:15:00+00:00",
+   "sent_at": "2026-12-21T11:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HZ8U7ipWIAAZL5x.jpg"
+  },
+  {
    "id": "2134967136791507187",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 53 of 724",
    "url": "https://x.com/SopranosOrder/status/2134967136791507187",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HZ8U4fOW4AAwkjU.jpg"
   },
   {
@@ -39,20 +53,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2134959568644112515",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 51 of 724",
-   "url": "https://x.com/SopranosOrder/status/2134959568644112515",
-   "created_at": "2026-12-21T10:30:01+00:00",
-   "sent_at": "2026-12-21T10:30:01+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HZ8UxX1XAAAevpa.jpg"
   },
   {
    "id": "2134910496398606444",
