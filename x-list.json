@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T06:06:43+00:00",
+ "updated_at": "2026-12-21T06:22:29+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2134895391409672406",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 34 of 724",
+   "url": "https://x.com/SopranosOrder/status/2134895391409672406",
+   "created_at": "2026-12-21T06:15:00+00:00",
+   "sent_at": "2026-12-21T06:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HZ8T3lAWIAAqi-h.jpg"
+  },
+  {
    "id": "2134891621485359558",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 33 of 724",
    "url": "https://x.com/SopranosOrder/status/2134891621485359558",
@@ -23,22 +37,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/media/HZ8T0j8W8AAB7Ta.jpg"
-  },
-  {
-   "id": "2134887840760603083",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 32 of 724",
-   "url": "https://x.com/SopranosOrder/status/2134887840760603083",
-   "created_at": "2026-12-21T05:45:00+00:00",
-   "sent_at": "2026-12-21T05:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HZ8TxZEW8AEdAj2.jpg"
   },
   {
    "id": "2134850440298656121",
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 3,
    "repost_count": 1,
-   "like_count": 113,
+   "like_count": 116,
    "image": ""
   },
   {
