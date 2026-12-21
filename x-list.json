@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T04:36:47+00:00",
+ "updated_at": "2026-12-21T04:51:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,32 +13,32 @@
  },
  "posts": [
   {
-   "id": "2134868714784805019",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 27 of 724",
-   "url": "https://x.com/SopranosOrder/status/2134868714784805019",
-   "created_at": "2026-12-21T04:29:00+00:00",
-   "sent_at": "2026-12-21T04:29:00+00:00",
+   "id": "2134872489582862516",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 28 of 724",
+   "url": "https://x.com/SopranosOrder/status/2134872489582862516",
+   "created_at": "2026-12-21T04:44:00+00:00",
+   "sent_at": "2026-12-21T04:44:00+00:00",
    "author_name": "Every Moment of The Sopranos in Order",
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
+   "repost_count": 1,
    "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZ8TbWGW0AACP1p.jpg"
+   "image": "https://pbs.twimg.com/media/HZ8TeiXXkAEP1pl.jpg"
   },
   {
-   "id": "2134865191833903144",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 26 of 724",
-   "url": "https://x.com/SopranosOrder/status/2134865191833903144",
-   "created_at": "2026-12-21T04:15:00+00:00",
-   "sent_at": "2026-12-21T04:15:00+00:00",
+   "id": "2134872161236164752",
+   "text": "Ninety-two. Just a fuckin\u2019 kid.",
+   "url": "https://x.com/SopranosOrder/status/2134872161236164752",
+   "created_at": "2026-12-21T04:42:41+00:00",
+   "sent_at": "2026-12-21T04:42:41+00:00",
    "author_name": "Every Moment of The Sopranos in Order",
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 2,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HZ8TXwzW4AA_4so.jpg"
+   "reply_count": 1,
+   "repost_count": 4,
+   "like_count": 18,
+   "image": ""
   },
   {
    "id": "2134850440298656121",
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 2,
    "repost_count": 0,
-   "like_count": 10,
+   "like_count": 11,
    "image": ""
   },
   {
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 3,
    "repost_count": 1,
-   "like_count": 108,
+   "like_count": 109,
    "image": ""
   },
   {
@@ -123,20 +123,6 @@
    "repost_count": 0,
    "like_count": 2,
    "image": ""
-  },
-  {
-   "id": "2134756547255513426",
-   "text": "how it feels looking back on the october bruins",
-   "url": "https://x.com/uhbucky/status/2134756547255513426",
-   "created_at": "2026-12-20T21:03:17+00:00",
-   "sent_at": "2026-12-20T21:03:17+00:00",
-   "author_name": "mellie",
-   "author_handle": "uhbucky",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 25,
-   "image": "https://pbs.twimg.com/tweet_video_thumb/HaAtwg_WoAAorEm.jpg"
   }
  ]
 }
