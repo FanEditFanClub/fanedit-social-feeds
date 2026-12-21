@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T21:21:44+00:00",
+ "updated_at": "2026-12-21T21:36:43+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2135125664441266578",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 95 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135125664441266578",
+   "created_at": "2026-12-21T21:30:01+00:00",
+   "sent_at": "2026-12-21T21:30:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HZ8XJjXW0AADziQ.jpg"
+  },
+  {
    "id": "2135121883456520536",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 94 of 724",
    "url": "https://x.com/SopranosOrder/status/2135121883456520536",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 2,
    "image": "https://pbs.twimg.com/media/HZ8XGunXkAAIlmj.jpg"
-  },
-  {
-   "id": "2135118111313637678",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 93 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135118111313637678",
-   "created_at": "2026-12-21T21:00:00+00:00",
-   "sent_at": "2026-12-21T21:00:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HZ8XEB3WkAEHaaX.jpg"
   },
   {
    "id": "2135113863074885647",
@@ -95,20 +95,6 @@
    "repost_count": 0,
    "like_count": 1,
    "image": ""
-  },
-  {
-   "id": "2135075377932275877",
-   "text": "This was somehow even weirder in earlier drafts: \"Spectre\" came from the name of Blofeld and Mr. White's old Foreign Legion platoon...",
-   "url": "https://x.com/tomsmason91/status/2135075377932275877",
-   "created_at": "2026-12-21T18:10:12+00:00",
-   "sent_at": "2026-12-21T18:10:12+00:00",
-   "author_name": "Tom Mason",
-   "author_handle": "tomsmason91",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
-   "reply_count": 3,
-   "repost_count": 0,
-   "like_count": 15,
-   "image": "https://pbs.twimg.com/media/HaFPl3SXUAErgeY.png"
   }
  ]
 }
