@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T15:06:45+00:00",
+ "updated_at": "2026-12-22T15:21:47+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2135393676201509166",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 166 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135393676201509166",
+   "created_at": "2026-12-22T15:15:00+00:00",
+   "sent_at": "2026-12-22T15:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HaGcdM2WEAAwHmK.jpg"
+  },
+  {
    "id": "2135391419674120592",
    "text": "It's hilarious that there's always brand new smart phones in these \"old safe\" clips.\n\nYeah baljeet, your video is real and smart phones are an indicator of great wealth worthy of storing away. 1000%",
    "url": "https://x.com/TheManlet_King/status/2135391419674120592",
@@ -21,9 +35,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 2,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 13,
    "image": ""
   },
   {
@@ -37,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/media/HaGcasJXYAAp-Uh.jpg"
-  },
-  {
-   "id": "2135385872585699556",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 164 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135385872585699556",
-   "created_at": "2026-12-22T14:44:00+00:00",
-   "sent_at": "2026-12-22T14:44:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HaGcXkXXcAADC3s.jpg"
   },
   {
    "id": "2135382432991863136",
@@ -122,20 +122,6 @@
    "reply_count": 1,
    "repost_count": 0,
    "like_count": 1,
-   "image": ""
-  },
-  {
-   "id": "2135248386299154744",
-   "text": "Dear @warnerbros, I understand you're unhappy about the Gremlins rough cut leaking, but it's brought so much joy to so many people. For a lot of us, this Christmas will always be remembered as the year we finally got to see the extended cut of Gremlins. Witnessing that excitement",
-   "url": "https://x.com/NCseventeen/status/2135248386299154744",
-   "created_at": "2026-12-22T05:37:40+00:00",
-   "sent_at": "2026-12-22T05:37:40+00:00",
-   "author_name": "Peter Ncseventeen (Scanners Inc)",
-   "author_handle": "NCseventeen",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
-   "reply_count": 11,
-   "repost_count": 20,
-   "like_count": 324,
    "image": ""
   }
  ]
