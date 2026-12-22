@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T01:36:43+00:00",
+ "updated_at": "2026-12-22T01:51:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2135189579179163707",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 112 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135189579179163707",
+   "created_at": "2026-12-22T01:44:00+00:00",
+   "sent_at": "2026-12-22T01:44:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 5,
+   "image": "https://pbs.twimg.com/media/HaGZnpcWEAAJvds.jpg"
+  },
+  {
    "id": "2135186056379093477",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 111 of 724",
    "url": "https://x.com/SopranosOrder/status/2135186056379093477",
@@ -23,22 +37,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 5,
+   "like_count": 11,
    "image": "https://pbs.twimg.com/media/HaGZlD9XoAA7pS9.jpg"
-  },
-  {
-   "id": "2135182281191075852",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 110 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135182281191075852",
-   "created_at": "2026-12-22T01:15:00+00:00",
-   "sent_at": "2026-12-22T01:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HaGZib0WoAAjUI3.jpg"
   },
   {
    "id": "2135180701976633783",
@@ -49,9 +49,9 @@
    "author_name": "mellie",
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 19,
+   "reply_count": 1,
+   "repost_count": 7,
+   "like_count": 43,
    "image": ""
   },
   {
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 1,
    "repost_count": 2,
-   "like_count": 20,
+   "like_count": 19,
    "image": ""
   },
   {
