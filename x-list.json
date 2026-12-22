@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T12:51:44+00:00",
+ "updated_at": "2026-12-22T13:06:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2135359715580551523",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 157 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135359715580551523",
+   "created_at": "2026-12-22T13:00:03+00:00",
+   "sent_at": "2026-12-22T13:00:03+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HaGcDXIW8AAeOYz.jpg"
+  },
+  {
    "id": "2135355925330624623",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 156 of 724",
    "url": "https://x.com/SopranosOrder/status/2135355925330624623",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": "https://pbs.twimg.com/media/HaGcAJUWEAARry4.jpg"
-  },
-  {
-   "id": "2135352157838987619",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 155 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135352157838987619",
-   "created_at": "2026-12-22T12:30:02+00:00",
-   "sent_at": "2026-12-22T12:30:02+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HaGb9C7WEAAWJ-8.jpg"
   },
   {
    "id": "2135342821540295067",
@@ -78,8 +78,8 @@
    "author_handle": "NCseventeen",
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 9,
-   "repost_count": 10,
-   "like_count": 242,
+   "repost_count": 12,
+   "like_count": 254,
    "image": ""
   },
   {
