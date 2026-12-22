@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T11:51:53+00:00",
+ "updated_at": "2026-12-22T12:06:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,34 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2135344618015199456",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 153 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135344618015199456",
+   "created_at": "2026-12-22T12:00:04+00:00",
+   "sent_at": "2026-12-22T12:00:04+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HaGb3SoW0AAfUBI.jpg"
+  },
+  {
+   "id": "2135342821540295067",
+   "text": "Soon it Will be Cold Enough - The Christmas ballad for sensitive young men.",
+   "url": "https://x.com/TheManlet_King/status/2135342821540295067",
+   "created_at": "2026-12-22T11:52:56+00:00",
+   "sent_at": "2026-12-22T11:52:56+00:00",
+   "author_name": "Manlet King \u2629",
+   "author_handle": "TheManlet_King",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 4,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2135337434674040832/img/pO19z_GUCSE1t4KU.jpg"
+  },
   {
    "id": "2135340574047715628",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 152 of 724",
@@ -41,20 +69,6 @@
    "image": ""
   },
   {
-   "id": "2135337057853784226",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 151 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135337057853784226",
-   "created_at": "2026-12-22T11:30:01+00:00",
-   "sent_at": "2026-12-22T11:30:01+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HaGbxtDWsAAjDJE.jpg"
-  },
-  {
    "id": "2135248386299154744",
    "text": "Dear @warnerbros, I understand you're unhappy about the Gremlins rough cut leaking, but it's brought so much joy to so many people. For a lot of us, this Christmas will always be remembered as the year we finally got to see the extended cut of Gremlins. Witnessing that excitement",
    "url": "https://x.com/NCseventeen/status/2135248386299154744",
@@ -64,8 +78,8 @@
    "author_handle": "NCseventeen",
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 9,
-   "repost_count": 8,
-   "like_count": 204,
+   "repost_count": 9,
+   "like_count": 214,
    "image": ""
   },
   {
