@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T11:21:45+00:00",
+ "updated_at": "2026-12-22T11:36:44+00:00",
  "source": "syndication, buffer fallback",
  "profile": {
   "name": "Fan Edit Fan Club",
@@ -40,17 +40,17 @@
   {
    "id": "2135164677487309141",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - A Review of Flash1 by mrvoiceover001.\n\nhttps://www.reddit.com/r/fanedits/comments/1yp7sff/a_review_of_flash1_by_mrvoiceover001/",
-   "url": "https://x.com/FanEditFanClub/status/2135164677487309141",
+   "url": "https://x.com/2072539271450312704/status/2135164677487309141",
    "sent_at": "2026-12-22T00:05:03+00:00",
    "created_at": "2026-12-22T00:05:03+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "author_avatar": "",
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 0,
    "image": "",
-   "source": "syndication"
+   "source": "buffer"
   },
   {
    "id": "2135132072503038345",
