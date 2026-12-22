@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T00:36:48+00:00",
+ "updated_at": "2026-12-22T00:51:43+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2135174479542096223",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 108 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135174479542096223",
+   "created_at": "2026-12-22T00:44:00+00:00",
+   "sent_at": "2026-12-22T00:44:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HaGZcvyXcAAw82c.jpg"
+  },
+  {
+   "id": "2135172971010384133",
+   "text": "Two exploitation holy grails 35mm prints for my personal archive Ms.45 & Basket Case.",
+   "url": "https://x.com/NCseventeen/status/2135172971010384133",
+   "created_at": "2026-12-22T00:38:00+00:00",
+   "sent_at": "2026-12-22T00:38:00+00:00",
+   "author_name": "Peter Ncseventeen (Scanners Inc)",
+   "author_handle": "NCseventeen",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 20,
+   "image": "https://pbs.twimg.com/media/HaGof7FWcAANhAE.jpg"
+  },
+  {
    "id": "2135170704681140472",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 107 of 724",
    "url": "https://x.com/SopranosOrder/status/2135170704681140472",
@@ -22,23 +50,9 @@
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 1,
-   "repost_count": 0,
-   "like_count": 2,
+   "repost_count": 1,
+   "like_count": 6,
    "image": "https://pbs.twimg.com/media/HaGZaRMWEAAQAHu.jpg"
-  },
-  {
-   "id": "2135167182288146618",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 106 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135167182288146618",
-   "created_at": "2026-12-22T00:15:00+00:00",
-   "sent_at": "2026-12-22T00:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HaGZXn3XYAAp-W1.jpg"
   },
   {
    "id": "2135164677487309141",
@@ -65,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 5,
-   "like_count": 18,
+   "like_count": 23,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2135162248192524289/img/DwhW_-3-yIqqY8Dt.jpg"
   },
   {
