@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T02:21:56+00:00",
+ "updated_at": "2026-12-22T02:36:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2135201159224647834",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 115 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135201159224647834",
+   "created_at": "2026-12-22T02:30:01+00:00",
+   "sent_at": "2026-12-22T02:30:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HaGZwt2XQAADXlV.jpg"
+  },
   {
    "id": "2135197380417110017",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 114 of 724",
@@ -41,20 +55,6 @@
    "image": ""
   },
   {
-   "id": "2135193616188657964",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 113 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135193616188657964",
-   "created_at": "2026-12-22T02:00:02+00:00",
-   "sent_at": "2026-12-22T02:00:02+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HaGZq6kXUAEL439.jpg"
-  },
-  {
    "id": "2135180701976633783",
    "text": "I genuinely feel bad for people who didn\u2019t watch agents of shield and experience this show. it\u2019s one of the best shows I\u2019ve ever seen and this season alone is pure GOLD. everyone who likes marvel needs to watch this show",
    "url": "https://x.com/uhbucky/status/2135180701976633783",
@@ -64,8 +64,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 2,
-   "repost_count": 11,
-   "like_count": 99,
+   "repost_count": 17,
+   "like_count": 117,
    "image": ""
   },
   {
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 1,
    "repost_count": 2,
-   "like_count": 23,
+   "like_count": 29,
    "image": ""
   },
   {
