@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T10:36:43+00:00",
+ "updated_at": "2026-12-22T10:51:42+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2135325726794809819",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 148 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135325726794809819",
+   "created_at": "2026-12-22T10:45:00+00:00",
+   "sent_at": "2026-12-22T10:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HaGborGXoAAf_sg.jpg"
+  },
   {
    "id": "2135321953468649663",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 147 of 724",
@@ -27,20 +41,6 @@
    "image": "https://pbs.twimg.com/media/HaGbmaPXYAAoSvS.jpg"
   },
   {
-   "id": "2135318176972112305",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 146 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135318176972112305",
-   "created_at": "2026-12-22T10:15:00+00:00",
-   "sent_at": "2026-12-22T10:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HaGbj-4W8AAuDtY.jpg"
-  },
-  {
    "id": "2135248386299154744",
    "text": "Dear @warnerbros, I understand you're unhappy about the Gremlins rough cut leaking, but it's brought so much joy to so many people. For a lot of us, this Christmas will always be remembered as the year we finally got to see the extended cut of Gremlins. Witnessing that excitement",
    "url": "https://x.com/NCseventeen/status/2135248386299154744",
@@ -49,9 +49,9 @@
    "author_name": "Peter Ncseventeen (Scanners Inc)",
    "author_handle": "NCseventeen",
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
-   "reply_count": 7,
+   "reply_count": 8,
    "repost_count": 7,
-   "like_count": 154,
+   "like_count": 161,
    "image": ""
   },
   {
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 10,
    "repost_count": 76,
-   "like_count": 562,
+   "like_count": 565,
    "image": ""
   },
   {
