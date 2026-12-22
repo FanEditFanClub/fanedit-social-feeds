@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T16:36:46+00:00",
+ "updated_at": "2026-12-22T16:51:48+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2135416574991303015",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 172 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135416574991303015",
+   "created_at": "2026-12-22T16:46:00+00:00",
+   "sent_at": "2026-12-22T16:46:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HaGcueTXgAAwID0.jpg"
+  },
+  {
+   "id": "2135415132956037503",
+   "text": "Just finished up #Ted the animated series and while I\u2019d prefer the live action show was still happening I really dug it. Hopefully there\u2019ll be a season 2.",
+   "url": "https://x.com/StebobM/status/2135415132956037503",
+   "created_at": "2026-12-22T16:40:16+00:00",
+   "sent_at": "2026-12-22T16:40:16+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HaKEvo2XsAAFM4l.jpg"
+  },
+  {
    "id": "2135412552817648106",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 171 of 724",
    "url": "https://x.com/SopranosOrder/status/2135412552817648106",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HaGcr26WgAAJKFP.jpg"
-  },
-  {
-   "id": "2135408773501972764",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 170 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135408773501972764",
-   "created_at": "2026-12-22T16:15:00+00:00",
-   "sent_at": "2026-12-22T16:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HaGcpBiWoAI5JG1.jpg"
   },
   {
    "id": "2135397492300697601",
@@ -64,8 +78,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 11,
-   "repost_count": 13,
-   "like_count": 470,
+   "repost_count": 20,
+   "like_count": 784,
    "image": ""
   },
   {
