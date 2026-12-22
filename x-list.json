@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T12:36:45+00:00",
+ "updated_at": "2026-12-22T12:51:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2135355925330624623",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 156 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135355925330624623",
+   "created_at": "2026-12-22T12:45:00+00:00",
+   "sent_at": "2026-12-22T12:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HaGcAJUWEAARry4.jpg"
+  },
   {
    "id": "2135352157838987619",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 155 of 724",
@@ -27,20 +41,6 @@
    "image": "https://pbs.twimg.com/media/HaGb9C7WEAAWJ-8.jpg"
   },
   {
-   "id": "2135348375507943637",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 154 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135348375507943637",
-   "created_at": "2026-12-22T12:15:00+00:00",
-   "sent_at": "2026-12-22T12:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HaGb6HEWEAAHJHW.jpg"
-  },
-  {
    "id": "2135342821540295067",
    "text": "Soon it Will be Cold Enough - The Christmas ballad for sensitive young men.",
    "url": "https://x.com/TheManlet_King/status/2135342821540295067",
@@ -49,9 +49,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 10,
+   "reply_count": 1,
+   "repost_count": 3,
+   "like_count": 12,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2135337434674040832/img/pO19z_GUCSE1t4KU.jpg"
   },
   {
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 9,
    "repost_count": 10,
-   "like_count": 234,
+   "like_count": 242,
    "image": ""
   },
   {
@@ -94,20 +94,6 @@
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 1,
-   "image": ""
-  },
-  {
-   "id": "2135194927709503729",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Fred Claus: Lump of Coal Edition - Available Now!!.\n\nhttps://www.reddit.com/r/FanEditedMovies/comments/1ypbrdt/fred_claus_lump_of_coal_edition_available_now/",
-   "url": "https://x.com/FanEditFanClub/status/2135194927709503729",
-   "created_at": "2026-12-22T02:05:15+00:00",
-   "sent_at": "2026-12-22T02:05:15+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
    "image": ""
   }
  ]
