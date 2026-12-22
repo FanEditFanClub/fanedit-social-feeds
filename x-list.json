@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T15:21:47+00:00",
+ "updated_at": "2026-12-22T15:36:55+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2135397701034344860",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 167 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135397701034344860",
+   "created_at": "2026-12-22T15:31:00+00:00",
+   "sent_at": "2026-12-22T15:31:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HaGcgYTWkAAN9hl.jpg"
+  },
+  {
+   "id": "2135397492300697601",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - FireMerk DC film fanedits?.\n\nhttps://www.reddit.com/r/fanedits/comments/1yph4my/firemerk_dc_film_fanedits/",
+   "url": "https://x.com/FanEditFanClub/status/2135397492300697601",
+   "created_at": "2026-12-22T15:30:10+00:00",
+   "sent_at": "2026-12-22T15:30:10+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2135393676201509166",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 166 of 724",
    "url": "https://x.com/SopranosOrder/status/2135393676201509166",
@@ -23,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HaGcdM2WEAAwHmK.jpg"
   },
   {
@@ -35,24 +63,10 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 2,
+   "reply_count": 3,
    "repost_count": 0,
-   "like_count": 13,
+   "like_count": 41,
    "image": ""
-  },
-  {
-   "id": "2135389907749122104",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 165 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135389907749122104",
-   "created_at": "2026-12-22T15:00:02+00:00",
-   "sent_at": "2026-12-22T15:00:02+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HaGcasJXYAAp-Uh.jpg"
   },
   {
    "id": "2135382432991863136",
@@ -77,20 +91,6 @@
    "author_name": "Relapso Tucuste",
    "author_handle": "CUTSMITHRT",
    "author_avatar": "https://pbs.twimg.com/profile_images/2075313928964644864/5WnbUgFc_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": ""
-  },
-  {
-   "id": "2135367216942010371",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Fred Claus: Lump of Coal Edition - Available Now!!.\n\nhttps://www.reddit.com/r/moviesremastered/comments/1ypbsng/fred_claus_lump_of_coal_edition_available_now/",
-   "url": "https://x.com/FanEditFanClub/status/2135367216942010371",
-   "created_at": "2026-12-22T13:29:52+00:00",
-   "sent_at": "2026-12-22T13:29:52+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 0,
