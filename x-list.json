@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T05:36:42+00:00",
+ "updated_at": "2026-12-22T05:51:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2135250228945068433",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 128 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135250228945068433",
+   "created_at": "2026-12-22T05:45:00+00:00",
+   "sent_at": "2026-12-22T05:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 5,
+   "image": "https://pbs.twimg.com/media/HaGaxA3WYAAiUe0.jpg"
+  },
+  {
+   "id": "2135248386299154744",
+   "text": "Dear @warnerbros, I understand you're unhappy about the Gremlins rough cut leaking, but it's brought so much joy to so many people. For a lot of us, this Christmas will always be remembered as the year we finally got to see the extended cut of Gremlins. Witnessing that excitement",
+   "url": "https://x.com/NCseventeen/status/2135248386299154744",
+   "created_at": "2026-12-22T05:37:40+00:00",
+   "sent_at": "2026-12-22T05:37:40+00:00",
+   "author_name": "Peter Ncseventeen (Scanners Inc)",
+   "author_handle": "NCseventeen",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 7,
+   "image": ""
+  },
+  {
    "id": "2135246455552258330",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 127 of 724",
    "url": "https://x.com/SopranosOrder/status/2135246455552258330",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HaGauktWwAAPoJZ.jpg"
-  },
-  {
-   "id": "2135242678908715200",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 126 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135242678908715200",
-   "created_at": "2026-12-22T05:15:00+00:00",
-   "sent_at": "2026-12-22T05:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HaGar7VWEAAM8sv.jpg"
   },
   {
    "id": "2135208760398205011",
@@ -78,8 +92,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 8,
-   "repost_count": 46,
-   "like_count": 356,
+   "repost_count": 48,
+   "like_count": 369,
    "image": ""
   },
   {
@@ -106,22 +120,8 @@
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 2,
-   "repost_count": 6,
-   "like_count": 66,
-   "image": ""
-  },
-  {
-   "id": "2135113863074885647",
-   "text": "Really hope I get one for Christmas ^^",
-   "url": "https://x.com/jrsilentboba/status/2135113863074885647",
-   "created_at": "2026-12-21T20:43:08+00:00",
-   "sent_at": "2026-12-21T20:43:08+00:00",
-   "author_name": "jrsilentboba",
-   "author_handle": "jrsilentboba",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2122095532789149696/PtN6h7rs_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
+   "repost_count": 7,
+   "like_count": 72,
    "image": ""
   }
  ]
