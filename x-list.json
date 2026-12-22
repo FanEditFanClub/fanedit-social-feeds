@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T14:51:46+00:00",
+ "updated_at": "2026-12-22T15:06:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2135391419674120592",
+   "text": "It's hilarious that there's always brand new smart phones in these \"old safe\" clips.\n\nYeah baljeet, your video is real and smart phones are an indicator of great wealth worthy of storing away. 1000%",
+   "url": "https://x.com/TheManlet_King/status/2135391419674120592",
+   "created_at": "2026-12-22T15:06:02+00:00",
+   "sent_at": "2026-12-22T15:06:02+00:00",
+   "author_name": "Manlet King \u2629",
+   "author_handle": "TheManlet_King",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
+   "id": "2135389907749122104",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 165 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135389907749122104",
+   "created_at": "2026-12-22T15:00:02+00:00",
+   "sent_at": "2026-12-22T15:00:02+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HaGcasJXYAAp-Uh.jpg"
+  },
+  {
    "id": "2135385872585699556",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 164 of 724",
    "url": "https://x.com/SopranosOrder/status/2135385872585699556",
@@ -23,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HaGcXkXXcAADC3s.jpg"
   },
   {
@@ -39,20 +67,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2135382097892114699",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 163 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135382097892114699",
-   "created_at": "2026-12-22T14:29:00+00:00",
-   "sent_at": "2026-12-22T14:29:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HaGcUtHWAAARRdY.jpg"
   },
   {
    "id": "2135370435693093367",
@@ -91,9 +105,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 1,
+   "reply_count": 2,
    "repost_count": 3,
-   "like_count": 17,
+   "like_count": 19,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2135337434674040832/img/pO19z_GUCSE1t4KU.jpg"
   },
   {
@@ -121,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 11,
    "repost_count": 20,
-   "like_count": 317,
+   "like_count": 324,
    "image": ""
   }
  ]
