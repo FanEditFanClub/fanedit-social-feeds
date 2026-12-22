@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T13:21:44+00:00",
+ "updated_at": "2026-12-22T13:36:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2135367250123104456",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 159 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135367250123104456",
+   "created_at": "2026-12-22T13:30:00+00:00",
+   "sent_at": "2026-12-22T13:30:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HaGcI7gXYAA5caB.jpg"
+  },
+  {
+   "id": "2135367216942010371",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Fred Claus: Lump of Coal Edition - Available Now!!.\n\nhttps://www.reddit.com/r/moviesremastered/comments/1ypbsng/fred_claus_lump_of_coal_edition_available_now/",
+   "url": "https://x.com/FanEditFanClub/status/2135367216942010371",
+   "created_at": "2026-12-22T13:29:52+00:00",
+   "sent_at": "2026-12-22T13:29:52+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2135363477380202735",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 158 of 724",
    "url": "https://x.com/SopranosOrder/status/2135363477380202735",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 3,
+   "like_count": 5,
    "image": "https://pbs.twimg.com/media/HaGcFyqXQAE2aJC.jpg"
-  },
-  {
-   "id": "2135359715580551523",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 157 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135359715580551523",
-   "created_at": "2026-12-22T13:00:03+00:00",
-   "sent_at": "2026-12-22T13:00:03+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HaGcDXIW8AAeOYz.jpg"
   },
   {
    "id": "2135342821540295067",
@@ -65,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": ""
   },
   {
@@ -79,21 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 9,
    "repost_count": 12,
-   "like_count": 259,
-   "image": ""
-  },
-  {
-   "id": "2135208760398205011",
-   "text": ";)",
-   "url": "https://x.com/NCseventeen/status/2135208760398205011",
-   "created_at": "2026-12-22T03:00:13+00:00",
-   "sent_at": "2026-12-22T03:00:13+00:00",
-   "author_name": "Peter Ncseventeen (Scanners Inc)",
-   "author_handle": "NCseventeen",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
+   "like_count": 268,
    "image": ""
   }
  ]

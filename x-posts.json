@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T13:22:07+00:00",
+ "updated_at": "2026-12-22T13:37:07+00:00",
  "source": "syndication, buffer fallback",
  "profile": {
   "name": "Fan Edit Fan Club",
@@ -7,6 +7,21 @@
   "picture": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2135367216942010371",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Fred Claus: Lump of Coal Edition - Available Now!!.\n\nhttps://www.reddit.com/r/moviesremastered/comments/1ypbsng/fred_claus_lump_of_coal_edition_available_now/",
+   "url": "https://x.com/FanEditFanClub/status/2135367216942010371",
+   "sent_at": "2026-12-22T13:29:52+00:00",
+   "created_at": "2026-12-22T13:29:52+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "",
+   "source": "syndication"
+  },
   {
    "id": "2135194927709503729",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - Fred Claus: Lump of Coal Edition - Available Now!!.\n\nhttps://www.reddit.com/r/FanEditedMovies/comments/1ypbrdt/fred_claus_lump_of_coal_edition_available_now/",
@@ -133,21 +148,6 @@
    "url": "https://x.com/2072539271450312704/status/2134249896303620266",
    "sent_at": "2026-12-19T11:30:02+00:00",
    "created_at": "2026-12-19T11:30:02+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "",
-   "source": "buffer"
-  },
-  {
-   "id": "2134166147708694870",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Godzilla Minus Zero.\n\nhttps://www.reddit.com/r/fanedits/comments/1ymumi9/godzilla_minus_zero/",
-   "url": "https://x.com/2072539271450312704/status/2134166147708694870",
-   "sent_at": "2026-12-19T05:57:15+00:00",
-   "created_at": "2026-12-19T05:57:15+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
    "author_avatar": "",
