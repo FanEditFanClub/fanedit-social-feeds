@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T12:06:44+00:00",
+ "updated_at": "2026-12-22T12:21:46+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2135348375507943637",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 154 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135348375507943637",
+   "created_at": "2026-12-22T12:15:00+00:00",
+   "sent_at": "2026-12-22T12:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HaGb6HEWEAAHJHW.jpg"
+  },
   {
    "id": "2135344618015199456",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 153 of 724",
@@ -37,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 4,
+   "like_count": 6,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2135337434674040832/img/pO19z_GUCSE1t4KU.jpg"
-  },
-  {
-   "id": "2135340574047715628",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 152 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135340574047715628",
-   "created_at": "2026-12-22T11:44:00+00:00",
-   "sent_at": "2026-12-22T11:44:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HaGb0LZWYAAUleq.jpg"
   },
   {
    "id": "2135339462020526380",
@@ -78,8 +78,8 @@
    "author_handle": "NCseventeen",
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 9,
-   "repost_count": 9,
-   "like_count": 214,
+   "repost_count": 10,
+   "like_count": 226,
    "image": ""
   },
   {
