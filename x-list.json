@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T06:22:03+00:00",
+ "updated_at": "2026-12-23T06:36:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2135623689572102478",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 227 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135623689572102478",
+   "created_at": "2026-12-23T06:29:00+00:00",
+   "sent_at": "2026-12-23T06:29:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HaJ3cx9W0AA9TG2.jpg"
+  },
+  {
+   "id": "2135622246622228654",
+   "text": "RIP Clint\n\nMan this year has been brutal",
+   "url": "https://x.com/StebobM/status/2135622246622228654",
+   "created_at": "2026-12-23T06:23:16+00:00",
+   "sent_at": "2026-12-23T06:23:16+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2135620166998262046",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 226 of 724",
    "url": "https://x.com/SopranosOrder/status/2135620166998262046",
@@ -21,24 +49,10 @@
    "author_name": "Every Moment of The Sopranos in Order",
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 1,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HaJ3ZdhWoAAXL6R.jpg"
-  },
-  {
-   "id": "2135616401482404305",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 225 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135616401482404305",
-   "created_at": "2026-12-23T06:00:02+00:00",
-   "sent_at": "2026-12-23T06:00:02+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HaJ3WfjW4AAd4yZ.jpg"
   },
   {
    "id": "2135613749532742050",
@@ -79,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 28,
+   "like_count": 31,
    "image": "https://pbs.twimg.com/media/HaMgRZ0W4AAHglE.jpg"
   },
   {
@@ -93,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 6,
-   "like_count": 45,
+   "like_count": 50,
    "image": "https://pbs.twimg.com/media/HaMe-e8X0AAUnlo.jpg"
   },
   {
@@ -107,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 54,
+   "like_count": 55,
    "image": "https://pbs.twimg.com/media/HaMPSpzWUAAr0FL.jpg"
   },
   {
@@ -121,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 2,
    "repost_count": 0,
-   "like_count": 17,
+   "like_count": 18,
    "image": "https://pbs.twimg.com/media/HaMKESEWsAAGUqm.jpg"
   },
   {
@@ -135,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 4,
    "repost_count": 1,
-   "like_count": 65,
+   "like_count": 64,
    "image": "https://pbs.twimg.com/media/HaL3Rg0WMAAGLCn.jpg"
   },
   {
@@ -163,22 +177,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 2,
    "repost_count": 1,
-   "like_count": 43,
+   "like_count": 44,
    "image": "https://pbs.twimg.com/media/HaLqwPPW4AAB-TX.jpg"
-  },
-  {
-   "id": "2135512092299960818",
-   "text": "I don't really follow the X-Men outside of the movies but the fact that Yelena downed a Sentinel in Doomsday is kinda dumb to me",
-   "url": "https://x.com/Onyx_Tw/status/2135512092299960818",
-   "created_at": "2026-12-22T23:05:33+00:00",
-   "sent_at": "2026-12-22T23:05:33+00:00",
-   "author_name": "onyx",
-   "author_handle": "Onyx_Tw",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2135511084861665280/KmECMYV0_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": ""
   }
  ]
 }
