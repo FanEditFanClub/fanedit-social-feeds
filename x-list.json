@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T15:22:04+00:00",
+ "updated_at": "2026-12-23T15:51:42+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,18 +13,32 @@
  },
  "posts": [
   {
-   "id": "2135756061789634573",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 262 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135756061789634573",
-   "created_at": "2026-12-23T15:15:00+00:00",
-   "sent_at": "2026-12-23T15:15:00+00:00",
+   "id": "2135763611930755375",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 264 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135763611930755375",
+   "created_at": "2026-12-23T15:45:00+00:00",
+   "sent_at": "2026-12-23T15:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HaJ5w2bXUAAsXBc.jpg"
+  },
+  {
+   "id": "2135759843835130183",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 263 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135759843835130183",
+   "created_at": "2026-12-23T15:30:01+00:00",
+   "sent_at": "2026-12-23T15:30:01+00:00",
    "author_name": "Every Moment of The Sopranos in Order",
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HaJ5psWXgAAxugC.jpg"
+   "image": "https://pbs.twimg.com/media/HaJ5tgcWUAAhXjm.jpg"
   },
   {
    "id": "2135755013037183264",
@@ -41,20 +55,6 @@
    "image": ""
   },
   {
-   "id": "2135752287339659367",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 261 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135752287339659367",
-   "created_at": "2026-12-23T15:00:00+00:00",
-   "sent_at": "2026-12-23T15:00:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HaJ5mdxXcAAQr4z.jpg"
-  },
-  {
    "id": "2135750724101583264",
    "text": "how it feels to finally find a new song to edit heated rivalry to",
    "url": "https://x.com/uhbucky/status/2135750724101583264",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 29,
+   "like_count": 38,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HaO19OMWYAATcML.jpg"
   },
   {
@@ -92,8 +92,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 2,
-   "repost_count": 103,
-   "like_count": 979,
+   "repost_count": 132,
+   "like_count": 1261,
    "image": "https://pbs.twimg.com/media/HaOcK9TXwAA3eEA.jpg"
   },
   {
@@ -106,8 +106,8 @@
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
+   "repost_count": 1,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HaOVxiNWIAAOCfQ.jpg"
   },
   {
@@ -119,9 +119,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 5,
-   "repost_count": 12,
-   "like_count": 118,
+   "reply_count": 9,
+   "repost_count": 15,
+   "like_count": 162,
    "image": ""
   },
   {
@@ -135,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 36,
+   "like_count": 37,
    "image": "https://pbs.twimg.com/media/HaORn2xW4AAOtQO.jpg"
   },
   {
