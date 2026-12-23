@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T15:06:56+00:00",
+ "updated_at": "2026-12-23T15:22:04+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2135756061789634573",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 262 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135756061789634573",
+   "created_at": "2026-12-23T15:15:00+00:00",
+   "sent_at": "2026-12-23T15:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HaJ5psWXgAAxugC.jpg"
+  },
+  {
+   "id": "2135755013037183264",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - The Last Targaryen: Part III.\n\nhttps://www.reddit.com/r/fanedits/comments/1yqialq/the_last_targaryen_part_iii/",
+   "url": "https://x.com/FanEditFanClub/status/2135755013037183264",
+   "created_at": "2026-12-23T15:10:50+00:00",
+   "sent_at": "2026-12-23T15:10:50+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2135752287339659367",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 261 of 724",
    "url": "https://x.com/SopranosOrder/status/2135752287339659367",
@@ -23,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HaJ5mdxXcAAQr4z.jpg"
   },
   {
@@ -37,22 +65,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 17,
+   "like_count": 29,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HaO19OMWYAATcML.jpg"
-  },
-  {
-   "id": "2135748512579002448",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 260 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135748512579002448",
-   "created_at": "2026-12-23T14:45:00+00:00",
-   "sent_at": "2026-12-23T14:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HaJ5LvCW8AAADjG.jpg"
   },
   {
    "id": "2135739162762309765",
@@ -78,23 +92,9 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 2,
-   "repost_count": 84,
-   "like_count": 836,
+   "repost_count": 103,
+   "like_count": 979,
    "image": "https://pbs.twimg.com/media/HaOcK9TXwAA3eEA.jpg"
-  },
-  {
-   "id": "2135723872464847200",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - A Review of Avengers: Infinity Dawn by T-8-0-0.\n\nhttps://www.reddit.com/r/fanedits/comments/1yqby8w/a_review_of_avengers_infinity_dawn_by_t800/",
-   "url": "https://x.com/FanEditFanClub/status/2135723872464847200",
-   "created_at": "2026-12-23T13:07:05+00:00",
-   "sent_at": "2026-12-23T13:07:05+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": ""
   },
   {
    "id": "2135721741359911012",
@@ -120,8 +120,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 5,
-   "repost_count": 9,
-   "like_count": 93,
+   "repost_count": 12,
+   "like_count": 118,
    "image": ""
   },
   {
