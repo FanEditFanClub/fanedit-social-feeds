@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T06:06:42+00:00",
+ "updated_at": "2026-12-23T06:22:03+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2135620166998262046",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 226 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135620166998262046",
+   "created_at": "2026-12-23T06:15:00+00:00",
+   "sent_at": "2026-12-23T06:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HaJ3ZdhWoAAXL6R.jpg"
+  },
+  {
    "id": "2135616401482404305",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 225 of 724",
    "url": "https://x.com/SopranosOrder/status/2135616401482404305",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HaJ3WfjW4AAd4yZ.jpg"
   },
   {
@@ -39,20 +53,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2135612616483750044",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 224 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135612616483750044",
-   "created_at": "2026-12-23T05:45:00+00:00",
-   "sent_at": "2026-12-23T05:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HaJ1poVXIAAQel1.jpg"
   },
   {
    "id": "2135598594971275748",
@@ -78,8 +78,8 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 26,
+   "repost_count": 1,
+   "like_count": 28,
    "image": "https://pbs.twimg.com/media/HaMgRZ0W4AAHglE.jpg"
   },
   {
@@ -92,8 +92,8 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
-   "repost_count": 4,
-   "like_count": 40,
+   "repost_count": 6,
+   "like_count": 45,
    "image": "https://pbs.twimg.com/media/HaMe-e8X0AAUnlo.jpg"
   },
   {
@@ -121,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 2,
    "repost_count": 0,
-   "like_count": 16,
+   "like_count": 17,
    "image": "https://pbs.twimg.com/media/HaMKESEWsAAGUqm.jpg"
   },
   {
@@ -135,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 4,
    "repost_count": 1,
-   "like_count": 64,
+   "like_count": 65,
    "image": "https://pbs.twimg.com/media/HaL3Rg0WMAAGLCn.jpg"
   },
   {
