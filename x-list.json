@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T19:06:45+00:00",
+ "updated_at": "2026-12-23T19:21:46+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2135816711391846689",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 278 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135816711391846689",
+   "created_at": "2026-12-23T19:16:00+00:00",
+   "sent_at": "2026-12-23T19:16:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HaJ6eP4WYAAC3sK.jpg"
+  },
+  {
    "id": "2135814041973223900",
    "text": "One of the most pathetic responses to criticism I\u2019ve ever seen",
    "url": "https://x.com/StebobM/status/2135814041973223900",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": ""
   },
   {
@@ -37,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/media/HaJ6bWBXkAAWqEy.jpg"
   },
   {
@@ -49,24 +63,10 @@
    "author_name": "Tom Mason",
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 1,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 5,
    "image": ""
-  },
-  {
-   "id": "2135808910024216857",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 276 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135808910024216857",
-   "created_at": "2026-12-23T18:45:00+00:00",
-   "sent_at": "2026-12-23T18:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HaJ6Xs4WYAAkaHI.jpg"
   },
   {
    "id": "2135788887863951656",
@@ -78,8 +78,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 4,
-   "repost_count": 315,
-   "like_count": 1702,
+   "repost_count": 323,
+   "like_count": 1764,
    "image": "https://pbs.twimg.com/media/HaPYrIjWQAA3Ah5.jpg"
   },
   {
@@ -91,9 +91,9 @@
    "author_name": "mellie",
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 36,
-   "repost_count": 234,
-   "like_count": 3192,
+   "reply_count": 37,
+   "repost_count": 247,
+   "like_count": 3378,
    "image": "https://pbs.twimg.com/media/HaPU0mOWgAAETH1.jpg"
   },
   {
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 2,
-   "like_count": 52,
+   "like_count": 53,
    "image": "https://pbs.twimg.com/media/HaPLxcxWMAA432I.jpg"
   },
   {
@@ -121,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 1,
    "repost_count": 0,
-   "like_count": 3,
+   "like_count": 4,
    "image": ""
   },
   {
@@ -161,9 +161,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 18,
-   "repost_count": 28,
-   "like_count": 452,
+   "reply_count": 22,
+   "repost_count": 29,
+   "like_count": 471,
    "image": ""
   }
  ]
