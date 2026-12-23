@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T17:06:46+00:00",
+ "updated_at": "2026-12-23T17:22:00+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2135786260891386132",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 270 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135786260891386132",
+   "created_at": "2026-12-23T17:15:00+00:00",
+   "sent_at": "2026-12-23T17:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HaJ6DtoXsAAVfE0.jpg"
+  },
+  {
+   "id": "2135784651780132925",
+   "text": "cornplating but a third mug being there makes me think there\u2019s someone else in the room and I love the idea of them being comfortable enough to have any level of pda in front of anyone :(( they spent so long in secret and can finally show some people how much they love each other",
+   "url": "https://x.com/uhbucky/status/2135784651780132925",
+   "created_at": "2026-12-23T17:08:36+00:00",
+   "sent_at": "2026-12-23T17:08:36+00:00",
+   "author_name": "mellie",
+   "author_handle": "uhbucky",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
+   "reply_count": 16,
+   "repost_count": 37,
+   "like_count": 289,
+   "image": "https://pbs.twimg.com/media/HaPU0mOWgAAETH1.jpg"
+  },
+  {
    "id": "2135783841042399582",
    "text": "seeing shane\u2019s freckles return and ilya\u2019s buzzcut for the first time how can you not believe in god",
    "url": "https://x.com/uhbucky/status/2135783841042399582",
@@ -22,23 +50,9 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 14,
+   "repost_count": 43,
+   "like_count": 236,
    "image": "https://pbs.twimg.com/media/HaPUFWhWEAA1L-y.jpg"
-  },
-  {
-   "id": "2135783144196628643",
-   "text": "FIRST LOOK AT S2 SHANE AND ILYA LETS ALL HEAL",
-   "url": "https://x.com/uhbucky/status/2135783144196628643",
-   "created_at": "2026-12-23T17:02:37+00:00",
-   "sent_at": "2026-12-23T17:02:37+00:00",
-   "author_name": "mellie",
-   "author_handle": "uhbucky",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 47,
-   "like_count": 141,
-   "image": "https://pbs.twimg.com/media/HaPTcyvXQAAyGOI.jpg"
   },
   {
    "id": "2135782496604475474",
@@ -51,22 +65,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HaJ6AK0XoAAc2mA.jpg"
-  },
-  {
-   "id": "2135778711848849620",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 268 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135778711848849620",
-   "created_at": "2026-12-23T16:45:00+00:00",
-   "sent_at": "2026-12-23T16:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 7,
-   "image": "https://pbs.twimg.com/media/HaJ58sHWgAEHhbj.jpg"
   },
   {
    "id": "2135774703826395424",
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 1,
-   "like_count": 16,
+   "like_count": 22,
    "image": "https://pbs.twimg.com/media/HaPLxcxWMAA432I.jpg"
   },
   {
@@ -135,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 4,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HaOVxiNWIAAOCfQ.jpg"
   },
   {
@@ -148,8 +148,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 11,
-   "repost_count": 17,
-   "like_count": 272,
+   "repost_count": 18,
+   "like_count": 290,
    "image": ""
   }
  ]
