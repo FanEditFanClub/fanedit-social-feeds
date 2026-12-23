@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T22:51:42+00:00",
+ "updated_at": "2026-12-23T23:06:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2135872831225520423",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 293 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135872831225520423",
+   "created_at": "2026-12-23T22:59:00+00:00",
+   "sent_at": "2026-12-23T22:59:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HaJ7VDEXwAAeNp5.jpg"
+  },
+  {
    "id": "2135870284041212357",
    "text": "what\u2019s actually insane is that if you told me these were taken about a decade apart like the canon timeline I\u2019d believe you cause they did such an insane job making them look so much younger at the start of the show it\u2019s crazy",
    "url": "https://x.com/uhbucky/status/2135870284041212357",
@@ -21,9 +35,9 @@
    "author_name": "mellie",
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 6,
-   "like_count": 30,
+   "reply_count": 1,
+   "repost_count": 32,
+   "like_count": 265,
    "image": "https://pbs.twimg.com/media/HaQibtmXQAAvoUX.jpg"
   },
   {
@@ -55,20 +69,6 @@
    "image": ""
   },
   {
-   "id": "2135865785209778652",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 291 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135865785209778652",
-   "created_at": "2026-12-23T22:31:00+00:00",
-   "sent_at": "2026-12-23T22:31:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HaJ7OFOWMAAV3Ad.jpg"
-  },
-  {
    "id": "2135858537565991338",
    "text": "Lovely to see my Silent Night Deadly Night 35mm 6 scan playing at the legendary @thenickelcinema",
    "url": "https://x.com/NCseventeen/status/2135858537565991338",
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 9,
+   "like_count": 10,
    "image": "https://pbs.twimg.com/media/HaQYBQMWUAAhV7m.jpg"
   },
   {
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
    "repost_count": 39,
-   "like_count": 433,
+   "like_count": 450,
    "image": "https://pbs.twimg.com/ext_tw_video_thumb/1728900482901676032/pu/img/G5usXPweuykHYd1l.jpg"
   },
   {
@@ -163,7 +163,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 4,
    "repost_count": 2,
-   "like_count": 22,
+   "like_count": 23,
    "image": ""
   },
   {
@@ -177,7 +177,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 2,
-   "like_count": 67,
+   "like_count": 68,
    "image": "https://pbs.twimg.com/media/HaPLxcxWMAA432I.jpg"
   }
  ]
