@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T07:36:45+00:00",
+ "updated_at": "2026-12-23T07:51:46+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2135642815992402106",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 232 of 724",
+   "url": "https://x.com/SopranosOrder/status/2135642815992402106",
+   "created_at": "2026-12-23T07:45:00+00:00",
+   "sent_at": "2026-12-23T07:45:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HaJ3tt1WMAAlfj1.jpg"
+  },
+  {
    "id": "2135639044629393445",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 231 of 724",
    "url": "https://x.com/SopranosOrder/status/2135639044629393445",
@@ -23,22 +37,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HaJ3qn4XQAEFF7A.jpg"
-  },
-  {
-   "id": "2135635265796362567",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 230 of 724",
-   "url": "https://x.com/SopranosOrder/status/2135635265796362567",
-   "created_at": "2026-12-23T07:15:00+00:00",
-   "sent_at": "2026-12-23T07:15:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
    "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HaJ3na0WMAEDqbw.jpg"
+   "image": "https://pbs.twimg.com/media/HaJ3qn4XQAEFF7A.jpg"
   },
   {
    "id": "2135630974264176877",
@@ -121,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 7,
-   "like_count": 71,
+   "like_count": 78,
    "image": "https://pbs.twimg.com/media/HaMe-e8X0AAUnlo.jpg"
   },
   {
