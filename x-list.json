@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T18:21:50+00:00",
+ "updated_at": "2026-12-24T18:36:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2136167774988931505",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 371 of 724",
+   "url": "https://x.com/SopranosOrder/status/2136167774988931505",
+   "created_at": "2026-12-24T18:31:00+00:00",
+   "sent_at": "2026-12-24T18:31:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HaNQqUdXEAAwpaw.jpg"
+  },
+  {
    "id": "2136163748540801518",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 370 of 724",
    "url": "https://x.com/SopranosOrder/status/2136163748540801518",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": "https://pbs.twimg.com/media/HaNQnWNW4AAA-_g.jpg"
-  },
-  {
-   "id": "2136159976372785235",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 369 of 724",
-   "url": "https://x.com/SopranosOrder/status/2136159976372785235",
-   "created_at": "2026-12-24T18:00:00+00:00",
-   "sent_at": "2026-12-24T18:00:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HaNQkhRXQAAQr18.jpg"
   },
   {
    "id": "2136154403254026328",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 4,
-   "like_count": 7,
+   "like_count": 8,
    "image": "https://pbs.twimg.com/media/HaUkSIyWQAADYxa.jpg"
   },
   {
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 2,
    "repost_count": 4,
-   "like_count": 21,
+   "like_count": 23,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2136151734841946112/img/6xuAGJsfrtM6YJBX.jpg"
   },
   {
@@ -92,8 +92,8 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 1,
-   "repost_count": 35,
-   "like_count": 404,
+   "repost_count": 36,
+   "like_count": 436,
    "image": "https://pbs.twimg.com/media/HaUKj3OWQAESD3Q.jpg"
   },
   {
@@ -134,8 +134,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
-   "repost_count": 139,
-   "like_count": 1293,
+   "repost_count": 141,
+   "like_count": 1336,
    "image": "https://pbs.twimg.com/media/HaT-cvbXAAAxZKI.jpg"
   },
   {
@@ -162,23 +162,9 @@
    "author_handle": "T800s_Batcave",
    "author_avatar": "https://pbs.twimg.com/profile_images/2058641541611040768/eo77umox_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
+   "repost_count": 1,
+   "like_count": 2,
    "image": ""
-  },
-  {
-   "id": "2135994463462039979",
-   "text": "Archived my personal print of Silent Night Deadly Night (35mm 6K Scan) Flat - Mono - Theatrical",
-   "url": "https://x.com/NCseventeen/status/2135994463462039979",
-   "created_at": "2026-12-24T07:02:19+00:00",
-   "sent_at": "2026-12-24T07:02:19+00:00",
-   "author_name": "Peter Ncseventeen (Scanners Inc)",
-   "author_handle": "NCseventeen",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 5,
-   "like_count": 42,
-   "image": "https://pbs.twimg.com/media/HaSTmlwXMAAevYO.jpg"
   }
  ]
 }
