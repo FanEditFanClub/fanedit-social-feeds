@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T15:06:48+00:00",
+ "updated_at": "2026-12-24T15:21:43+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,34 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2136118639392698540",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - The Super Mario Bros. Movie: Deluxe Edition.\n\nhttps://www.reddit.com/r/fanedits/comments/1yrlsyp/the_super_mario_bros_movie_deluxe_edition/",
+   "url": "https://x.com/FanEditFanClub/status/2136118639392698540",
+   "created_at": "2026-12-24T15:15:45+00:00",
+   "sent_at": "2026-12-24T15:15:45+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
+   "id": "2136118451064148310",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 358 of 724",
+   "url": "https://x.com/SopranosOrder/status/2136118451064148310",
+   "created_at": "2026-12-24T15:15:00+00:00",
+   "sent_at": "2026-12-24T15:15:00+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HaNP9dwWIAAzneX.jpg"
+  },
   {
    "id": "2136114710088982884",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 357 of 724",
@@ -36,23 +64,9 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
-   "repost_count": 14,
-   "like_count": 77,
+   "repost_count": 35,
+   "like_count": 151,
    "image": "https://pbs.twimg.com/media/HaT-cvbXAAAxZKI.jpg"
-  },
-  {
-   "id": "2136110900340027499",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 356 of 724",
-   "url": "https://x.com/SopranosOrder/status/2136110900340027499",
-   "created_at": "2026-12-24T14:45:00+00:00",
-   "sent_at": "2026-12-24T14:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HaNP2JwWAAADRVo.jpg"
   },
   {
    "id": "2136103990978838819",
@@ -63,9 +77,9 @@
    "author_name": "jingle mells \ud83c\udf84",
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 10,
+   "reply_count": 12,
    "repost_count": 0,
-   "like_count": 82,
+   "like_count": 98,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HaT3QKgXMAA8pdb.jpg"
   },
   {
@@ -74,20 +88,6 @@
    "url": "https://x.com/FanEditFanClub/status/2136103538866499682",
    "created_at": "2026-12-24T14:15:45+00:00",
    "sent_at": "2026-12-24T14:15:45+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": ""
-  },
-  {
-   "id": "2136099724113441023",
-   "text": "New Files have been added to The Fan Edit Fan Club Collection - Gremlins - The VAS Cut (Long Version) - Fan Edit, The Terminator (1984) - The Enhanced Extended Cut (Open Matte) - Fan Edit\n\nSee Folder in Fan Edit Fan Club Master Links or request by DM.",
-   "url": "https://x.com/FanEditFanClub/status/2136099724113441023",
-   "created_at": "2026-12-24T14:00:35+00:00",
-   "sent_at": "2026-12-24T14:00:35+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
    "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
@@ -133,7 +133,7 @@
    "author_name": "Man of Stevenmas \ud83c\udf84",
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 1,
+   "reply_count": 0,
    "repost_count": 0,
    "like_count": 7,
    "image": ""
@@ -149,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 0,
    "repost_count": 3,
-   "like_count": 30,
+   "like_count": 31,
    "image": "https://pbs.twimg.com/media/HaSTmlwXMAAevYO.jpg"
   },
   {
@@ -163,7 +163,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 7,
+   "like_count": 8,
    "image": ""
   },
   {
