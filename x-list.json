@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T08:06:58+00:00",
+ "updated_at": "2026-12-24T08:22:04+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -23,7 +23,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": ""
   },
   {
@@ -149,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 16,
-   "like_count": 130,
+   "like_count": 135,
    "image": "https://pbs.twimg.com/media/HaRnBQoXoAA3IeS.jpg"
   },
   {
@@ -162,8 +162,8 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
-   "repost_count": 20,
-   "like_count": 186,
+   "repost_count": 21,
+   "like_count": 193,
    "image": "https://pbs.twimg.com/media/HaRgMfZWQAAGQua.jpg"
   },
   {
