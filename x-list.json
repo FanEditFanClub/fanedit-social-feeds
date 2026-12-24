@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T09:21:45+00:00",
+ "updated_at": "2026-12-24T09:36:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2136031631118942345",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 335 of 724",
+   "url": "https://x.com/SopranosOrder/status/2136031631118942345",
+   "created_at": "2026-12-24T09:30:01+00:00",
+   "sent_at": "2026-12-24T09:30:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HaNOg9OW8AAhgwn.jpg"
+  },
+  {
+   "id": "2136031366814838910",
+   "text": "Thank you! Very Kind!",
+   "url": "https://x.com/T800s_Batcave/status/2136031366814838910",
+   "created_at": "2026-12-24T09:28:58+00:00",
+   "sent_at": "2026-12-24T09:28:58+00:00",
+   "author_name": "T-800",
+   "author_handle": "T800s_Batcave",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2058641541611040768/eo77umox_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2136027853825470966",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 334 of 724",
    "url": "https://x.com/SopranosOrder/status/2136027853825470966",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": "https://pbs.twimg.com/media/HaNOdeSWcAA1AO_.jpg"
-  },
-  {
-   "id": "2136020303566217550",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 332 of 724",
-   "url": "https://x.com/SopranosOrder/status/2136020303566217550",
-   "created_at": "2026-12-24T08:45:00+00:00",
-   "sent_at": "2026-12-24T08:45:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HaNON4mWMAE8aPN.jpg"
   },
   {
    "id": "2136009629037638137",
@@ -93,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 5,
+   "like_count": 6,
    "image": ""
   },
   {
@@ -147,9 +161,9 @@
    "author_name": "florentdrive2",
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 1,
    "repost_count": 18,
-   "like_count": 162,
+   "like_count": 173,
    "image": "https://pbs.twimg.com/media/HaRnBQoXoAA3IeS.jpg"
   },
   {
@@ -163,22 +177,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 26,
-   "like_count": 221,
+   "like_count": 227,
    "image": "https://pbs.twimg.com/media/HaRgMfZWQAAGQua.jpg"
-  },
-  {
-   "id": "2135935633415983119",
-   "text": "There were 5 of us. We had a public access TV show.\n\nIt was called The X Hour.",
-   "url": "https://x.com/JoshNitsche/status/2135935633415983119",
-   "created_at": "2026-12-24T03:08:33+00:00",
-   "sent_at": "2026-12-24T03:08:33+00:00",
-   "author_name": "Feline Good, P.I.",
-   "author_handle": "JoshNitsche",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2111277439284654080/QcJnHeIg_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HaReI2kbQAA7OtI.jpg"
   }
  ]
 }
