@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T17:21:50+00:00",
+ "updated_at": "2026-12-24T17:36:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,48 @@
  },
  "posts": [
   {
+   "id": "2136153498584523161",
+   "text": "#HenryCavillSuperman\n\nThank you Zack",
+   "url": "https://x.com/StebobM/status/2136153498584523161",
+   "created_at": "2026-12-24T17:34:16+00:00",
+   "sent_at": "2026-12-24T17:34:16+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HaUkSIyWQAADYxa.jpg"
+  },
+  {
+   "id": "2136152427699322984",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 367 of 724",
+   "url": "https://x.com/SopranosOrder/status/2136152427699322984",
+   "created_at": "2026-12-24T17:30:01+00:00",
+   "sent_at": "2026-12-24T17:30:01+00:00",
+   "author_name": "Every Moment of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HaNQctuWgAABAzh.jpg"
+  },
+  {
+   "id": "2136151955072286970",
+   "text": "Have a Happy Pierce Brosnan Christmas",
+   "url": "https://x.com/tomsmason91/status/2136151955072286970",
+   "created_at": "2026-12-24T17:28:08+00:00",
+   "sent_at": "2026-12-24T17:28:08+00:00",
+   "author_name": "Tom Mason",
+   "author_handle": "tomsmason91",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 3,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2136151734841946112/img/6xuAGJsfrtM6YJBX.jpg"
+  },
+  {
    "id": "2136150326084346070",
    "text": "#AvengersDoomsday was phenomenal. I really don\u2019t get why people aren\u2019t liking it. Even though I had had a few things spoiled for me it still blew me away. The opening 10 mins alone was worth the ticket\n\nSuperb might have to go see it again",
    "url": "https://x.com/StebobM/status/2136150326084346070",
@@ -22,8 +64,8 @@
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
+   "repost_count": 1,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HaUhZUXWwAAeBGU.jpg"
   },
   {
@@ -37,22 +79,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 2,
-   "like_count": 7,
+   "like_count": 9,
    "image": "https://pbs.twimg.com/media/HaNQZDCWYAA2Ar5.jpg"
-  },
-  {
-   "id": "2136144876819665205",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 365 of 724",
-   "url": "https://x.com/SopranosOrder/status/2136144876819665205",
-   "created_at": "2026-12-24T17:00:00+00:00",
-   "sent_at": "2026-12-24T17:00:00+00:00",
-   "author_name": "Every Moment of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HaNQWPjWUAAoi4B.jpg"
   },
   {
    "id": "2136126203568218583",
@@ -64,8 +92,8 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
-   "repost_count": 14,
-   "like_count": 200,
+   "repost_count": 21,
+   "like_count": 276,
    "image": "https://pbs.twimg.com/media/HaUKj3OWQAESD3Q.jpg"
   },
   {
@@ -79,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 16,
+   "like_count": 20,
    "image": "https://pbs.twimg.com/media/HaULEM8XkAAg9Jt.jpg"
   },
   {
@@ -106,8 +134,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
-   "repost_count": 123,
-   "like_count": 1063,
+   "repost_count": 126,
+   "like_count": 1129,
    "image": "https://pbs.twimg.com/media/HaT-cvbXAAAxZKI.jpg"
   },
   {
@@ -139,20 +167,6 @@
    "image": ""
   },
   {
-   "id": "2136009629037638137",
-   "text": "Maybe if he\u2019d shared some of this stuff or actually given a hint anything was happening in his projects he\u2019d still be in the job",
-   "url": "https://x.com/StebobM/status/2136009629037638137",
-   "created_at": "2026-12-24T08:02:35+00:00",
-   "sent_at": "2026-12-24T08:02:35+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 3,
-   "image": ""
-  },
-  {
    "id": "2135994463462039979",
    "text": "Archived my personal print of Silent Night Deadly Night (35mm 6K Scan) Flat - Mono - Theatrical",
    "url": "https://x.com/NCseventeen/status/2135994463462039979",
@@ -161,24 +175,10 @@
    "author_name": "Peter Ncseventeen (Scanners Inc)",
    "author_handle": "NCseventeen",
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 1,
    "repost_count": 5,
-   "like_count": 40,
+   "like_count": 41,
    "image": "https://pbs.twimg.com/media/HaSTmlwXMAAevYO.jpg"
-  },
-  {
-   "id": "2135993323370209731",
-   "text": "Lot's of exciting things coming up <3",
-   "url": "https://x.com/NCseventeen/status/2135993323370209731",
-   "created_at": "2026-12-24T06:57:47+00:00",
-   "sent_at": "2026-12-24T06:57:47+00:00",
-   "author_name": "Peter Ncseventeen (Scanners Inc)",
-   "author_handle": "NCseventeen",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 9,
-   "image": ""
   }
  ]
 }
