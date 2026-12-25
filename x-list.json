@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T13:21:42+00:00",
+ "updated_at": "2026-12-25T13:36:43+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2136454415272091786",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 447 of 724",
+   "url": "https://x.com/SopranosOrder/status/2136454415272091786",
+   "created_at": "2026-12-25T13:30:00+00:00",
+   "sent_at": "2026-12-25T13:30:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HaTyH-fW0AAX8Kr.jpg"
+  },
   {
    "id": "2136450638552920535",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 446 of 724",
@@ -55,20 +69,6 @@
    "image": ""
   },
   {
-   "id": "2136446879093121187",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 445 of 724",
-   "url": "https://x.com/SopranosOrder/status/2136446879093121187",
-   "created_at": "2026-12-25T13:00:03+00:00",
-   "sent_at": "2026-12-25T13:00:03+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HaTyBSVWwAApVu0.jpg"
-  },
-  {
    "id": "2136429282905960579",
    "text": "Absolutely he deserved so much more. WB should have given him the McQuarrie film as an apology for what they did to the character in Josstice League #HenryCavillSuperman",
    "url": "https://x.com/StebobM/status/2136429282905960579",
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 7,
+   "like_count": 8,
    "image": ""
   },
   {
@@ -92,8 +92,8 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 4,
-   "repost_count": 32,
-   "like_count": 220,
+   "repost_count": 33,
+   "like_count": 224,
    "image": "https://pbs.twimg.com/media/HaXuru7XwAAshTM.png"
   },
   {
@@ -135,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2119775894478680064/id7IFFp4_normal.jpg",
    "reply_count": 2,
    "repost_count": 15,
-   "like_count": 77,
+   "like_count": 78,
    "image": "https://pbs.twimg.com/media/HaW9RlcWQAAgmcG.jpg"
   },
   {
@@ -148,8 +148,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 10,
-   "repost_count": 25,
-   "like_count": 809,
+   "repost_count": 27,
+   "like_count": 844,
    "image": ""
   },
   {
@@ -176,8 +176,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 4,
-   "repost_count": 4,
-   "like_count": 96,
+   "repost_count": 5,
+   "like_count": 97,
    "image": "https://pbs.twimg.com/media/HaVvRKxXwAEBXf_.jpg"
   }
  ]
