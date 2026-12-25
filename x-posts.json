@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T00:22:02+00:00",
+ "updated_at": "2026-12-25T00:37:24+00:00",
  "source": "syndication, buffer fallback",
  "profile": {
   "name": "Fan Edit Fan Club",
@@ -7,6 +7,21 @@
   "picture": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2136257994245439782",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Dexter: Crisis | Coming Soon.\n\nhttps://www.reddit.com/r/fanedits/comments/1yrqa6s/dexter_crisis_coming_soon/",
+   "url": "https://x.com/FanEditFanClub/status/2136257994245439782",
+   "sent_at": "2026-12-25T00:29:30+00:00",
+   "created_at": "2026-12-25T00:29:30+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "",
+   "source": "syndication"
+  },
   {
    "id": "2136242894839165334",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - Dragon Ball Distilled - Piccolo Daimao.\n\nhttps://www.reddit.com/r/fanedits/comments/1yrot77/dragon_ball_distilled_piccolo_daimao/",
@@ -133,21 +148,6 @@
    "url": "https://x.com/2072539271450312704/status/2135977458486628555",
    "sent_at": "2026-12-24T05:54:45+00:00",
    "created_at": "2026-12-24T05:54:45+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "",
-   "source": "buffer"
-  },
-  {
-   "id": "2135962314092253566",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - The Legend of Zelda trailer with classic Zelda score.\n\nhttps://www.reddit.com/r/fanedits/comments/1yrficu/the_legend_of_zelda_trailer_with_classic_zelda/",
-   "url": "https://x.com/2072539271450312704/status/2135962314092253566",
-   "sent_at": "2026-12-24T04:54:34+00:00",
-   "created_at": "2026-12-24T04:54:34+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
    "author_avatar": "",
