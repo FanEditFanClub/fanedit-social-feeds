@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T02:06:58+00:00",
+ "updated_at": "2026-12-25T02:21:43+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2136284544219447570",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 402 of 724",
+   "url": "https://x.com/SopranosOrder/status/2136284544219447570",
+   "created_at": "2026-12-25T02:15:00+00:00",
+   "sent_at": "2026-12-25T02:15:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HaTuShdXkAA4tkH.jpg"
+  },
   {
    "id": "2136280774164795653",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 401 of 724",
@@ -27,20 +41,6 @@
    "image": "https://pbs.twimg.com/media/HaTuP0AWUAAylue.jpg"
   },
   {
-   "id": "2136276994262507753",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 400 of 724",
-   "url": "https://x.com/SopranosOrder/status/2136276994262507753",
-   "created_at": "2026-12-25T01:45:00+00:00",
-   "sent_at": "2026-12-25T01:45:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HaTuMSTW4AADx7d.jpg"
-  },
-  {
    "id": "2136273392877629626",
    "text": "Finally! An accurate portrayal of the medieval era. Thank you",
    "url": "https://x.com/TheManlet_King/status/2136273392877629626",
@@ -51,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 2,
    "repost_count": 1,
-   "like_count": 22,
+   "like_count": 37,
    "image": ""
   },
   {
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 3,
    "repost_count": 2,
-   "like_count": 65,
+   "like_count": 69,
    "image": "https://pbs.twimg.com/media/HaVvRKxXwAEBXf_.jpg"
   },
   {
@@ -149,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 6,
+   "like_count": 7,
    "image": ""
   },
   {
@@ -177,7 +177,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 3,
    "repost_count": 68,
-   "like_count": 771,
+   "like_count": 772,
    "image": "https://pbs.twimg.com/media/HaUKj3OWQAESD3Q.jpg"
   }
  ]
