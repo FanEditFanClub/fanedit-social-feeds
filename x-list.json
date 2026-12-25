@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T06:06:49+00:00",
+ "updated_at": "2026-12-25T06:21:47+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2136344942050230391",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 418 of 724",
+   "url": "https://x.com/SopranosOrder/status/2136344942050230391",
+   "created_at": "2026-12-25T06:15:00+00:00",
+   "sent_at": "2026-12-25T06:15:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HaTvSHjWAAAbFif.jpg"
+  },
+  {
+   "id": "2136344187201077615",
+   "text": "Instrument: Ten Years with the Band Fugazi (1999, Jem Cohen)\nhttps://transfer.it/t/2vPeaPw1EabJ",
+   "url": "https://x.com/coltranefanboy/status/2136344187201077615",
+   "created_at": "2026-12-25T06:12:00+00:00",
+   "sent_at": "2026-12-25T06:12:00+00:00",
+   "author_name": "florentdrive2",
+   "author_handle": "coltranefanboy",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
+   "reply_count": 1,
+   "repost_count": 4,
+   "like_count": 14,
+   "image": "https://pbs.twimg.com/media/HaXRsX-XMAASqrv.jpg"
+  },
+  {
    "id": "2136341175296557115",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 417 of 724",
    "url": "https://x.com/SopranosOrder/status/2136341175296557115",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HaTvPPkXYAAoAIN.jpg"
-  },
-  {
-   "id": "2136337392340726146",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 416 of 724",
-   "url": "https://x.com/SopranosOrder/status/2136337392340726146",
-   "created_at": "2026-12-25T05:45:00+00:00",
-   "sent_at": "2026-12-25T05:45:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HaTvLVoXkAA7wYB.jpg"
   },
   {
    "id": "2136336389302034871",
@@ -65,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2119775894478680064/id7IFFp4_normal.jpg",
    "reply_count": 0,
    "repost_count": 12,
-   "like_count": 47,
+   "like_count": 48,
    "image": "https://pbs.twimg.com/media/HaW9RlcWQAAgmcG.jpg"
   },
   {
@@ -93,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 5,
    "repost_count": 6,
-   "like_count": 197,
+   "like_count": 204,
    "image": ""
   },
   {
@@ -165,20 +179,6 @@
    "repost_count": 0,
    "like_count": 7,
    "image": ""
-  },
-  {
-   "id": "2136151955072286970",
-   "text": "Have a Happy Pierce Brosnan Christmas",
-   "url": "https://x.com/tomsmason91/status/2136151955072286970",
-   "created_at": "2026-12-24T17:28:08+00:00",
-   "sent_at": "2026-12-24T17:28:08+00:00",
-   "author_name": "Tom Mason",
-   "author_handle": "tomsmason91",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
-   "reply_count": 4,
-   "repost_count": 16,
-   "like_count": 80,
-   "image": "https://pbs.twimg.com/amplify_video_thumb/2136151734841946112/img/6xuAGJsfrtM6YJBX.jpg"
   }
  ]
 }
