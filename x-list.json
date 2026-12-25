@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T04:52:03+00:00",
+ "updated_at": "2026-12-25T05:06:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2136326068038426692",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 413 of 724",
+   "url": "https://x.com/SopranosOrder/status/2136326068038426692",
+   "created_at": "2026-12-25T05:00:00+00:00",
+   "sent_at": "2026-12-25T05:00:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HaTvB0UXQAAPzM7.jpg"
+  },
+  {
    "id": "2136322293164908896",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 412 of 724",
    "url": "https://x.com/SopranosOrder/status/2136322293164908896",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HaTu9mzWcAAFr7e.jpg"
   },
   {
@@ -36,8 +50,8 @@
    "author_handle": "The2019Cut",
    "author_avatar": "https://pbs.twimg.com/profile_images/2119775894478680064/id7IFFp4_normal.jpg",
    "reply_count": 0,
-   "repost_count": 4,
-   "like_count": 19,
+   "repost_count": 7,
+   "like_count": 34,
    "image": "https://pbs.twimg.com/media/HaW9RlcWQAAgmcG.jpg"
   },
   {
@@ -55,20 +69,6 @@
    "image": ""
   },
   {
-   "id": "2136318523760583150",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 411 of 724",
-   "url": "https://x.com/SopranosOrder/status/2136318523760583150",
-   "created_at": "2026-12-25T04:30:01+00:00",
-   "sent_at": "2026-12-25T04:30:01+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HaTu6RcXsAAUaVo.jpg"
-  },
-  {
    "id": "2136273392877629626",
    "text": "Finally! An accurate portrayal of the medieval era. Thank you",
    "url": "https://x.com/TheManlet_King/status/2136273392877629626",
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 5,
    "repost_count": 4,
-   "like_count": 144,
+   "like_count": 155,
    "image": ""
   },
   {
@@ -121,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 3,
    "repost_count": 3,
-   "like_count": 78,
+   "like_count": 80,
    "image": "https://pbs.twimg.com/media/HaVvRKxXwAEBXf_.jpg"
   },
   {
@@ -149,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 0,
    "repost_count": 2,
-   "like_count": 69,
+   "like_count": 71,
    "image": "https://pbs.twimg.com/media/HaVLjZpWUAATlWN.jpg"
   },
   {
@@ -163,7 +163,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 6,
+   "like_count": 7,
    "image": ""
   },
   {
@@ -176,8 +176,8 @@
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 4,
-   "repost_count": 15,
-   "like_count": 78,
+   "repost_count": 16,
+   "like_count": 79,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2136151734841946112/img/6xuAGJsfrtM6YJBX.jpg"
   }
  ]
