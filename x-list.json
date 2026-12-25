@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T01:21:42+00:00",
+ "updated_at": "2026-12-25T01:36:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2136273392877629626",
+   "text": "Finally! An accurate portrayal of the medieval era. Thank you",
+   "url": "https://x.com/TheManlet_King/status/2136273392877629626",
+   "created_at": "2026-12-25T01:30:41+00:00",
+   "sent_at": "2026-12-25T01:30:41+00:00",
+   "author_name": "Manlet King \u2629",
+   "author_handle": "TheManlet_King",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
+   "reply_count": 1,
+   "repost_count": 0,
+   "like_count": 5,
+   "image": ""
+  },
+  {
+   "id": "2136273220391055451",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 399 of 724",
+   "url": "https://x.com/SopranosOrder/status/2136273220391055451",
+   "created_at": "2026-12-25T01:30:00+00:00",
+   "sent_at": "2026-12-25T01:30:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HaTuIo-XoAA9KAP.jpg"
+  },
+  {
    "id": "2136269444997599466",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 398 of 724",
    "url": "https://x.com/SopranosOrder/status/2136269444997599466",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HaTuFnxWUAAsqCV.jpg"
-  },
-  {
-   "id": "2136265680823460307",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 397 of 724",
-   "url": "https://x.com/SopranosOrder/status/2136265680823460307",
-   "created_at": "2026-12-25T01:00:02+00:00",
-   "sent_at": "2026-12-25T01:00:02+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
    "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HaTuCAQWIAATA7r.jpg"
+   "image": "https://pbs.twimg.com/media/HaTuFnxWUAAsqCV.jpg"
   },
   {
    "id": "2136257994245439782",
@@ -65,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 24,
+   "like_count": 26,
    "image": "https://pbs.twimg.com/media/HaV_xz2W0AAsx7t.jpg"
   },
   {
@@ -92,8 +106,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 3,
-   "repost_count": 1,
-   "like_count": 58,
+   "repost_count": 2,
+   "like_count": 61,
    "image": "https://pbs.twimg.com/media/HaVvRKxXwAEBXf_.jpg"
   },
   {
@@ -163,22 +177,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 3,
    "repost_count": 68,
-   "like_count": 758,
+   "like_count": 765,
    "image": "https://pbs.twimg.com/media/HaUKj3OWQAESD3Q.jpg"
-  },
-  {
-   "id": "2136125771387212200",
-   "text": "No Santa deniers in the house tonight.",
-   "url": "https://x.com/TheManlet_King/status/2136125771387212200",
-   "created_at": "2026-12-24T15:44:05+00:00",
-   "sent_at": "2026-12-24T15:44:05+00:00",
-   "author_name": "Manlet King \u2629",
-   "author_handle": "TheManlet_King",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 23,
-   "image": "https://pbs.twimg.com/media/HaULEM8XkAAg9Jt.jpg"
   }
  ]
 }
