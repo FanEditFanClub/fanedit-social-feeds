@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T16:51:46+00:00",
+ "updated_at": "2026-12-25T17:06:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2136507263871246711",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 455 of 724",
+   "url": "https://x.com/SopranosOrder/status/2136507263871246711",
+   "created_at": "2026-12-25T17:00:00+00:00",
+   "sent_at": "2026-12-25T17:00:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HaY60MkWkAEhEnm.jpg"
+  },
   {
    "id": "2136499890893328722",
    "text": "Merry TeslaMas! https://youtu.be/TBC0Dy29xBY?is=ieVqjhG-KewE-i2y",
@@ -41,20 +55,6 @@
    "image": "https://pbs.twimg.com/media/HaY6xQNWYAAr_uR.jpg"
   },
   {
-   "id": "2136492172186722804",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 453 of 724",
-   "url": "https://x.com/SopranosOrder/status/2136492172186722804",
-   "created_at": "2026-12-25T16:00:02+00:00",
-   "sent_at": "2026-12-25T16:00:02+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HaY6tBIW0AAeiC4.jpg"
-  },
-  {
    "id": "2136481695566024761",
    "text": "Soldier (1998) starring Kurt Russell is a Christmas movie!",
    "url": "https://x.com/TheManlet_King/status/2136481695566024761",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 2,
    "repost_count": 3,
-   "like_count": 14,
+   "like_count": 15,
    "image": "https://pbs.twimg.com/media/HaZOx6OW0AA5vwg.jpg"
   },
   {
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 10,
+   "like_count": 11,
    "image": "https://pbs.twimg.com/media/HaZK8SaXUAAr3H5.jpg"
   },
   {
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 3,
    "repost_count": 19,
-   "like_count": 147,
+   "like_count": 192,
    "image": "https://pbs.twimg.com/media/HaZIeFyWYAIBBh_.jpg"
   },
   {
@@ -119,9 +119,9 @@
    "author_name": "jingle mells \ud83c\udf84",
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 6,
+   "reply_count": 9,
    "repost_count": 2,
-   "like_count": 85,
+   "like_count": 89,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HaZHEbbWAAA62uw.jpg"
   },
   {
@@ -163,7 +163,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 6,
    "repost_count": 42,
-   "like_count": 323,
+   "like_count": 327,
    "image": "https://pbs.twimg.com/media/HaXuru7XwAAshTM.png"
   },
   {
@@ -177,7 +177,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 1,
    "repost_count": 7,
-   "like_count": 119,
+   "like_count": 120,
    "image": "https://pbs.twimg.com/media/HaXUBVRXAAAiL2E.jpg"
   }
  ]
