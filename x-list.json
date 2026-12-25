@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T05:51:50+00:00",
+ "updated_at": "2026-12-25T06:06:49+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2136341175296557115",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 417 of 724",
+   "url": "https://x.com/SopranosOrder/status/2136341175296557115",
+   "created_at": "2026-12-25T06:00:02+00:00",
+   "sent_at": "2026-12-25T06:00:02+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HaTvPPkXYAAoAIN.jpg"
+  },
   {
    "id": "2136337392340726146",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 416 of 724",
@@ -41,20 +55,6 @@
    "image": ""
   },
   {
-   "id": "2136333620315087072",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 415 of 724",
-   "url": "https://x.com/SopranosOrder/status/2136333620315087072",
-   "created_at": "2026-12-25T05:30:00+00:00",
-   "sent_at": "2026-12-25T05:30:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HaTvIZgWwAA0xQs.jpg"
-  },
-  {
    "id": "2136321920014352761",
    "text": "We're sharing this special Christmas card to make your holiday celebrations a little more special! \ud83c\udf84\ud83c\udf81\n\nFrom everyone at SONIC THE HEDGEHOG: THE 2019 CUT, we wish you a very Merry Christmas! \ud83d\udc99\u2728\n\n#The2019Cut",
    "url": "https://x.com/The2019Cut/status/2136321920014352761",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2119775894478680064/id7IFFp4_normal.jpg",
    "reply_count": 0,
    "repost_count": 12,
-   "like_count": 44,
+   "like_count": 47,
    "image": "https://pbs.twimg.com/media/HaW9RlcWQAAgmcG.jpg"
   },
   {
@@ -92,8 +92,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 5,
-   "repost_count": 5,
-   "like_count": 187,
+   "repost_count": 6,
+   "like_count": 197,
    "image": ""
   },
   {
