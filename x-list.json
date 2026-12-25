@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T05:36:54+00:00",
+ "updated_at": "2026-12-25T05:51:50+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,34 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2136337392340726146",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 416 of 724",
+   "url": "https://x.com/SopranosOrder/status/2136337392340726146",
+   "created_at": "2026-12-25T05:45:00+00:00",
+   "sent_at": "2026-12-25T05:45:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HaTvLVoXkAA7wYB.jpg"
+  },
+  {
+   "id": "2136336389302034871",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Could AI solve 4K color revisionism complaints?.\n\nhttps://www.reddit.com/r/fanedits/comments/1yrx8vi/could_ai_solve_4k_color_revisionism_complaints/",
+   "url": "https://x.com/FanEditFanClub/status/2136336389302034871",
+   "created_at": "2026-12-25T05:41:01+00:00",
+   "sent_at": "2026-12-25T05:41:01+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
   {
    "id": "2136333620315087072",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 415 of 724",
@@ -27,20 +55,6 @@
    "image": "https://pbs.twimg.com/media/HaTvIZgWwAA0xQs.jpg"
   },
   {
-   "id": "2136329842580984093",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 414 of 724",
-   "url": "https://x.com/SopranosOrder/status/2136329842580984093",
-   "created_at": "2026-12-25T05:15:00+00:00",
-   "sent_at": "2026-12-25T05:15:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HaTvFDOXAAAMJtX.jpg"
-  },
-  {
    "id": "2136321920014352761",
    "text": "We're sharing this special Christmas card to make your holiday celebrations a little more special! \ud83c\udf84\ud83c\udf81\n\nFrom everyone at SONIC THE HEDGEHOG: THE 2019 CUT, we wish you a very Merry Christmas! \ud83d\udc99\u2728\n\n#The2019Cut",
    "url": "https://x.com/The2019Cut/status/2136321920014352761",
@@ -50,8 +64,8 @@
    "author_handle": "The2019Cut",
    "author_avatar": "https://pbs.twimg.com/profile_images/2119775894478680064/id7IFFp4_normal.jpg",
    "reply_count": 0,
-   "repost_count": 11,
-   "like_count": 43,
+   "repost_count": 12,
+   "like_count": 44,
    "image": "https://pbs.twimg.com/media/HaW9RlcWQAAgmcG.jpg"
   },
   {
@@ -79,21 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 5,
    "repost_count": 5,
-   "like_count": 178,
-   "image": ""
-  },
-  {
-   "id": "2136257994245439782",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Dexter: Crisis | Coming Soon.\n\nhttps://www.reddit.com/r/fanedits/comments/1yrqa6s/dexter_crisis_coming_soon/",
-   "url": "https://x.com/FanEditFanClub/status/2136257994245439782",
-   "created_at": "2026-12-25T00:29:30+00:00",
-   "sent_at": "2026-12-25T00:29:30+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
+   "like_count": 187,
    "image": ""
   },
   {
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 42,
+   "like_count": 44,
    "image": "https://pbs.twimg.com/media/HaV_xz2W0AAsx7t.jpg"
   },
   {
@@ -120,8 +120,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 3,
-   "repost_count": 3,
-   "like_count": 82,
+   "repost_count": 4,
+   "like_count": 83,
    "image": "https://pbs.twimg.com/media/HaVvRKxXwAEBXf_.jpg"
   },
   {
@@ -149,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 0,
    "repost_count": 2,
-   "like_count": 71,
+   "like_count": 72,
    "image": "https://pbs.twimg.com/media/HaVLjZpWUAATlWN.jpg"
   },
   {
