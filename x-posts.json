@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T22:22:04+00:00",
+ "updated_at": "2026-12-25T22:37:21+00:00",
  "source": "syndication, buffer fallback",
  "profile": {
   "name": "Fan Edit Fan Club",
@@ -7,6 +7,21 @@
   "picture": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2136590062334759415",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Fantastic Four: Baby Steps.\n\nhttps://www.reddit.com/r/fanedits/comments/1ysammw/fantastic_four_baby_steps/",
+   "url": "https://x.com/FanEditFanClub/status/2136590062334759415",
+   "sent_at": "2026-12-25T22:29:01+00:00",
+   "created_at": "2026-12-25T22:29:01+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "",
+   "source": "syndication"
+  },
   {
    "id": "2136545455664140682",
    "text": "\ud83c\udf84 Day 12 of our 12 Days of Christmas Fan Edits! Christmas Day calls for the big one: Die Hard - The 'It's Not a Christmas Movie' Edition - Fan Edit. The greatest Christmas movie ever made \u2014 and yes, it IS one. DM us for the link!",
@@ -55,32 +70,32 @@
   {
    "id": "2136448281114817001",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - I regraded the new HBO Harry Potter trailers to match the warm 35mm film look of the 2001 movies.\n\nhttps://www.reddit.com/r/fanedits/comments/1ys0h7i/i_regraded_the_new_hbo_harry_potter_trailers_to/",
-   "url": "https://x.com/FanEditFanClub/status/2136448281114817001",
+   "url": "https://x.com/2072539271450312704/status/2136448281114817001",
    "sent_at": "2026-12-25T13:05:38+00:00",
    "created_at": "2026-12-25T13:05:38+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "author_avatar": "",
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 0,
    "image": "",
-   "source": "syndication"
+   "source": "buffer"
   },
   {
    "id": "2136447954734981507",
    "text": "A New Row has been added to The Fan Edit Central Database - A Fan Edit of Star wars called Darwinism by Teeto.\n\nhttps://faneditcentral.wixsite.com/home",
-   "url": "https://x.com/FanEditFanClub/status/2136447954734981507",
+   "url": "https://x.com/2072539271450312704/status/2136447954734981507",
    "sent_at": "2026-12-25T13:04:20+00:00",
    "created_at": "2026-12-25T13:04:20+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "author_avatar": "",
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 0,
    "image": "",
-   "source": "syndication"
+   "source": "buffer"
   },
   {
    "id": "2136351490159575214",
@@ -133,21 +148,6 @@
    "url": "https://x.com/2072539271450312704/status/2136257994245439782",
    "sent_at": "2026-12-25T00:29:30+00:00",
    "created_at": "2026-12-25T00:29:30+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "",
-   "source": "buffer"
-  },
-  {
-   "id": "2136242894839165334",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Dragon Ball Distilled - Piccolo Daimao.\n\nhttps://www.reddit.com/r/fanedits/comments/1yrot77/dragon_ball_distilled_piccolo_daimao/",
-   "url": "https://x.com/2072539271450312704/status/2136242894839165334",
-   "sent_at": "2026-12-24T23:29:30+00:00",
-   "created_at": "2026-12-24T23:29:30+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
    "author_avatar": "",
