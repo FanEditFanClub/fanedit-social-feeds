@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T05:51:45+00:00",
+ "updated_at": "2026-12-26T06:06:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2136703566526009785",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 481 of 724",
+   "url": "https://x.com/SopranosOrder/status/2136703566526009785",
+   "created_at": "2026-12-26T06:00:02+00:00",
+   "sent_at": "2026-12-26T06:00:02+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HaY97FLWEAAryZp.jpg"
+  },
   {
    "id": "2136698082326688130",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - Masters of the Universe: The Power of Grayskull Edition.\n\nhttps://www.reddit.com/r/moviesremastered/comments/1ysr4oq/masters_of_the_universe_the_power_of_grayskull/",
@@ -39,20 +53,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": "https://pbs.twimg.com/media/HaY93Y2XIAAfG5-.jpg"
-  },
-  {
-   "id": "2136688459532378328",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 479 of 724",
-   "url": "https://x.com/SopranosOrder/status/2136688459532378328",
-   "created_at": "2026-12-26T05:00:01+00:00",
-   "sent_at": "2026-12-26T05:00:01+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HaY90HGW8AA7WaC.jpg"
   },
   {
    "id": "2136682945335140388",
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 1,
    "repost_count": 10,
-   "like_count": 135,
+   "like_count": 138,
    "image": "https://pbs.twimg.com/media/HabiHoAWcAAYPsl.jpg"
   },
   {
@@ -106,8 +106,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 4,
-   "repost_count": 231,
-   "like_count": 2714,
+   "repost_count": 232,
+   "like_count": 2752,
    "image": ""
   },
   {
