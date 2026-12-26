@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T10:51:44+00:00",
+ "updated_at": "2026-12-26T11:06:47+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2136779059309031489",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 491 of 724",
+   "url": "https://x.com/SopranosOrder/status/2136779059309031489",
+   "created_at": "2026-12-26T11:00:01+00:00",
+   "sent_at": "2026-12-26T11:00:01+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HaY-bPgW4AEj6cP.jpg"
+  },
+  {
    "id": "2136771508018315513",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 490 of 724",
    "url": "https://x.com/SopranosOrder/status/2136771508018315513",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 1,
    "image": "https://pbs.twimg.com/media/HaY-YJOXcAAkF-r.jpg"
-  },
-  {
-   "id": "2136763965099130950",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 489 of 724",
-   "url": "https://x.com/SopranosOrder/status/2136763965099130950",
-   "created_at": "2026-12-26T10:00:03+00:00",
-   "sent_at": "2026-12-26T10:00:03+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HaY-VV9WsAAeJhO.jpg"
   },
   {
    "id": "2136713181166731348",
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 1,
    "repost_count": 12,
-   "like_count": 223,
+   "like_count": 227,
    "image": "https://pbs.twimg.com/media/HabiHoAWcAAYPsl.jpg"
   },
   {
@@ -106,23 +106,9 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 6,
-   "repost_count": 274,
-   "like_count": 3297,
+   "repost_count": 276,
+   "like_count": 3334,
    "image": ""
-  },
-  {
-   "id": "2136575135356498167",
-   "text": "Thanks to my wife I now own Lois & Clark on Blu Ray. Seeing out Christmas Day rewatching the glorious Pilot. I really feel a lot of the core Superman stuff fans want him a movie are in this episode & the entire series. Superman pilots never miss.",
-   "url": "https://x.com/StebobM/status/2136575135356498167",
-   "created_at": "2026-12-25T21:29:42+00:00",
-   "sent_at": "2026-12-25T21:29:42+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 2,
-   "repost_count": 2,
-   "like_count": 46,
-   "image": "https://pbs.twimg.com/media/HaajwtXWgAA2HZg.jpg"
   }
  ]
 }
