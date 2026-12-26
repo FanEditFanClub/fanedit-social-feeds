@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T12:22:02+00:00",
+ "updated_at": "2026-12-26T12:37:04+00:00",
  "source": "syndication, buffer fallback",
  "profile": {
   "name": "Fan Edit Fan Club",
@@ -7,6 +7,21 @@
   "picture": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2136801064149987340",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Avengers: Doomsday - Alternative Cutdown.\n\nhttps://www.reddit.com/r/fanedits/comments/1ystnr8/avengers_doomsday_alternative_cutdown/",
+   "url": "https://x.com/FanEditFanClub/status/2136801064149987340",
+   "sent_at": "2026-12-26T12:27:28+00:00",
+   "created_at": "2026-12-26T12:27:28+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "",
+   "source": "syndication"
+  },
   {
    "id": "2136713181166731348",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - Avengers: Doomsday- 2 parter cut.\n\nhttps://www.reddit.com/r/fanedits/comments/1ystfia/avengers_doomsday_2_parter_cut/",
@@ -85,17 +100,17 @@
   {
    "id": "2136590062334759415",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - Fantastic Four: Baby Steps.\n\nhttps://www.reddit.com/r/fanedits/comments/1ysammw/fantastic_four_baby_steps/",
-   "url": "https://x.com/FanEditFanClub/status/2136590062334759415",
+   "url": "https://x.com/2072539271450312704/status/2136590062334759415",
    "sent_at": "2026-12-25T22:29:01+00:00",
    "created_at": "2026-12-25T22:29:01+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "author_avatar": "",
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 0,
    "image": "",
-   "source": "syndication"
+   "source": "buffer"
   },
   {
    "id": "2136545455664140682",
@@ -133,21 +148,6 @@
    "url": "https://x.com/2072539271450312704/status/2136464182081937408",
    "sent_at": "2026-12-25T14:08:49+00:00",
    "created_at": "2026-12-25T14:08:49+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "",
-   "source": "buffer"
-  },
-  {
-   "id": "2136448281114817001",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - I regraded the new HBO Harry Potter trailers to match the warm 35mm film look of the 2001 movies.\n\nhttps://www.reddit.com/r/fanedits/comments/1ys0h7i/i_regraded_the_new_hbo_harry_potter_trailers_to/",
-   "url": "https://x.com/2072539271450312704/status/2136448281114817001",
-   "sent_at": "2026-12-25T13:05:38+00:00",
-   "created_at": "2026-12-25T13:05:38+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
    "author_avatar": "",
