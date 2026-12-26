@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T20:51:44+00:00",
+ "updated_at": "2026-12-26T21:06:46+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2136930050146803936",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 521 of 724",
+   "url": "https://x.com/SopranosOrder/status/2136930050146803936",
+   "created_at": "2026-12-26T21:00:00+00:00",
+   "sent_at": "2026-12-26T21:00:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 5,
+   "image": "https://pbs.twimg.com/media/HaefnNbWgAAyRA-.jpg"
+  },
+  {
+   "id": "2136928850751689186",
+   "text": "Big love !!!",
+   "url": "https://x.com/NCseventeen/status/2136928850751689186",
+   "created_at": "2026-12-26T20:55:14+00:00",
+   "sent_at": "2026-12-26T20:55:14+00:00",
+   "author_name": "Peter Ncseventeen (Scanners Inc)",
+   "author_handle": "NCseventeen",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": ""
+  },
+  {
    "id": "2136926272668524895",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 520 of 724",
    "url": "https://x.com/SopranosOrder/status/2136926272668524895",
@@ -22,23 +50,9 @@
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 5,
+   "repost_count": 2,
+   "like_count": 10,
    "image": "https://pbs.twimg.com/media/HaefjSHWYAA4tMH.jpg"
-  },
-  {
-   "id": "2136922497648083326",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 519 of 724",
-   "url": "https://x.com/SopranosOrder/status/2136922497648083326",
-   "created_at": "2026-12-26T20:30:00+00:00",
-   "sent_at": "2026-12-26T20:30:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 9,
-   "image": "https://pbs.twimg.com/media/Haefe4GWEAAy9n8.jpg"
   },
   {
    "id": "2136921757097615465",
@@ -51,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 8,
+   "like_count": 10,
    "image": ""
   },
   {
@@ -65,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 2,
-   "like_count": 26,
+   "like_count": 30,
    "image": "https://pbs.twimg.com/media/HafNlAvX0AA_bl1.jpg"
   },
   {
@@ -78,8 +92,8 @@
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 1,
-   "repost_count": 8,
-   "like_count": 74,
+   "repost_count": 9,
+   "like_count": 78,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2136875969361141761/img/GqL_C0o0XUhF4m_v.jpg"
   },
   {
@@ -91,9 +105,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 19,
-   "repost_count": 168,
-   "like_count": 3852,
+   "reply_count": 20,
+   "repost_count": 181,
+   "like_count": 4121,
    "image": "https://pbs.twimg.com/media/HaedxYzWcAAwgF-.jpg"
   },
   {
