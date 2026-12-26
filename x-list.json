@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-26T13:36:43+00:00",
+ "updated_at": "2026-12-26T13:51:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
   "id": "2072540475530084770",
   "name": "Fan Editors",
-  "member_count": 54,
+  "member_count": 53,
   "url": "https://x.com/i/lists/2072540475530084770",
   "owner_name": "Fan Edit Fan Club",
   "owner_handle": "FanEditFanClub",
@@ -22,8 +22,8 @@
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 1,
+   "repost_count": 2,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HaY-q7qW4AAJKI_.jpg"
   },
   {
@@ -41,20 +41,6 @@
    "image": ""
   },
   {
-   "id": "2136814304749842672",
-   "text": "Ngl I'm a big fan of SS4 Goku going around saving people in other anime just for Goku Black to interfere. Some reverse Flash kinda move.",
-   "url": "https://x.com/TheManlet_King/status/2136814304749842672",
-   "created_at": "2026-12-26T13:20:04+00:00",
-   "sent_at": "2026-12-26T13:20:04+00:00",
-   "author_name": "Manlet King \u2629",
-   "author_handle": "TheManlet_King",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/Had9SPzXwAEzat-.jpg"
-  },
-  {
    "id": "2136809260172648790",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 495 of 724",
    "url": "https://x.com/SopranosOrder/status/2136809260172648790",
@@ -63,9 +49,9 @@
    "author_name": "Every Frame of The Sopranos in Order",
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 1,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HaY-n30XwAAcMHn.jpg"
   },
   {
@@ -77,20 +63,6 @@
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
    "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": ""
-  },
-  {
-   "id": "2136787524282355961",
-   "text": "Hey females, just a question, am i that attractive to get your attention?",
-   "url": "https://x.com/CUTSMITHRT/status/2136787524282355961",
-   "created_at": "2026-12-26T11:33:40+00:00",
-   "sent_at": "2026-12-26T11:33:40+00:00",
-   "author_name": "Relapso Tucuste",
-   "author_handle": "CUTSMITHRT",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2075313928964644864/5WnbUgFc_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 0,
@@ -121,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 1,
    "repost_count": 14,
-   "like_count": 257,
+   "like_count": 259,
    "image": "https://pbs.twimg.com/media/HabiHoAWcAAYPsl.jpg"
   }
  ]
