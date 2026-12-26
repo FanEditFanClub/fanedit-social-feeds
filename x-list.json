@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T10:21:45+00:00",
+ "updated_at": "2026-12-26T10:36:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2136771508018315513",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 490 of 724",
+   "url": "https://x.com/SopranosOrder/status/2136771508018315513",
+   "created_at": "2026-12-26T10:30:01+00:00",
+   "sent_at": "2026-12-26T10:30:01+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HaY-YJOXcAAkF-r.jpg"
+  },
+  {
    "id": "2136763965099130950",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 489 of 724",
    "url": "https://x.com/SopranosOrder/status/2136763965099130950",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": "https://pbs.twimg.com/media/HaY-VV9WsAAeJhO.jpg"
-  },
-  {
-   "id": "2136756404044054561",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 488 of 724",
-   "url": "https://x.com/SopranosOrder/status/2136756404044054561",
-   "created_at": "2026-12-26T09:30:00+00:00",
-   "sent_at": "2026-12-26T09:30:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HaY-R6yXEAAvk4H.jpg"
   },
   {
    "id": "2136713181166731348",
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 1,
    "repost_count": 12,
-   "like_count": 211,
+   "like_count": 217,
    "image": "https://pbs.twimg.com/media/HabiHoAWcAAYPsl.jpg"
   },
   {
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 6,
    "repost_count": 271,
-   "like_count": 3250,
+   "like_count": 3268,
    "image": ""
   },
   {
@@ -123,20 +123,6 @@
    "repost_count": 2,
    "like_count": 46,
    "image": "https://pbs.twimg.com/media/HaajwtXWgAA2HZg.jpg"
-  },
-  {
-   "id": "2136559641182036100",
-   "text": "RIP \ud83d\ude14",
-   "url": "https://x.com/StebobM/status/2136559641182036100",
-   "created_at": "2026-12-25T20:28:08+00:00",
-   "sent_at": "2026-12-25T20:28:08+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": ""
   }
  ]
 }
