@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T06:37:05+00:00",
+ "updated_at": "2026-12-26T06:52:04+00:00",
  "source": "syndication, buffer fallback",
  "profile": {
   "name": "Fan Edit Fan Club",
@@ -7,6 +7,21 @@
   "picture": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2136713181166731348",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Avengers: Doomsday- 2 parter cut.\n\nhttps://www.reddit.com/r/fanedits/comments/1ystfia/avengers_doomsday_2_parter_cut/",
+   "url": "https://x.com/FanEditFanClub/status/2136713181166731348",
+   "sent_at": "2026-12-26T06:38:15+00:00",
+   "created_at": "2026-12-26T06:38:15+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "",
+   "source": "syndication"
+  },
   {
    "id": "2136698082326688130",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - Masters of the Universe: The Power of Grayskull Edition.\n\nhttps://www.reddit.com/r/moviesremastered/comments/1ysr4oq/masters_of_the_universe_the_power_of_grayskull/",
@@ -133,21 +148,6 @@
    "url": "https://x.com/2072539271450312704/status/2136448281114817001",
    "sent_at": "2026-12-25T13:05:38+00:00",
    "created_at": "2026-12-25T13:05:38+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "",
-   "source": "buffer"
-  },
-  {
-   "id": "2136447954734981507",
-   "text": "A New Row has been added to The Fan Edit Central Database - A Fan Edit of Star wars called Darwinism by Teeto.\n\nhttps://faneditcentral.wixsite.com/home",
-   "url": "https://x.com/2072539271450312704/status/2136447954734981507",
-   "sent_at": "2026-12-25T13:04:20+00:00",
-   "created_at": "2026-12-25T13:04:20+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
    "author_avatar": "",
