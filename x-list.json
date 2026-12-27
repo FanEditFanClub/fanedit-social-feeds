@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T17:36:48+00:00",
+ "updated_at": "2026-12-27T17:52:02+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2137244499260899438",
+   "text": "got a new bag for christmas :) I\u2019m so in love",
+   "url": "https://x.com/uhbucky/status/2137244499260899438",
+   "created_at": "2026-12-27T17:49:31+00:00",
+   "sent_at": "2026-12-27T17:49:31+00:00",
+   "author_name": "jingle mells \ud83c\udf84",
+   "author_handle": "uhbucky",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
+   "reply_count": 1,
+   "repost_count": 0,
+   "like_count": 23,
+   "image": "https://pbs.twimg.com/media/HakEi1gWEAAkXph.jpg"
+  },
+  {
+   "id": "2137243363359252873",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 604 of 724",
+   "url": "https://x.com/SopranosOrder/status/2137243363359252873",
+   "created_at": "2026-12-27T17:45:00+00:00",
+   "sent_at": "2026-12-27T17:45:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/Hafju1XXYAAiIpS.jpg"
+  },
+  {
    "id": "2137239588468826487",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 603 of 724",
    "url": "https://x.com/SopranosOrder/status/2137239588468826487",
@@ -23,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": "https://pbs.twimg.com/media/HafjrklXkAA23Ba.jpg"
   },
   {
@@ -35,24 +63,10 @@
    "author_name": "Man of Stevenmas \ud83c\udf84",
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 1,
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2137236063881994309",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 602 of 724",
-   "url": "https://x.com/SopranosOrder/status/2137236063881994309",
-   "created_at": "2026-12-27T17:16:00+00:00",
-   "sent_at": "2026-12-27T17:16:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HafjnilXAAA-8kT.jpg"
   },
   {
    "id": "2137231014112174554",
@@ -63,9 +77,9 @@
    "author_name": "Man of Stevenmas \ud83c\udf84",
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 1,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 3,
    "image": ""
   },
   {
@@ -79,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 4,
-   "like_count": 99,
+   "like_count": 105,
    "image": "https://pbs.twimg.com/media/HajmVYTWwAAHIC4.jpg"
   },
   {
@@ -109,20 +123,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2137090444076994762",
-   "text": "Working into the late hours.",
-   "url": "https://x.com/NCseventeen/status/2137090444076994762",
-   "created_at": "2026-12-27T07:37:21+00:00",
-   "sent_at": "2026-12-27T07:37:21+00:00",
-   "author_name": "Peter Ncseventeen (Scanners Inc)",
-   "author_handle": "NCseventeen",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 2,
-   "like_count": 36,
-   "image": "https://pbs.twimg.com/media/Hah4bqPXYAAthk8.jpg"
   }
  ]
 }
