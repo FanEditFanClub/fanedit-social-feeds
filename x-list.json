@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T12:36:44+00:00",
+ "updated_at": "2026-12-27T12:51:54+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2137167864792817925",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 584 of 724",
+   "url": "https://x.com/SopranosOrder/status/2137167864792817925",
+   "created_at": "2026-12-27T12:45:00+00:00",
+   "sent_at": "2026-12-27T12:45:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HafiOwBWsAARtPJ.jpg"
+  },
+  {
+   "id": "2137166817042813000",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Restored scene from Rocky V workprint.\n\nhttps://www.reddit.com/r/fanedits/comments/1ytcrc6/restored_scene_from_rocky_v_workprint/",
+   "url": "https://x.com/FanEditFanClub/status/2137166817042813000",
+   "created_at": "2026-12-27T12:40:50+00:00",
+   "sent_at": "2026-12-27T12:40:50+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2137164096462094666",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 583 of 724",
    "url": "https://x.com/SopranosOrder/status/2137164096462094666",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 1,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HafiLzgXYAApGyf.jpg"
-  },
-  {
-   "id": "2137160315221557601",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 582 of 724",
-   "url": "https://x.com/SopranosOrder/status/2137160315221557601",
-   "created_at": "2026-12-27T12:15:00+00:00",
-   "sent_at": "2026-12-27T12:15:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 6,
-   "image": "https://pbs.twimg.com/media/HafiIqeXkAAaTTQ.jpg"
   },
   {
    "id": "2137158242161532934",
@@ -79,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 0,
    "repost_count": 2,
-   "like_count": 26,
+   "like_count": 28,
    "image": "https://pbs.twimg.com/media/Hah4bqPXYAAthk8.jpg"
   },
   {
@@ -102,20 +116,6 @@
    "url": "https://x.com/FanEditFanClub/status/2137071605280825763",
    "created_at": "2026-12-27T06:22:30+00:00",
    "sent_at": "2026-12-27T06:22:30+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": ""
-  },
-  {
-   "id": "2137056506050744617",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - District 9 (2009) The Extended Sensical Cut.\n\nhttps://www.reddit.com/r/fanedits/comments/1yt6w3l/district_9_2009_the_extended_sensical_cut/",
-   "url": "https://x.com/FanEditFanClub/status/2137056506050744617",
-   "created_at": "2026-12-27T05:22:30+00:00",
-   "sent_at": "2026-12-27T05:22:30+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
    "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
