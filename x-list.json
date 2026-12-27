@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T13:36:43+00:00",
+ "updated_at": "2026-12-27T13:51:43+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2137182712595136649",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 588 of 724",
+   "url": "https://x.com/SopranosOrder/status/2137182712595136649",
+   "created_at": "2026-12-27T13:44:00+00:00",
+   "sent_at": "2026-12-27T13:44:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 2,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HafieUjWYAAzpXI.jpg"
+  },
+  {
+   "id": "2137181959151391134",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - The Punisher: Restitution.\n\nhttps://www.reddit.com/r/fanedits/comments/1ytq4q3/the_punisher_restitution/",
+   "url": "https://x.com/FanEditFanClub/status/2137181959151391134",
+   "created_at": "2026-12-27T13:41:00+00:00",
+   "sent_at": "2026-12-27T13:41:00+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2137179189262565872",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 587 of 724",
    "url": "https://x.com/SopranosOrder/status/2137179189262565872",
@@ -25,20 +53,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": "https://pbs.twimg.com/media/HafiZ37WUAAT41T.jpg"
-  },
-  {
-   "id": "2137175415160455170",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 586 of 724",
-   "url": "https://x.com/SopranosOrder/status/2137175415160455170",
-   "created_at": "2026-12-27T13:15:00+00:00",
-   "sent_at": "2026-12-27T13:15:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HafiWrHWEAASbmM.jpg"
   },
   {
    "id": "2137166817042813000",
@@ -64,8 +78,8 @@
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
+   "repost_count": 1,
+   "like_count": 6,
    "image": "https://pbs.twimg.com/media/Hai2F-LXgAA4Mlf.jpg"
   },
   {
@@ -109,34 +123,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2137071605280825763",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Star Wars The Last Jedi Rekindled.\n\nhttps://www.reddit.com/r/fanedits/comments/1yt87ye/star_wars_the_last_jedi_rekindled/",
-   "url": "https://x.com/FanEditFanClub/status/2137071605280825763",
-   "created_at": "2026-12-27T06:22:30+00:00",
-   "sent_at": "2026-12-27T06:22:30+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": ""
-  },
-  {
-   "id": "2137008356053409837",
-   "text": "HAGENS AND MINTEN SCORING THE NEXT GAME GUYS MY SPELL WORKED",
-   "url": "https://x.com/uhbucky/status/2137008356053409837",
-   "created_at": "2026-12-27T02:11:10+00:00",
-   "sent_at": "2026-12-27T02:11:10+00:00",
-   "author_name": "jingle mells \ud83c\udf84",
-   "author_handle": "uhbucky",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 4,
-   "repost_count": 5,
-   "like_count": 87,
-   "image": "https://pbs.twimg.com/media/HagtxhRWAAAorlg.jpg"
   }
  ]
 }
