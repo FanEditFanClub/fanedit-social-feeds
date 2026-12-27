@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T07:36:43+00:00",
+ "updated_at": "2026-12-27T07:51:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2137092367207281080",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 564 of 724",
+   "url": "https://x.com/SopranosOrder/status/2137092367207281080",
+   "created_at": "2026-12-27T07:45:00+00:00",
+   "sent_at": "2026-12-27T07:45:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HafgGyeWoAAPb_J.jpg"
+  },
+  {
+   "id": "2137090444076994762",
+   "text": "Working into the late hours.",
+   "url": "https://x.com/NCseventeen/status/2137090444076994762",
+   "created_at": "2026-12-27T07:37:21+00:00",
+   "sent_at": "2026-12-27T07:37:21+00:00",
+   "author_name": "Peter Ncseventeen (Scanners Inc)",
+   "author_handle": "NCseventeen",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 10,
+   "image": "https://pbs.twimg.com/media/Hah4bqPXYAAthk8.jpg"
+  },
+  {
    "id": "2137088844004569134",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 563 of 724",
    "url": "https://x.com/SopranosOrder/status/2137088844004569134",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HafgDveWAAEpMTR.jpg"
-  },
-  {
-   "id": "2137084817422356899",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 562 of 724",
-   "url": "https://x.com/SopranosOrder/status/2137084817422356899",
-   "created_at": "2026-12-27T07:15:00+00:00",
-   "sent_at": "2026-12-27T07:15:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
    "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HafgAtxXUAAUDBr.jpg"
+   "image": "https://pbs.twimg.com/media/HafgDveWAAEpMTR.jpg"
   },
   {
    "id": "2137084217347432957",
@@ -81,20 +95,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2137066949909655833",
-   "text": "Big love to @jasoneisener for letting me scan on of the few 35mm prints of Hobo with a Shotgun scanned in 6K and in beautiful scope.",
-   "url": "https://x.com/NCseventeen/status/2137066949909655833",
-   "created_at": "2026-12-27T06:04:00+00:00",
-   "sent_at": "2026-12-27T06:04:00+00:00",
-   "author_name": "Peter Ncseventeen (Scanners Inc)",
-   "author_handle": "NCseventeen",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
-   "reply_count": 3,
-   "repost_count": 1,
-   "like_count": 23,
-   "image": "https://pbs.twimg.com/media/HahjBowXwAATL96.jpg"
   },
   {
    "id": "2137056506050744617",
