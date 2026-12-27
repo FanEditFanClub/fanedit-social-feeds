@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T12:06:43+00:00",
+ "updated_at": "2026-12-27T12:21:43+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2137160315221557601",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 582 of 724",
+   "url": "https://x.com/SopranosOrder/status/2137160315221557601",
+   "created_at": "2026-12-27T12:15:00+00:00",
+   "sent_at": "2026-12-27T12:15:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 3,
+   "image": "https://pbs.twimg.com/media/HafiIqeXkAAaTTQ.jpg"
+  },
+  {
+   "id": "2137158242161532934",
+   "text": "Zack Snyders JL Trilogy",
+   "url": "https://x.com/StebobM/status/2137158242161532934",
+   "created_at": "2026-12-27T12:06:46+00:00",
+   "sent_at": "2026-12-27T12:06:46+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/Hai2F-LXgAA4Mlf.jpg"
+  },
+  {
    "id": "2137156551848648926",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 581 of 724",
    "url": "https://x.com/SopranosOrder/status/2137156551848648926",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HafiCjYW4AAQWbs.jpg"
-  },
-  {
-   "id": "2137152765994615086",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 580 of 724",
-   "url": "https://x.com/SopranosOrder/status/2137152765994615086",
-   "created_at": "2026-12-27T11:45:00+00:00",
-   "sent_at": "2026-12-27T11:45:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
    "like_count": 3,
-   "image": "https://pbs.twimg.com/media/Hafg-8PX0AExehL.jpg"
+   "image": "https://pbs.twimg.com/media/HafiCjYW4AAQWbs.jpg"
   },
   {
    "id": "2137149836461998295",
@@ -67,20 +81,6 @@
    "repost_count": 2,
    "like_count": 26,
    "image": "https://pbs.twimg.com/media/Hah4bqPXYAAthk8.jpg"
-  },
-  {
-   "id": "2137084217347432957",
-   "text": "Each actor has brought something unique to the role. There are certain aspects of the character that some actors have portrayed more to my liking than others, but overall they\u2019ve all done a good job.\n\n#Superman",
-   "url": "https://x.com/StebobM/status/2137084217347432957",
-   "created_at": "2026-12-27T07:12:37+00:00",
-   "sent_at": "2026-12-27T07:12:37+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/tweet_video_thumb/Hahyn8EWIAA3837.jpg"
   },
   {
    "id": "2137084151144878438",
