@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T05:21:44+00:00",
+ "updated_at": "2026-12-27T05:36:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2137058141422461409",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 555 of 724",
+   "url": "https://x.com/SopranosOrder/status/2137058141422461409",
+   "created_at": "2026-12-27T05:29:00+00:00",
+   "sent_at": "2026-12-27T05:29:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 3,
+   "image": "https://pbs.twimg.com/media/HaffoGiWoAAFe6o.jpg"
+  },
+  {
+   "id": "2137056506050744617",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - District 9 (2009) The Extended Sensical Cut.\n\nhttps://www.reddit.com/r/fanedits/comments/1yt6w3l/district_9_2009_the_extended_sensical_cut/",
+   "url": "https://x.com/FanEditFanClub/status/2137056506050744617",
+   "created_at": "2026-12-27T05:22:30+00:00",
+   "sent_at": "2026-12-27T05:22:30+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2137054618303570415",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 554 of 724",
    "url": "https://x.com/SopranosOrder/status/2137054618303570415",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/media/HaffkwOXoAA8zlb.jpg"
-  },
-  {
-   "id": "2137050847645520085",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 553 of 724",
-   "url": "https://x.com/SopranosOrder/status/2137050847645520085",
-   "created_at": "2026-12-27T05:00:01+00:00",
-   "sent_at": "2026-12-27T05:00:01+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/Haffh42XwAAmQqY.jpg"
   },
   {
    "id": "2137041388139122959",
@@ -65,22 +79,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 3,
    "repost_count": 5,
-   "like_count": 73,
+   "like_count": 74,
    "image": "https://pbs.twimg.com/media/HagtxhRWAAAorlg.jpg"
-  },
-  {
-   "id": "2136966349083619533",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Star Wars Mega Extended Update: Ep1.\n\nhttps://www.reddit.com/r/fanedits/comments/1yt3peu/star_wars_mega_extended_update_ep1/",
-   "url": "https://x.com/FanEditFanClub/status/2136966349083619533",
-   "created_at": "2026-12-26T23:24:15+00:00",
-   "sent_at": "2026-12-26T23:24:15+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": ""
   },
   {
    "id": "2136958547757875695",
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 6,
    "repost_count": 17,
-   "like_count": 223,
+   "like_count": 225,
    "image": "https://pbs.twimg.com/media/HagAeSlXQAEpHGj.jpg"
   },
   {
