@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T10:36:42+00:00",
+ "updated_at": "2026-12-27T10:51:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2137137666659676581",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 576 of 724",
+   "url": "https://x.com/SopranosOrder/status/2137137666659676581",
+   "created_at": "2026-12-27T10:45:00+00:00",
+   "sent_at": "2026-12-27T10:45:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HafgvleWAAAy6GW.jpg"
+  },
+  {
    "id": "2137133639104167992",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 575 of 724",
    "url": "https://x.com/SopranosOrder/status/2137133639104167992",
@@ -25,20 +39,6 @@
    "repost_count": 1,
    "like_count": 2,
    "image": "https://pbs.twimg.com/media/HafgseDXcAAbTf0.jpg"
-  },
-  {
-   "id": "2137130115876241642",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 574 of 724",
-   "url": "https://x.com/SopranosOrder/status/2137130115876241642",
-   "created_at": "2026-12-27T10:15:00+00:00",
-   "sent_at": "2026-12-27T10:15:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HafgpaxXAAAspZh.jpg"
   },
   {
    "id": "2137090444076994762",
