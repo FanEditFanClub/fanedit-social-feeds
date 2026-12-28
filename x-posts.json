@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T23:51:46+00:00",
+ "updated_at": "2026-12-28T00:07:08+00:00",
  "source": "syndication, buffer fallback",
  "profile": {
   "name": "Fan Edit Fan Club",
@@ -7,6 +7,21 @@
   "picture": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2137336035688268086",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Dog Soldiers (2002) The Extended Sensical Cut.\n\nhttps://www.reddit.com/r/fanedits/comments/1ytyt3z/dog_soldiers_2002_the_extended_sensical_cut/",
+   "url": "https://x.com/FanEditFanClub/status/2137336035688268086",
+   "sent_at": "2026-12-27T23:53:15+00:00",
+   "created_at": "2026-12-27T23:53:15+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "",
+   "source": "syndication"
+  },
   {
    "id": "2137320936231571731",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - Dream Warriors 40th Anniversary Preview: Will's Death.\n\nhttps://www.reddit.com/r/fanedits/comments/1ytsevn/dream_warriors_40th_anniversary_preview_wills/",
@@ -133,21 +148,6 @@
    "url": "https://x.com/2072539271450312704/status/2136966349083619533",
    "sent_at": "2026-12-26T23:24:15+00:00",
    "created_at": "2026-12-26T23:24:15+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "",
-   "source": "buffer"
-  },
-  {
-   "id": "2136951249824059592",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Sneak peak at Thomas And The Magic Railroad director's cut (fan edit).\n\nhttps://www.reddit.com/r/fanedits/comments/1yt2iwl/sneak_peak_at_thomas_and_the_magic_railroad/",
-   "url": "https://x.com/2072539271450312704/status/2136951249824059592",
-   "sent_at": "2026-12-26T22:24:15+00:00",
-   "created_at": "2026-12-26T22:24:15+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
    "author_avatar": "",
