@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T18:52:04+00:00",
+ "updated_at": "2026-12-28T19:06:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2137624625680880109",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 667 of 724",
+   "url": "https://x.com/SopranosOrder/status/2137624625680880109",
+   "created_at": "2026-12-28T19:00:00+00:00",
+   "sent_at": "2026-12-28T19:00:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 5,
+   "image": "https://pbs.twimg.com/media/Hakan-oWYAA1gHH.jpg"
+  },
+  {
+   "id": "2137623308753617366",
+   "text": "dude",
+   "url": "https://x.com/uhbucky/status/2137623308753617366",
+   "created_at": "2026-12-28T18:54:46+00:00",
+   "sent_at": "2026-12-28T18:54:46+00:00",
+   "author_name": "jingle mells \ud83c\udf84",
+   "author_handle": "uhbucky",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 16,
+   "image": "https://pbs.twimg.com/media/HapdEgDXwAAMq_k.jpg"
+  },
+  {
    "id": "2137620584381206959",
    "text": "don\u2019t let a serious conversation stop you from grabbing your boyfriend\u2019s boob",
    "url": "https://x.com/uhbucky/status/2137620584381206959",
@@ -22,8 +50,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 47,
+   "repost_count": 7,
+   "like_count": 159,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HEZ9V9wW8AAK_HP.jpg"
   },
   {
@@ -37,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 8,
+   "like_count": 11,
    "image": "https://pbs.twimg.com/media/HakakKcWAAA_DLE.jpg"
   },
   {
@@ -51,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 1,
    "repost_count": 0,
-   "like_count": 7,
+   "like_count": 9,
    "image": ""
   },
   {
@@ -65,22 +93,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 3,
    "image": ""
-  },
-  {
-   "id": "2137609539835072567",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 665 of 724",
-   "url": "https://x.com/SopranosOrder/status/2137609539835072567",
-   "created_at": "2026-12-28T18:00:03+00:00",
-   "sent_at": "2026-12-28T18:00:03+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 6,
-   "image": "https://pbs.twimg.com/media/HakagtqXgAAehME.jpg"
   },
   {
    "id": "2137608270693224952",
@@ -93,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 5,
    "repost_count": 1,
-   "like_count": 27,
+   "like_count": 31,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2137595780332425217/img/2CNllbF50NyK6_3o.jpg"
   },
   {
@@ -151,20 +165,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2137395546608333251",
-   "text": "Me and the boys enjoying the temperature of this take.",
-   "url": "https://x.com/TheManlet_King/status/2137395546608333251",
-   "created_at": "2026-12-28T03:49:43+00:00",
-   "sent_at": "2026-12-28T03:49:43+00:00",
-   "author_name": "Manlet King \u2629",
-   "author_handle": "TheManlet_King",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 4,
-   "repost_count": 2,
-   "like_count": 84,
-   "image": "https://pbs.twimg.com/media/HamN7AxXMAAVQE3.jpg"
   }
  ]
 }
