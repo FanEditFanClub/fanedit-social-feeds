@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T16:22:37+00:00",
+ "updated_at": "2026-12-28T16:37:38+00:00",
  "source": "syndication, buffer fallback",
  "profile": {
   "name": "Fan Edit Fan Club",
@@ -7,6 +7,21 @@
   "picture": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2137588643820654907",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - T800 Fan Edits Website.\n\nhttps://www.reddit.com/r/fanedits/comments/1yubxny/t800_fan_edits_website/",
+   "url": "https://x.com/2072539271450312704/status/2137588643820654907",
+   "sent_at": "2026-12-28T16:37:02+00:00",
+   "created_at": "2026-12-28T16:37:02+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "",
+   "source": "buffer"
+  },
   {
    "id": "2137573528903757964",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - Once Upon a Time in America - use a Veggimatic to slice and dice!.\n\nhttps://www.reddit.com/r/fanedits/comments/1yub0hb/once_upon_a_time_in_america_use_a_veggimatic_to/",
@@ -133,21 +148,6 @@
    "url": "https://x.com/2072539271450312704/status/2137181959151391134",
    "sent_at": "2026-12-27T13:41:00+00:00",
    "created_at": "2026-12-27T13:41:00+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "",
-   "source": "buffer"
-  },
-  {
-   "id": "2137166817042813000",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Restored scene from Rocky V workprint.\n\nhttps://www.reddit.com/r/fanedits/comments/1ytcrc6/restored_scene_from_rocky_v_workprint/",
-   "url": "https://x.com/2072539271450312704/status/2137166817042813000",
-   "sent_at": "2026-12-27T12:40:50+00:00",
-   "created_at": "2026-12-27T12:40:50+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
    "author_avatar": "",
