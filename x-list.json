@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T04:21:56+00:00",
+ "updated_at": "2026-12-28T04:36:42+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2137405429894541516",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 638 of 724",
+   "url": "https://x.com/SopranosOrder/status/2137405429894541516",
+   "created_at": "2026-12-28T04:29:00+00:00",
+   "sent_at": "2026-12-28T04:29:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HakZB-xWQAMh41a.jpg"
+  },
   {
    "id": "2137398138444911011",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 637 of 724",
@@ -36,23 +50,9 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 3,
-   "repost_count": 0,
-   "like_count": 36,
-   "image": "https://pbs.twimg.com/media/HamN7AxXMAAVQE3.jpg"
-  },
-  {
-   "id": "2137390583199256646",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 636 of 724",
-   "url": "https://x.com/SopranosOrder/status/2137390583199256646",
-   "created_at": "2026-12-28T03:30:00+00:00",
-   "sent_at": "2026-12-28T03:30:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
    "repost_count": 1,
-   "like_count": 6,
-   "image": "https://pbs.twimg.com/media/HakY62SXYAAHJrd.jpg"
+   "like_count": 40,
+   "image": "https://pbs.twimg.com/media/HamN7AxXMAAVQE3.jpg"
   },
   {
    "id": "2137375877889732827",
@@ -64,8 +64,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
-   "repost_count": 41,
-   "like_count": 328,
+   "repost_count": 42,
+   "like_count": 339,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2137373942402674689/img/5SuyWiMf3Lx_ORXx.jpg"
   },
   {
