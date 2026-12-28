@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T14:07:06+00:00",
+ "updated_at": "2026-12-28T14:22:11+00:00",
  "source": "syndication, buffer fallback",
  "profile": {
   "name": "Fan Edit Fan Club",
@@ -85,17 +85,17 @@
   {
    "id": "2137305804340355139",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - Star Wars Episode 2 Mega Extended.\n\nhttps://www.reddit.com/r/fanedits/comments/1yts1ro/star_wars_episode_2_mega_extended/",
-   "url": "https://x.com/FanEditFanClub/status/2137305804340355139",
+   "url": "https://x.com/2072539271450312704/status/2137305804340355139",
    "sent_at": "2026-12-27T21:53:07+00:00",
    "created_at": "2026-12-27T21:53:07+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "author_avatar": "",
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 0,
    "image": "",
-   "source": "syndication"
+   "source": "buffer"
   },
   {
    "id": "2137197063225917619",
