@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T06:21:42+00:00",
+ "updated_at": "2026-12-28T06:36:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2137437518643724761",
+   "text": "I didn\u2019t realise you were the authority on what makes movies good or bad.",
+   "url": "https://x.com/StebobM/status/2137437518643724761",
+   "created_at": "2026-12-28T06:36:30+00:00",
+   "sent_at": "2026-12-28T06:36:30+00:00",
+   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
+   "id": "2137435881489203215",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 642 of 724",
+   "url": "https://x.com/SopranosOrder/status/2137435881489203215",
+   "created_at": "2026-12-28T06:30:00+00:00",
+   "sent_at": "2026-12-28T06:30:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HakZPWFXgAEOgmP.jpg"
+  },
+  {
    "id": "2137428333143150753",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 641 of 724",
    "url": "https://x.com/SopranosOrder/status/2137428333143150753",
@@ -23,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HakZMarW8AAyqS5.jpg"
   },
   {
@@ -39,20 +67,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2137420784595595491",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 640 of 724",
-   "url": "https://x.com/SopranosOrder/status/2137420784595595491",
-   "created_at": "2026-12-28T05:30:01+00:00",
-   "sent_at": "2026-12-28T05:30:01+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "https://pbs.twimg.com/media/HakZII_XIAIA2QJ.jpg"
   },
   {
    "id": "2137410826038390890",
@@ -79,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 4,
    "repost_count": 1,
-   "like_count": 51,
+   "like_count": 53,
    "image": "https://pbs.twimg.com/media/HamN7AxXMAAVQE3.jpg"
   },
   {
@@ -93,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
    "repost_count": 45,
-   "like_count": 374,
+   "like_count": 377,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2137373942402674689/img/5SuyWiMf3Lx_ORXx.jpg"
   },
   {
@@ -111,20 +125,6 @@
    "image": ""
   },
   {
-   "id": "2137307463280218140",
-   "text": "What a whiny bitch, Eggers couldn\u2019t have even more polite about it. He just basically said those kinds of movies weren\u2019t his jam.",
-   "url": "https://x.com/StebobM/status/2137307463280218140",
-   "created_at": "2026-12-27T21:59:43+00:00",
-   "sent_at": "2026-12-27T21:59:43+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 10,
-   "image": ""
-  },
-  {
    "id": "2137278867895140489",
    "text": "\u30a2\u30e1\u30ea\u30ab\u304b\u3089\u306e\u3054\u6328\u62f6\u3067\u3059\u3002Where is Japan Twitter? I feel our brothers from the east would enjoy this story quite a lot.",
    "url": "https://x.com/TheManlet_King/status/2137278867895140489",
@@ -134,8 +134,8 @@
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
-   "repost_count": 2,
-   "like_count": 33,
+   "repost_count": 3,
+   "like_count": 34,
    "image": ""
   }
  ]
