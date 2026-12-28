@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T04:51:43+00:00",
+ "updated_at": "2026-12-28T05:06:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2137413232277225915",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 639 of 724",
+   "url": "https://x.com/SopranosOrder/status/2137413232277225915",
+   "created_at": "2026-12-28T05:00:00+00:00",
+   "sent_at": "2026-12-28T05:00:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HakZFSXWQAE16mR.jpg"
+  },
   {
    "id": "2137410826038390890",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - Aliens (1986) CBS cut uncensored.\n\nhttps://www.reddit.com/r/fanedits/comments/1yu71ku/aliens_1986_cbs_cut_uncensored/",
@@ -41,20 +55,6 @@
    "image": "https://pbs.twimg.com/media/HakZB-xWQAMh41a.jpg"
   },
   {
-   "id": "2137398138444911011",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 637 of 724",
-   "url": "https://x.com/SopranosOrder/status/2137398138444911011",
-   "created_at": "2026-12-28T04:00:01+00:00",
-   "sent_at": "2026-12-28T04:00:01+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HakY-zKWkAA8XPo.jpg"
-  },
-  {
    "id": "2137395546608333251",
    "text": "Me and the boys enjoying the temperature of this take.",
    "url": "https://x.com/TheManlet_King/status/2137395546608333251",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 3,
    "repost_count": 1,
-   "like_count": 44,
+   "like_count": 45,
    "image": "https://pbs.twimg.com/media/HamN7AxXMAAVQE3.jpg"
   },
   {
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
    "repost_count": 43,
-   "like_count": 349,
+   "like_count": 351,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2137373942402674689/img/5SuyWiMf3Lx_ORXx.jpg"
   },
   {
