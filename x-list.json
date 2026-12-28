@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T23:21:44+00:00",
+ "updated_at": "2026-12-28T23:36:47+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2137692572977873341",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 676 of 724",
+   "url": "https://x.com/SopranosOrder/status/2137692572977873341",
+   "created_at": "2026-12-28T23:30:00+00:00",
+   "sent_at": "2026-12-28T23:30:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HakbHYIXcAA77B-.jpg"
+  },
+  {
    "id": "2137685274528293169",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 675 of 724",
    "url": "https://x.com/SopranosOrder/status/2137685274528293169",
@@ -22,8 +36,8 @@
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 5,
+   "repost_count": 1,
+   "like_count": 10,
    "image": "https://pbs.twimg.com/media/HakbDkyWEAAS413.jpg"
   },
   {
@@ -41,20 +55,6 @@
    "image": ""
   },
   {
-   "id": "2137677478663454926",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 674 of 724",
-   "url": "https://x.com/SopranosOrder/status/2137677478663454926",
-   "created_at": "2026-12-28T22:30:01+00:00",
-   "sent_at": "2026-12-28T22:30:01+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HakbAazWsAAi9z0.jpg"
-  },
-  {
    "id": "2137658640060264577",
    "text": "no place in the world other than new england for sports\n\n[#NHLBruins #DifferentHere #NEPats #RedSox #BostonFleet]",
    "url": "https://x.com/uhbucky/status/2137658640060264577",
@@ -63,9 +63,9 @@
    "author_name": "mellie",
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 10,
-   "repost_count": 26,
-   "like_count": 109,
+   "reply_count": 11,
+   "repost_count": 27,
+   "like_count": 114,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2137656420988297216/img/xI7H3tFtijL0NCr3.jpg"
   },
   {
@@ -106,8 +106,8 @@
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 1,
-   "repost_count": 4,
-   "like_count": 82,
+   "repost_count": 6,
+   "like_count": 92,
    "image": ""
   },
   {
@@ -120,8 +120,8 @@
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 11,
-   "repost_count": 9,
-   "like_count": 151,
+   "repost_count": 10,
+   "like_count": 154,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2137595780332425217/img/2CNllbF50NyK6_3o.jpg"
   },
   {
