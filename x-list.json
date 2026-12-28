@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T03:51:54+00:00",
+ "updated_at": "2026-12-28T04:06:43+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2137398138444911011",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 637 of 724",
+   "url": "https://x.com/SopranosOrder/status/2137398138444911011",
+   "created_at": "2026-12-28T04:00:01+00:00",
+   "sent_at": "2026-12-28T04:00:01+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HakY-zKWkAA8XPo.jpg"
+  },
+  {
    "id": "2137395546608333251",
    "text": "Me and the boys enjoying the temperature of this take.",
    "url": "https://x.com/TheManlet_King/status/2137395546608333251",
@@ -21,9 +35,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 3,
    "repost_count": 0,
-   "like_count": 4,
+   "like_count": 30,
    "image": "https://pbs.twimg.com/media/HamN7AxXMAAVQE3.jpg"
   },
   {
@@ -37,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 4,
+   "like_count": 5,
    "image": "https://pbs.twimg.com/media/HakY62SXYAAHJrd.jpg"
-  },
-  {
-   "id": "2137383032604557578",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 635 of 724",
-   "url": "https://x.com/SopranosOrder/status/2137383032604557578",
-   "created_at": "2026-12-28T03:00:00+00:00",
-   "sent_at": "2026-12-28T03:00:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
-   "image": "https://pbs.twimg.com/media/HakY35jXsAAwJvS.jpg"
   },
   {
    "id": "2137375877889732827",
@@ -64,8 +64,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 0,
-   "repost_count": 39,
-   "like_count": 292,
+   "repost_count": 41,
+   "like_count": 315,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2137373942402674689/img/5SuyWiMf3Lx_ORXx.jpg"
   },
   {
@@ -137,20 +137,6 @@
    "repost_count": 1,
    "like_count": 32,
    "image": ""
-  },
-  {
-   "id": "2137244499260899438",
-   "text": "got a new bag for christmas :) I\u2019m so in love",
-   "url": "https://x.com/uhbucky/status/2137244499260899438",
-   "created_at": "2026-12-27T17:49:31+00:00",
-   "sent_at": "2026-12-27T17:49:31+00:00",
-   "author_name": "jingle mells \ud83c\udf84",
-   "author_handle": "uhbucky",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 21,
-   "repost_count": 3,
-   "like_count": 817,
-   "image": "https://pbs.twimg.com/media/HakEi1gWEAAkXph.jpg"
   }
  ]
 }
