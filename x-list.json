@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T19:51:45+00:00",
+ "updated_at": "2026-12-29T20:06:42+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2138002111501636073",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 717 of 724",
+   "url": "https://x.com/SopranosOrder/status/2138002111501636073",
+   "created_at": "2026-12-29T20:00:00+00:00",
+   "sent_at": "2026-12-29T20:00:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HamQp_uWgAAu3IO.jpg"
+  },
   {
    "id": "2137995191663341706",
    "text": "Just rewatched Captain America Civil War and I have the same issue with this that I do Endgame I think the final act is really good and it\u2019s good when there\u2019s action happening. But when there isn\u2019t it\u2019s kind of dull & fails to hold my interest",
@@ -37,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HamQlgDWYAEoRBK.jpg"
-  },
-  {
-   "id": "2137987017342357769",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 715 of 724",
-   "url": "https://x.com/SopranosOrder/status/2137987017342357769",
-   "created_at": "2026-12-29T19:00:01+00:00",
-   "sent_at": "2026-12-29T19:00:01+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HamQisKWIAA5PDx.jpg"
   },
   {
    "id": "2137986947746250954",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 36,
+   "like_count": 43,
    "image": ""
   },
   {
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 35,
+   "like_count": 38,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2137590716243017728/img/Tv_FH_IwbjHfcLsr.jpg"
   },
   {
@@ -163,7 +163,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 1,
    "repost_count": 8,
-   "like_count": 176,
+   "like_count": 180,
    "image": "https://pbs.twimg.com/media/Hat2y3uWoAANuYe.jpg"
   },
   {
