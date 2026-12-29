@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T22:21:41+00:00",
+ "updated_at": "2026-12-29T22:36:47+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2138039865405292791",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 722 of 724",
+   "url": "https://x.com/SopranosOrder/status/2138039865405292791",
+   "created_at": "2026-12-29T22:30:01+00:00",
+   "sent_at": "2026-12-29T22:30:01+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 4,
+   "image": "https://pbs.twimg.com/media/HamQ6xPWEAAB6hk.jpg"
+  },
   {
    "id": "2138031767944892803",
    "text": "when the bitch you hate lowkey serves",
@@ -36,8 +50,8 @@
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 10,
+   "repost_count": 2,
+   "like_count": 18,
    "image": "https://pbs.twimg.com/media/HamQzqoXIAE7JIv.jpg"
   },
   {
@@ -49,24 +63,10 @@
    "author_name": "mellie",
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 6,
-   "repost_count": 4,
-   "like_count": 317,
+   "reply_count": 8,
+   "repost_count": 7,
+   "like_count": 387,
    "image": ""
-  },
-  {
-   "id": "2138017221909553252",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 719 of 724",
-   "url": "https://x.com/SopranosOrder/status/2138017221909553252",
-   "created_at": "2026-12-29T21:00:02+00:00",
-   "sent_at": "2026-12-29T21:00:02+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 10,
-   "image": "https://pbs.twimg.com/media/HamQwboWYAEIs2I.jpg"
   },
   {
    "id": "2137995191663341706",
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 1,
-   "like_count": 63,
+   "like_count": 65,
    "image": ""
   },
   {
@@ -135,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 56,
+   "like_count": 58,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2137590716243017728/img/Tv_FH_IwbjHfcLsr.jpg"
   },
   {
@@ -147,7 +147,7 @@
    "author_name": "_FanEditz",
    "author_handle": "shaan_faneditz",
    "author_avatar": "https://pbs.twimg.com/profile_images/2130272255406227456/XJP2wLMa_normal.jpg",
-   "reply_count": 1,
+   "reply_count": 0,
    "repost_count": 0,
    "like_count": 0,
    "image": ""
