@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T02:22:20+00:00",
+ "updated_at": "2026-12-29T02:37:04+00:00",
  "source": "syndication, buffer fallback",
  "profile": {
   "name": "Fan Edit Fan Club",
@@ -7,6 +7,21 @@
   "picture": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2137738196150546620",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - The Punisher: Restitution.\n\nhttps://www.reddit.com/r/moviesremastered/comments/1yutd39/the_punisher_restitution/",
+   "url": "https://x.com/FanEditFanClub/status/2137738196150546620",
+   "sent_at": "2026-12-29T02:31:17+00:00",
+   "created_at": "2026-12-29T02:31:17+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "",
+   "source": "syndication"
+  },
   {
    "id": "2137722967295394070",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - Does anyone have a HOME ALONE supercut?.\n\nhttps://www.reddit.com/r/fanedits/comments/1yustdd/does_anyone_have_a_home_alone_supercut/",
@@ -133,21 +148,6 @@
    "url": "https://x.com/2072539271450312704/status/2137336035688268086",
    "sent_at": "2026-12-27T23:53:15+00:00",
    "created_at": "2026-12-27T23:53:15+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "",
-   "source": "buffer"
-  },
-  {
-   "id": "2137320936231571731",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Dream Warriors 40th Anniversary Preview: Will's Death.\n\nhttps://www.reddit.com/r/fanedits/comments/1ytsevn/dream_warriors_40th_anniversary_preview_wills/",
-   "url": "https://x.com/2072539271450312704/status/2137320936231571731",
-   "sent_at": "2026-12-27T22:53:15+00:00",
-   "created_at": "2026-12-27T22:53:15+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
    "author_avatar": "",
