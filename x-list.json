@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T11:21:44+00:00",
+ "updated_at": "2026-12-29T11:36:44+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2137873771646124057",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 700 of 724",
+   "url": "https://x.com/SopranosOrder/status/2137873771646124057",
+   "created_at": "2026-12-29T11:30:01+00:00",
+   "sent_at": "2026-12-29T11:30:01+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HamPoW0WAAAfhBj.jpg"
+  },
+  {
    "id": "2137866224180597081",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 699 of 724",
    "url": "https://x.com/SopranosOrder/status/2137866224180597081",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 2,
    "image": "https://pbs.twimg.com/media/HamPku3W0AAVAtp.jpg"
-  },
-  {
-   "id": "2137858666628038828",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 698 of 724",
-   "url": "https://x.com/SopranosOrder/status/2137858666628038828",
-   "created_at": "2026-12-29T10:30:00+00:00",
-   "sent_at": "2026-12-29T10:30:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/HamPhT5WgAArQf5.jpg"
   },
   {
    "id": "2137810858306830806",
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 6,
    "repost_count": 9,
-   "like_count": 238,
+   "like_count": 239,
    "image": "https://pbs.twimg.com/media/Haqkgj-WYAAMgEt.jpg"
   },
   {
@@ -123,20 +123,6 @@
    "repost_count": 46,
    "like_count": 214,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2137656420988297216/img/xI7H3tFtijL0NCr3.jpg"
-  },
-  {
-   "id": "2137644378554294323",
-   "text": "SHAME ON YOU FOR LYING @warnerbros, SHAME ON YOU @X FOR LETTING THEM GET AWAY WITH IT!!\n\nhttps://www.reddit.com/r/moviesremastered/comments/1yvvbso/warner_bros_bullies_content_creators_and_lies/",
-   "url": "https://x.com/MoviesRemaster/status/2137644378554294323",
-   "created_at": "2026-12-28T20:18:30+00:00",
-   "sent_at": "2026-12-28T20:18:30+00:00",
-   "author_name": "Movies Remastered",
-   "author_handle": "MoviesRemaster",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1816591966303342592/8fBVI70g_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": ""
   }
  ]
 }
