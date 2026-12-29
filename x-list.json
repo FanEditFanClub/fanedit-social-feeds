@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T13:51:46+00:00",
+ "updated_at": "2026-12-29T14:06:58+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2137912212396315072",
+   "text": "Keep seeing people moan about my PFP being AI. If someone whose talented wants to draw me a new one I\u2019ll gladly accept it. The reason it\u2019s AI is I can\u2019t draw for shit & so what if it is? It\u2019s not like I am AI \ud83e\udd23",
+   "url": "https://x.com/StebobM/status/2137912212396315072",
+   "created_at": "2026-12-29T14:02:46+00:00",
+   "sent_at": "2026-12-29T14:02:46+00:00",
+   "author_name": "Man of Steven",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2137912556446515200/_7YaSCyb_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/tweet_video_thumb/Hatj0pCXUAApv-j.jpg"
+  },
+  {
+   "id": "2137911532381937702",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 705 of 724",
+   "url": "https://x.com/SopranosOrder/status/2137911532381937702",
+   "created_at": "2026-12-29T14:00:04+00:00",
+   "sent_at": "2026-12-29T14:00:04+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HamP7_-W4AAfCdR.jpg"
+  },
+  {
    "id": "2137903971985469664",
    "text": "S1 E13 'I Dream of Jeannie Cusamano' | 704 of 724",
    "url": "https://x.com/SopranosOrder/status/2137903971985469664",
@@ -23,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 2,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/HamP3_qX0AAXZj-.jpg"
-  },
-  {
-   "id": "2137902450757587288",
-   "text": "The Sopranos Movie. Edited by me. Enjoy.\n\nhttps://drive.google.com/file/d/1MBvumzhGWbT3O3dWGgHqKeKefeMQcCTN/view?usp=drivesdk",
-   "url": "https://x.com/SopranosOrder/status/2137902450757587288",
-   "created_at": "2026-12-29T13:23:59+00:00",
-   "sent_at": "2026-12-29T13:23:59+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": ""
   },
   {
    "id": "2137810858306830806",
@@ -46,12 +60,12 @@
    "url": "https://x.com/StebobM/status/2137810858306830806",
    "created_at": "2026-12-29T07:20:01+00:00",
    "sent_at": "2026-12-29T07:20:01+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
+   "author_name": "Man of Steven",
    "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2137912556446515200/_7YaSCyb_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 3,
+   "like_count": 5,
    "image": ""
   },
   {
@@ -95,20 +109,6 @@
    "repost_count": 9,
    "like_count": 251,
    "image": "https://pbs.twimg.com/media/Haqkgj-WYAAMgEt.jpg"
-  },
-  {
-   "id": "2137685028599697619",
-   "text": "Looks like backrooms lol",
-   "url": "https://x.com/StebobM/status/2137685028599697619",
-   "created_at": "2026-12-28T23:00:01+00:00",
-   "sent_at": "2026-12-28T23:00:01+00:00",
-   "author_name": "Man of Stevenmas \ud83c\udf84",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": ""
   }
  ]
 }
