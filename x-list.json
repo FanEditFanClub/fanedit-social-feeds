@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T01:54:59+00:00",
+ "updated_at": "2026-12-29T02:06:54+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2137730326264680803",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 681 of 724",
+   "url": "https://x.com/SopranosOrder/status/2137730326264680803",
+   "created_at": "2026-12-29T02:00:01+00:00",
+   "sent_at": "2026-12-29T02:00:01+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HamOoUfWUAAYI24.jpg"
+  },
   {
    "id": "2137727977500577985",
    "text": "I asked grokbot to make me money and it gave some fruity politician type non-answer.\n\nI thought this was America? I guess ai bots are useless communists.",
@@ -51,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/media/HamOk7aW0AACOeh.jpg"
   },
   {
@@ -69,20 +83,6 @@
    "image": ""
   },
   {
-   "id": "2137715225088655806",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 679 of 724",
-   "url": "https://x.com/SopranosOrder/status/2137715225088655806",
-   "created_at": "2026-12-29T01:00:01+00:00",
-   "sent_at": "2026-12-29T01:00:01+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 9,
-   "image": "https://pbs.twimg.com/media/HamOiEsWIAIQYjh.jpg"
-  },
-  {
    "id": "2137701855622803723",
    "text": "Why yes, I am thoroughly washed. Squeaky clean, in fact.",
    "url": "https://x.com/TheManlet_King/status/2137701855622803723",
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 4,
    "repost_count": 4,
-   "like_count": 128,
+   "like_count": 137,
    "image": "https://pbs.twimg.com/media/Haqkgj-WYAAMgEt.jpg"
   },
   {
@@ -119,9 +119,9 @@
    "author_name": "mellie",
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 14,
+   "reply_count": 15,
    "repost_count": 35,
-   "like_count": 155,
+   "like_count": 158,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2137656420988297216/img/xI7H3tFtijL0NCr3.jpg"
   },
   {
@@ -149,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 2,
    "repost_count": 0,
-   "like_count": 223,
+   "like_count": 224,
    "image": "https://pbs.twimg.com/media/HapdEgDXwAAMq_k.jpg"
   },
   {
@@ -162,8 +162,8 @@
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2126348008405057536/Hz9jWVUs_normal.jpg",
    "reply_count": 1,
-   "repost_count": 10,
-   "like_count": 186,
+   "repost_count": 11,
+   "like_count": 197,
    "image": ""
   },
   {
@@ -176,8 +176,8 @@
    "author_handle": "tomsmason91",
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 15,
-   "repost_count": 10,
-   "like_count": 193,
+   "repost_count": 11,
+   "like_count": 201,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2137595780332425217/img/2CNllbF50NyK6_3o.jpg"
   }
  ]
