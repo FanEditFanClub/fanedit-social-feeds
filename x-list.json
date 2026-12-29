@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T16:51:47+00:00",
+ "updated_at": "2026-12-29T17:06:46+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2137956561460883585",
+   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 711 of 724",
+   "url": "https://x.com/SopranosOrder/status/2137956561460883585",
+   "created_at": "2026-12-29T16:59:00+00:00",
+   "sent_at": "2026-12-29T16:59:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HamQQgkWwAE3kUH.jpg"
+  },
   {
    "id": "2137953347122720832",
    "text": "Hi. Im 27 here. Foot & cuck slave looking for master/mistress..",
@@ -55,20 +69,6 @@
    "image": "https://pbs.twimg.com/media/HamQNPMWsAEo8ow.jpg"
   },
   {
-   "id": "2137941713909944799",
-   "text": "S1 E13 'I Dream of Jeannie Cusamano' | 709 of 724",
-   "url": "https://x.com/SopranosOrder/status/2137941713909944799",
-   "created_at": "2026-12-29T16:00:00+00:00",
-   "sent_at": "2026-12-29T16:00:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 2,
-   "like_count": 5,
-   "image": "https://pbs.twimg.com/media/HamQKM7XgAAH0XF.jpg"
-  },
-  {
    "id": "2137935297312698694",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - happy holidays.\n\nhttps://www.reddit.com/r/fanedits/comments/1yux7y3/happy_holidays/",
    "url": "https://x.com/FanEditFanClub/status/2137935297312698694",
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 1,
    "repost_count": 8,
-   "like_count": 88,
+   "like_count": 107,
    "image": "https://pbs.twimg.com/media/Hat2y3uWoAANuYe.jpg"
   },
   {
@@ -121,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 5,
-   "like_count": 78,
+   "like_count": 82,
    "image": "https://pbs.twimg.com/media/HatwX56WIAARbpf.jpg"
   },
   {
@@ -149,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2137912556446515200/_7YaSCyb_normal.jpg",
    "reply_count": 1,
    "repost_count": 0,
-   "like_count": 10,
+   "like_count": 11,
    "image": "https://pbs.twimg.com/tweet_video_thumb/Hatk9UuXYAAUW2h.jpg"
   }
  ]
