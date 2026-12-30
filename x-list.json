@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T07:21:45+00:00",
+ "updated_at": "2026-12-30T07:36:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2138175760493879599",
+   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 16 of 668",
+   "url": "https://x.com/SopranosOrder/status/2138175760493879599",
+   "created_at": "2026-12-30T07:30:01+00:00",
+   "sent_at": "2026-12-30T07:30:01+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 5,
+   "image": "https://pbs.twimg.com/media/HarIH_hW0AAFYUn.jpg"
+  },
+  {
+   "id": "2138174707157615048",
+   "text": "That was insane \ud83d\ude2e",
+   "url": "https://x.com/StebobM/status/2138174707157615048",
+   "created_at": "2026-12-30T07:25:50+00:00",
+   "sent_at": "2026-12-30T07:25:50+00:00",
+   "author_name": "Man of Steven",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2137912556446515200/_7YaSCyb_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2138168213099655286",
    "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 15 of 668",
    "url": "https://x.com/SopranosOrder/status/2138168213099655286",
@@ -23,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/HarIE_aXcAARj2G.jpg"
   },
   {
@@ -39,20 +67,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2138160659254936038",
-   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 14 of 668",
-   "url": "https://x.com/SopranosOrder/status/2138160659254936038",
-   "created_at": "2026-12-30T06:30:00+00:00",
-   "sent_at": "2026-12-30T06:30:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 11,
-   "image": "https://pbs.twimg.com/media/HarICAzWsAAGd2h.jpg"
   },
   {
    "id": "2138152607092756494",
@@ -106,23 +120,9 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 17,
-   "repost_count": 36,
-   "like_count": 1383,
+   "repost_count": 37,
+   "like_count": 1395,
    "image": ""
-  },
-  {
-   "id": "2137995191663341706",
-   "text": "Just rewatched Captain America Civil War and I have the same issue with this that I do Endgame I think the final act is really good and it\u2019s good when there\u2019s action happening. But when there isn\u2019t it\u2019s kind of dull & fails to hold my interest",
-   "url": "https://x.com/StebobM/status/2137995191663341706",
-   "created_at": "2026-12-29T19:32:30+00:00",
-   "sent_at": "2026-12-29T19:32:30+00:00",
-   "author_name": "Man of Steven",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2137912556446515200/_7YaSCyb_normal.jpg",
-   "reply_count": 3,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/tweet_video_thumb/HauvSuHXoAE3D_Y.jpg"
   },
   {
    "id": "2137986947746250954",
@@ -135,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 2,
    "repost_count": 1,
-   "like_count": 94,
+   "like_count": 95,
    "image": ""
   }
  ]
