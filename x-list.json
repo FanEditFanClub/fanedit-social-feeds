@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T12:21:44+00:00",
+ "updated_at": "2026-12-30T12:36:46+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2138251001593496033",
+   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 26 of 668",
+   "url": "https://x.com/SopranosOrder/status/2138251001593496033",
+   "created_at": "2026-12-30T12:29:00+00:00",
+   "sent_at": "2026-12-30T12:29:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HarLuNTXcAASmeQ.jpg"
+  },
+  {
    "id": "2138244414111666225",
    "text": "These queens are having a mid-off and I can't even get 1 producer to look my way. If you want modern horror you can actually watch and enjoy, I got the script, crew, location and half the cast ready.",
    "url": "https://x.com/TheManlet_King/status/2138244414111666225",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 1,
    "repost_count": 0,
-   "like_count": 6,
+   "like_count": 10,
    "image": ""
   },
   {
@@ -36,23 +50,9 @@
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HarIi68XoAAGKWB.jpg"
-  },
-  {
-   "id": "2138228615305457780",
-   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 23 of 668",
-   "url": "https://x.com/SopranosOrder/status/2138228615305457780",
-   "created_at": "2026-12-30T11:00:02+00:00",
-   "sent_at": "2026-12-30T11:00:02+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
    "repost_count": 1,
-   "like_count": 10,
-   "image": "https://pbs.twimg.com/media/HarIfr3WQAAVTof.jpg"
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HarIi68XoAAGKWB.jpg"
   },
   {
    "id": "2138223108431736944",
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2137912556446515200/_7YaSCyb_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": ""
   },
   {
