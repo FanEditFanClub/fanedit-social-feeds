@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T15:36:44+00:00",
+ "updated_at": "2026-12-30T15:51:45+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2138299384315998309",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Army of Darkness Refined.\n\nhttps://www.reddit.com/r/fanedits/comments/1yvyg9r/army_of_darkness_refined/",
+   "url": "https://x.com/FanEditFanClub/status/2138299384315998309",
+   "created_at": "2026-12-30T15:41:15+00:00",
+   "sent_at": "2026-12-30T15:41:15+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2138296559045333413",
    "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 32 of 668",
    "url": "https://x.com/SopranosOrder/status/2138296559045333413",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 2,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/media/HarMDcFWEAALb_v.jpg"
   },
   {
@@ -69,20 +83,6 @@
    "image": ""
   },
   {
-   "id": "2138269188502217187",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Request -Three Body Problem Cultural Revolution opening.\n\nhttps://www.reddit.com/r/moviesremastered/comments/1yvvow3/request_three_body_problem_cultural_revolution/",
-   "url": "https://x.com/FanEditFanClub/status/2138269188502217187",
-   "created_at": "2026-12-30T13:41:16+00:00",
-   "sent_at": "2026-12-30T13:41:16+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": ""
-  },
-  {
    "id": "2138244414111666225",
    "text": "These queens are having a mid-off and I can't even get 1 producer to look my way. If you want modern horror you can actually watch and enjoy, I got the script, crew, location and half the cast ready.",
    "url": "https://x.com/TheManlet_King/status/2138244414111666225",
@@ -91,9 +91,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 4,
+   "reply_count": 5,
    "repost_count": 1,
-   "like_count": 44,
+   "like_count": 46,
    "image": ""
   },
   {
