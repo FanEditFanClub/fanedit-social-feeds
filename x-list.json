@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T08:21:44+00:00",
+ "updated_at": "2026-12-30T08:36:46+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,34 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2138192109425524906",
+   "text": "YouTubers who criticize comic accuracy without having read much irritate me. Even funnier when they call the Christopher Reeve films \u201cpure comics accurate,\u201d despite all the changes those movies made that later shaped the comics.\n\nDo some research FFS",
+   "url": "https://x.com/StebobM/status/2138192109425524906",
+   "created_at": "2026-12-30T08:34:59+00:00",
+   "sent_at": "2026-12-30T08:34:59+00:00",
+   "author_name": "Man of Steven",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2137912556446515200/_7YaSCyb_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/tweet_video_thumb/HaxiYz0WwAAmAxi.jpg"
+  },
+  {
+   "id": "2138190856037474714",
+   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 18 of 668",
+   "url": "https://x.com/SopranosOrder/status/2138190856037474714",
+   "created_at": "2026-12-30T08:30:00+00:00",
+   "sent_at": "2026-12-30T08:30:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 3,
+   "image": "https://pbs.twimg.com/media/HarIPODW4AAeZeI.jpg"
+  },
   {
    "id": "2138183316847374388",
    "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 17 of 668",
@@ -35,38 +63,10 @@
    "author_name": "Man of Steven",
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2137912556446515200/_7YaSCyb_normal.jpg",
-   "reply_count": 1,
+   "reply_count": 2,
    "repost_count": 1,
-   "like_count": 3,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HaxZLEaW8AASAf3.jpg"
-  },
-  {
-   "id": "2138179507458810008",
-   "text": "That he\u2019s your kids favourite superhero. Not saying he doesn\u2019t have adult fans he clearly does but I think when you\u2019re a kid you enjoy him more than as an adult.",
-   "url": "https://x.com/StebobM/status/2138179507458810008",
-   "created_at": "2026-12-30T07:44:54+00:00",
-   "sent_at": "2026-12-30T07:44:54+00:00",
-   "author_name": "Man of Steven",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2137912556446515200/_7YaSCyb_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": ""
-  },
-  {
-   "id": "2138175760493879599",
-   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 16 of 668",
-   "url": "https://x.com/SopranosOrder/status/2138175760493879599",
-   "created_at": "2026-12-30T07:30:01+00:00",
-   "sent_at": "2026-12-30T07:30:01+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 9,
-   "image": "https://pbs.twimg.com/media/HarIH_hW0AAFYUn.jpg"
   },
   {
    "id": "2138167707937747340",
@@ -120,8 +120,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 18,
-   "repost_count": 37,
-   "like_count": 1432,
+   "repost_count": 38,
+   "like_count": 1437,
    "image": ""
   }
  ]
