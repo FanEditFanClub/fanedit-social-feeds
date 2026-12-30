@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T06:21:45+00:00",
+ "updated_at": "2026-12-30T06:51:42+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2138160659254936038",
+   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 14 of 668",
+   "url": "https://x.com/SopranosOrder/status/2138160659254936038",
+   "created_at": "2026-12-30T06:30:00+00:00",
+   "sent_at": "2026-12-30T06:30:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 9,
+   "image": "https://pbs.twimg.com/media/HarICAzWsAAGd2h.jpg"
+  },
+  {
    "id": "2138153112124957169",
    "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 13 of 668",
    "url": "https://x.com/SopranosOrder/status/2138153112124957169",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 3,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/media/HarH--BWEAA9zji.jpg"
   },
   {
@@ -39,20 +53,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2138145560062505285",
-   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 12 of 668",
-   "url": "https://x.com/SopranosOrder/status/2138145560062505285",
-   "created_at": "2026-12-30T05:30:00+00:00",
-   "sent_at": "2026-12-30T05:30:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HarH7OPXkAAEqY_.jpg"
   },
   {
    "id": "2138137505761198543",
@@ -106,8 +106,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 17,
-   "repost_count": 34,
-   "like_count": 1343,
+   "repost_count": 35,
+   "like_count": 1366,
    "image": ""
   },
   {
@@ -136,20 +136,6 @@
    "reply_count": 2,
    "repost_count": 1,
    "like_count": 95,
-   "image": ""
-  },
-  {
-   "id": "2137972897163739538",
-   "text": "Yo no puedo creer que se prenden de Romanogers para promocionar Doomsday, siendo que nunca los hicieron canon! Marvel te odio!",
-   "url": "https://x.com/consu323/status/2137972897163739538",
-   "created_at": "2026-12-29T18:03:54+00:00",
-   "sent_at": "2026-12-29T18:03:54+00:00",
-   "author_name": "\ud835\udc02\ud835\udc28\ud835\udc27\ud835\udc2c\ud835\udc2e",
-   "author_handle": "consu323",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2134396688685006848/CMWKiTLe_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
    "image": ""
   }
  ]
