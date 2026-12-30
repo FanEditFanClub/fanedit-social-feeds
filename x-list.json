@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T14:22:03+00:00",
+ "updated_at": "2026-12-30T14:36:42+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2138281459676758214",
+   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 30 of 668",
+   "url": "https://x.com/SopranosOrder/status/2138281459676758214",
+   "created_at": "2026-12-30T14:30:01+00:00",
+   "sent_at": "2026-12-30T14:30:01+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/HarL8f5XIAAMEFA.jpg"
+  },
+  {
    "id": "2138273908608684262",
    "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 29 of 668",
    "url": "https://x.com/SopranosOrder/status/2138273908608684262",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 3,
+   "like_count": 5,
    "image": "https://pbs.twimg.com/media/HarL5BQWkAAfGtU.jpg"
   },
   {
@@ -41,20 +55,6 @@
    "image": ""
   },
   {
-   "id": "2138266358639140981",
-   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 28 of 668",
-   "url": "https://x.com/SopranosOrder/status/2138266358639140981",
-   "created_at": "2026-12-30T13:30:01+00:00",
-   "sent_at": "2026-12-30T13:30:01+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 2,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/HarL0-YWAAA2G2e.jpg"
-  },
-  {
    "id": "2138244414111666225",
    "text": "These queens are having a mid-off and I can't even get 1 producer to look my way. If you want modern horror you can actually watch and enjoy, I got the script, crew, location and half the cast ready.",
    "url": "https://x.com/TheManlet_King/status/2138244414111666225",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 3,
    "repost_count": 0,
-   "like_count": 30,
+   "like_count": 33,
    "image": ""
   },
   {
