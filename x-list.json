@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T11:51:45+00:00",
+ "updated_at": "2026-12-30T12:06:50+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2138244414111666225",
+   "text": "These queens are having a mid-off and I can't even get 1 producer to look my way. If you want modern horror you can actually watch and enjoy, I got the script, crew, location and half the cast ready.",
+   "url": "https://x.com/TheManlet_King/status/2138244414111666225",
+   "created_at": "2026-12-30T12:02:49+00:00",
+   "sent_at": "2026-12-30T12:02:49+00:00",
+   "author_name": "Manlet King \u2629",
+   "author_handle": "TheManlet_King",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": ""
+  },
   {
    "id": "2138236160929599499",
    "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 24 of 668",
@@ -36,8 +50,8 @@
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 8,
+   "repost_count": 1,
+   "like_count": 9,
    "image": "https://pbs.twimg.com/media/HarIfr3WQAAVTof.jpg"
   },
   {
@@ -108,20 +122,6 @@
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 1,
-   "image": ""
-  },
-  {
-   "id": "2138021080652751029",
-   "text": "I love when this edit makes the rounds it\u2019s one of my favorites that I\u2019ve made so it makes me so happy that people like it as much as I do :)",
-   "url": "https://x.com/uhbucky/status/2138021080652751029",
-   "created_at": "2026-12-29T21:15:22+00:00",
-   "sent_at": "2026-12-29T21:15:22+00:00",
-   "author_name": "mellie",
-   "author_handle": "uhbucky",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 20,
-   "repost_count": 43,
-   "like_count": 1531,
    "image": ""
   }
  ]
