@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T22:21:43+00:00",
+ "updated_at": "2026-12-30T22:36:43+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2138402251261554979",
+   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 46 of 668",
+   "url": "https://x.com/SopranosOrder/status/2138402251261554979",
+   "created_at": "2026-12-30T22:30:00+00:00",
+   "sent_at": "2026-12-30T22:30:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HarMzHfWwAAVN1Q.jpg"
+  },
+  {
    "id": "2138394699287437433",
    "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 45 of 668",
    "url": "https://x.com/SopranosOrder/status/2138394699287437433",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 1,
-   "like_count": 4,
+   "like_count": 5,
    "image": "https://pbs.twimg.com/media/HarMwNxW0AAohrA.jpg"
   },
   {
@@ -41,20 +55,6 @@
    "image": "https://pbs.twimg.com/amplify_video_thumb/2138302852544012289/img/eDCy61CTQTMgEo12.jpg"
   },
   {
-   "id": "2138387152279159240",
-   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 44 of 668",
-   "url": "https://x.com/SopranosOrder/status/2138387152279159240",
-   "created_at": "2026-12-30T21:30:01+00:00",
-   "sent_at": "2026-12-30T21:30:01+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 7,
-   "image": "https://pbs.twimg.com/media/HarMsVPWwAAqA6x.jpg"
-  },
-  {
    "id": "2138313354318053448",
    "text": "Bonding experiences in Newcastle tonight with @LicenceToQueer @RemyLeBeau_UK",
    "url": "https://x.com/tomsmason91/status/2138313354318053448",
@@ -65,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 2,
    "repost_count": 0,
-   "like_count": 21,
+   "like_count": 22,
    "image": "https://pbs.twimg.com/media/HazQTmUXgAA_wEN.jpg"
   },
   {
