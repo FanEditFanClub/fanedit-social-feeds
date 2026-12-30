@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T02:21:45+00:00",
+ "updated_at": "2026-12-30T02:36:43+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2138100260639752294",
+   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 6 of 668",
+   "url": "https://x.com/SopranosOrder/status/2138100260639752294",
+   "created_at": "2026-12-30T02:30:00+00:00",
+   "sent_at": "2026-12-30T02:30:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/HarHoUcXQAAa6L0.jpg"
+  },
+  {
    "id": "2138092708443136389",
    "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 5 of 668",
    "url": "https://x.com/SopranosOrder/status/2138092708443136389",
@@ -22,23 +36,9 @@
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 5,
-   "image": "https://pbs.twimg.com/media/HarHlBEXoAA-Ft5.jpg"
-  },
-  {
-   "id": "2138085162839666700",
-   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 4 of 668",
-   "url": "https://x.com/SopranosOrder/status/2138085162839666700",
-   "created_at": "2026-12-30T01:30:01+00:00",
-   "sent_at": "2026-12-30T01:30:01+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
    "repost_count": 1,
-   "like_count": 9,
-   "image": "https://pbs.twimg.com/media/HarHhioWEAAoUDf.jpg"
+   "like_count": 7,
+   "image": "https://pbs.twimg.com/media/HarHlBEXoAA-Ft5.jpg"
   },
   {
    "id": "2138079125063479763",
@@ -105,9 +105,9 @@
    "author_name": "mellie",
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 15,
+   "reply_count": 16,
    "repost_count": 27,
-   "like_count": 1092,
+   "like_count": 1111,
    "image": ""
   },
   {
