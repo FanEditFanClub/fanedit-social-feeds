@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T04:51:45+00:00",
+ "updated_at": "2026-12-30T05:06:51+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2138138013603610840",
+   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 11 of 668",
+   "url": "https://x.com/SopranosOrder/status/2138138013603610840",
+   "created_at": "2026-12-30T05:00:01+00:00",
+   "sent_at": "2026-12-30T05:00:01+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 3,
+   "image": "https://pbs.twimg.com/media/HarH4QbXIAANJZF.jpg"
+  },
+  {
+   "id": "2138137505761198543",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - The New Mutants: Extended Cut.\n\nhttps://www.reddit.com/r/fanedits/comments/1yvovr4/the_new_mutants_extended_cut/",
+   "url": "https://x.com/FanEditFanClub/status/2138137505761198543",
+   "created_at": "2026-12-30T04:58:00+00:00",
+   "sent_at": "2026-12-30T04:58:00+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2138130459855122792",
    "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 10 of 668",
    "url": "https://x.com/SopranosOrder/status/2138130459855122792",
@@ -22,23 +50,9 @@
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 7,
+   "repost_count": 3,
+   "like_count": 10,
    "image": "https://pbs.twimg.com/media/HarH1GzWUAAxkIw.jpg"
-  },
-  {
-   "id": "2138122908908044358",
-   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 9 of 668",
-   "url": "https://x.com/SopranosOrder/status/2138122908908044358",
-   "created_at": "2026-12-30T04:00:00+00:00",
-   "sent_at": "2026-12-30T04:00:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 6,
-   "image": "https://pbs.twimg.com/media/HarHx7YWgAAIpob.jpg"
   },
   {
    "id": "2138079125063479763",
@@ -52,20 +66,6 @@
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 0,
-   "image": ""
-  },
-  {
-   "id": "2138064103205671097",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Avengers: Everything Dies (Avengers: Doomsday Expanded and Enhanced) FUTURE RELEASE.\n\nhttps://www.reddit.com/r/fanedits/comments/1yvnfbc/avengers_everything_dies_avengers_doomsday/",
-   "url": "https://x.com/FanEditFanClub/status/2138064103205671097",
-   "created_at": "2026-12-30T00:06:20+00:00",
-   "sent_at": "2026-12-30T00:06:20+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
    "image": ""
   },
   {
@@ -105,9 +105,9 @@
    "author_name": "mellie",
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 16,
-   "repost_count": 31,
-   "like_count": 1288,
+   "reply_count": 17,
+   "repost_count": 32,
+   "like_count": 1301,
    "image": ""
   },
   {
@@ -135,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 2,
    "repost_count": 1,
-   "like_count": 94,
+   "like_count": 95,
    "image": ""
   },
   {
