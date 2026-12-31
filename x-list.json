@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T17:51:50+00:00",
+ "updated_at": "2026-12-31T18:06:43+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2138696690526007303",
+   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 85 of 668",
+   "url": "https://x.com/SopranosOrder/status/2138696690526007303",
+   "created_at": "2026-12-31T18:00:00+00:00",
+   "sent_at": "2026-12-31T18:00:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 3,
+   "image": "https://pbs.twimg.com/media/HavsDJoX0AAg0z6.jpg"
+  },
+  {
    "id": "2138689141978329151",
    "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 84 of 668",
    "url": "https://x.com/SopranosOrder/status/2138689141978329151",
@@ -23,22 +37,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 2,
-   "like_count": 3,
+   "like_count": 4,
    "image": "https://pbs.twimg.com/media/Havr-sjXoAA_vjA.jpg"
-  },
-  {
-   "id": "2138681591086112973",
-   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 83 of 668",
-   "url": "https://x.com/SopranosOrder/status/2138681591086112973",
-   "created_at": "2026-12-31T17:00:00+00:00",
-   "sent_at": "2026-12-31T17:00:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 2,
-   "image": "https://pbs.twimg.com/media/Havr6o9W4AEXJJr.jpg"
   },
   {
    "id": "2138665357233541419",
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 3,
    "repost_count": 3,
-   "like_count": 177,
+   "like_count": 180,
    "image": "https://pbs.twimg.com/media/Ha3ruDlXoAApwaH.jpg"
   },
   {
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 9,
    "repost_count": 27,
-   "like_count": 253,
+   "like_count": 265,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2138621032042823680/img/rWSGxcDrOaWY9sFG.jpg"
   },
   {
@@ -135,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 23,
-   "like_count": 292,
+   "like_count": 294,
    "image": ""
   }
  ]
