@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T23:21:41+00:00",
+ "updated_at": "2026-12-31T23:36:39+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2138779741201043620",
+   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 96 of 668",
+   "url": "https://x.com/SopranosOrder/status/2138779741201043620",
+   "created_at": "2026-12-31T23:30:01+00:00",
+   "sent_at": "2026-12-31T23:30:01+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 3,
+   "image": "https://pbs.twimg.com/media/HavsreXXkAAgJJa.jpg"
+  },
   {
    "id": "2138775170101977550",
    "text": "Just watched Dungeons & Dragons: Honour Among Thieves. While I can\u2019t say I loved it I definitely enjoyed it. Chris Pine was great as always, it was a fun ride with a solid cast overall.",
@@ -55,20 +69,6 @@
    "image": "https://pbs.twimg.com/media/HavsobVXkAAdbkK.jpg"
   },
   {
-   "id": "2138764639186133074",
-   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 94 of 668",
-   "url": "https://x.com/SopranosOrder/status/2138764639186133074",
-   "created_at": "2026-12-31T22:30:00+00:00",
-   "sent_at": "2026-12-31T22:30:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HavsjyoXoAArRib.jpg"
-  },
-  {
    "id": "2138760518831865983",
    "text": "My top five films of 2026 - 1. Backrooms 2. Minotaur 3. Buddy 4. Obsession 5.Pinnochio",
    "url": "https://x.com/NCseventeen/status/2138760518831865983",
@@ -79,7 +79,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1916296553280548864/VrYxqq8F_normal.jpg",
    "reply_count": 1,
    "repost_count": 1,
-   "like_count": 4,
+   "like_count": 5,
    "image": ""
   },
   {
@@ -93,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 38,
+   "like_count": 39,
    "image": "https://pbs.twimg.com/media/Ha5aMoDWAAAjuN6.jpg"
   },
   {
@@ -148,8 +148,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 22,
-   "repost_count": 56,
-   "like_count": 1464,
+   "repost_count": 59,
+   "like_count": 1502,
    "image": "https://pbs.twimg.com/media/Ha48AGiWEAA-uIV.jpg"
   },
   {
@@ -177,7 +177,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 15,
    "repost_count": 43,
-   "like_count": 401,
+   "like_count": 411,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2138621032042823680/img/rWSGxcDrOaWY9sFG.jpg"
   }
  ]
