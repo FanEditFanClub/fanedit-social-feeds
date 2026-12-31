@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T12:51:44+00:00",
+ "updated_at": "2026-12-31T13:06:43+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2138621352366289132",
+   "text": "Start Diamonds Are Forever at 10:06:29 PM tonight to have Blofeld's countdown guy say \"One minute and counting\" at 11:59:00",
+   "url": "https://x.com/tomsmason91/status/2138621352366289132",
+   "created_at": "2026-12-31T13:00:38+00:00",
+   "sent_at": "2026-12-31T13:00:38+00:00",
+   "author_name": "Tom Mason",
+   "author_handle": "tomsmason91",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 5,
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2138621032042823680/img/rWSGxcDrOaWY9sFG.jpg"
+  },
+  {
+   "id": "2138621215376023971",
+   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 75 of 668",
+   "url": "https://x.com/SopranosOrder/status/2138621215376023971",
+   "created_at": "2026-12-31T13:00:06+00:00",
+   "sent_at": "2026-12-31T13:00:06+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/HavrcNrWQAA52Z7.jpg"
+  },
+  {
    "id": "2138613651892318277",
    "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 74 of 668",
    "url": "https://x.com/SopranosOrder/status/2138613651892318277",
@@ -22,23 +50,9 @@
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
+   "repost_count": 1,
+   "like_count": 5,
    "image": "https://pbs.twimg.com/media/HavrYV7W4AAXykU.jpg"
-  },
-  {
-   "id": "2138606094201368791",
-   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 73 of 668",
-   "url": "https://x.com/SopranosOrder/status/2138606094201368791",
-   "created_at": "2026-12-31T12:00:00+00:00",
-   "sent_at": "2026-12-31T12:00:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/HavrVRMWEAAA0By.jpg"
   },
   {
    "id": "2138592833766404455",
@@ -93,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 2,
    "repost_count": 1,
-   "like_count": 66,
+   "like_count": 68,
    "image": ""
   },
   {
@@ -106,8 +120,8 @@
    "author_handle": "coltranefanboy",
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
-   "repost_count": 17,
-   "like_count": 212,
+   "repost_count": 18,
+   "like_count": 218,
    "image": ""
   },
   {
@@ -121,7 +135,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 11,
    "repost_count": 6,
-   "like_count": 145,
+   "like_count": 147,
    "image": ""
   },
   {
