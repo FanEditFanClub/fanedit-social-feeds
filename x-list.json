@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T07:06:47+00:00",
+ "updated_at": "2026-12-31T07:21:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1915028733603311616/ktJjZb0D_normal.jpg",
    "reply_count": 0,
    "repost_count": 10,
-   "like_count": 126,
+   "like_count": 131,
    "image": ""
   },
   {
@@ -121,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1266408873159729158/K_iCWtor_normal.jpg",
    "reply_count": 1,
    "repost_count": 1,
-   "like_count": 6,
+   "like_count": 7,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2138302852544012289/img/eDCy61CTQTMgEo12.jpg"
   }
  ]
