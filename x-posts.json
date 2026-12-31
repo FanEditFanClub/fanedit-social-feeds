@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T00:07:07+00:00",
+ "updated_at": "2026-12-31T00:22:03+00:00",
  "source": "syndication, buffer fallback",
  "profile": {
   "name": "Fan Edit Fan Club",
@@ -7,6 +7,21 @@
   "picture": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2138428987516817916",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Barney's Halloween Party Scary Home Video logo edit..\n\nhttps://www.reddit.com/r/fanedits/comments/1ywjm3c/barneys_halloween_party_scary_home_video_logo_edit/",
+   "url": "https://x.com/FanEditFanClub/status/2138428987516817916",
+   "sent_at": "2026-12-31T00:16:15+00:00",
+   "created_at": "2026-12-31T00:16:15+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "",
+   "source": "syndication"
+  },
   {
    "id": "2138413862722429415",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - Confessions of A Dangerous Mind (Extended & Edited).\n\nhttps://www.reddit.com/r/fanedits/comments/1ywitfo/confessions_of_a_dangerous_mind_extended_edited/",
@@ -133,21 +148,6 @@
    "url": "https://x.com/2072539271450312704/status/2138079125063479763",
    "sent_at": "2026-12-30T01:06:01+00:00",
    "created_at": "2026-12-30T01:06:01+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "",
-   "source": "buffer"
-  },
-  {
-   "id": "2138064103205671097",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Avengers: Everything Dies (Avengers: Doomsday Expanded and Enhanced) FUTURE RELEASE.\n\nhttps://www.reddit.com/r/fanedits/comments/1yvnfbc/avengers_everything_dies_avengers_doomsday/",
-   "url": "https://x.com/2072539271450312704/status/2138064103205671097",
-   "sent_at": "2026-12-30T00:06:20+00:00",
-   "created_at": "2026-12-30T00:06:20+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
    "author_avatar": "",
