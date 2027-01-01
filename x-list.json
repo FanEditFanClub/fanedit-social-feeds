@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T13:21:39+00:00",
+ "updated_at": "2027-01-01T13:36:40+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,48 @@
  },
  "posts": [
   {
+   "id": "2138992272800666068",
+   "text": "If Secret Wars doesn't adapt this exactly, its not worth watching.",
+   "url": "https://x.com/TheManlet_King/status/2138992272800666068",
+   "created_at": "2027-01-01T13:34:33+00:00",
+   "sent_at": "2027-01-01T13:34:33+00:00",
+   "author_name": "Manlet King \u2629",
+   "author_handle": "TheManlet_King",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "https://pbs.twimg.com/media/Ha86IskWgAAowdn.jpg"
+  },
+  {
+   "id": "2138991133149802611",
+   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 124 of 668",
+   "url": "https://x.com/SopranosOrder/status/2138991133149802611",
+   "created_at": "2027-01-01T13:30:01+00:00",
+   "sent_at": "2027-01-01T13:30:01+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/Ha4XqK_XwAAmY-U.jpg"
+  },
+  {
+   "id": "2138989051646509330",
+   "text": "First breakfast of the year is homemade bread and a homemade pumpkin spice latte. I have some homemade eggnog made with backyard chicken eggs too.\n\nMaking as much as you can at home is worth it imo.",
+   "url": "https://x.com/TheManlet_King/status/2138989051646509330",
+   "created_at": "2027-01-01T13:21:45+00:00",
+   "sent_at": "2027-01-01T13:21:45+00:00",
+   "author_name": "Manlet King \u2629",
+   "author_handle": "TheManlet_King",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 6,
+   "image": "https://pbs.twimg.com/media/Ha83M-dWUAA9ZLU.jpg"
+  },
+  {
    "id": "2138983580722438201",
    "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 123 of 668",
    "url": "https://x.com/SopranosOrder/status/2138983580722438201",
@@ -25,20 +67,6 @@
    "repost_count": 0,
    "like_count": 1,
    "image": "https://pbs.twimg.com/media/Ha4XmsQWEAAb2d1.jpg"
-  },
-  {
-   "id": "2138976029360476483",
-   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 122 of 668",
-   "url": "https://x.com/SopranosOrder/status/2138976029360476483",
-   "created_at": "2027-01-01T12:30:00+00:00",
-   "sent_at": "2027-01-01T12:30:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/media/Ha4Xhk1XEAA7WuK.jpg"
   },
   {
    "id": "2138899210430718413",
@@ -78,8 +106,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 6,
-   "repost_count": 385,
-   "like_count": 2573,
+   "repost_count": 388,
+   "like_count": 2581,
    "image": "https://pbs.twimg.com/amplify_video_thumb/1965075403699023872/img/Z0QODL-bty7nOL89.jpg"
   },
   {
@@ -111,20 +139,6 @@
    "image": ""
   },
   {
-   "id": "2138801457604551162",
-   "text": "I guess I may as well attempt this too.",
-   "url": "https://x.com/TheManlet_King/status/2138801457604551162",
-   "created_at": "2027-01-01T00:56:19+00:00",
-   "sent_at": "2027-01-01T00:56:19+00:00",
-   "author_name": "Manlet King \u2629",
-   "author_handle": "TheManlet_King",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 0,
-   "like_count": 18,
-   "image": ""
-  },
-  {
    "id": "2138790498789998813",
    "text": "Happy New Year, Bond people - here\u2019s to a great 202(00)7",
    "url": "https://x.com/tomsmason91/status/2138790498789998813",
@@ -135,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 12,
    "repost_count": 5,
-   "like_count": 87,
+   "like_count": 88,
    "image": "https://pbs.twimg.com/media/Ha6CgOqXkAASNi0.jpg"
   },
   {
@@ -165,20 +179,6 @@
    "repost_count": 1,
    "like_count": 9,
    "image": ""
-  },
-  {
-   "id": "2138746049523077404",
-   "text": "Went at least 24 hours without being called autistic",
-   "url": "https://x.com/TheManlet_King/status/2138746049523077404",
-   "created_at": "2026-12-31T21:16:08+00:00",
-   "sent_at": "2026-12-31T21:16:08+00:00",
-   "author_name": "Manlet King \u2629",
-   "author_handle": "TheManlet_King",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 2,
-   "repost_count": 0,
-   "like_count": 53,
-   "image": "https://pbs.twimg.com/media/Ha5aMoDWAAAjuN6.jpg"
   }
  ]
 }
