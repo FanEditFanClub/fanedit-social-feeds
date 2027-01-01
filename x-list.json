@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T03:21:40+00:00",
+ "updated_at": "2027-01-01T03:36:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2138840138293891466",
+   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 104 of 668",
+   "url": "https://x.com/SopranosOrder/status/2138840138293891466",
+   "created_at": "2027-01-01T03:30:01+00:00",
+   "sent_at": "2027-01-01T03:30:01+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/Ha4WVprXMAE8umG.jpg"
+  },
+  {
    "id": "2138832606569394186",
    "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 103 of 668",
    "url": "https://x.com/SopranosOrder/status/2138832606569394186",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 5,
    "image": "https://pbs.twimg.com/media/Ha4WRo4XQAAiiLk.jpg"
-  },
-  {
-   "id": "2138825035322126723",
-   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 102 of 668",
-   "url": "https://x.com/SopranosOrder/status/2138825035322126723",
-   "created_at": "2027-01-01T02:30:00+00:00",
-   "sent_at": "2027-01-01T02:30:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 1,
-   "like_count": 9,
-   "image": "https://pbs.twimg.com/media/Ha4WNPyXwAEp1Vf.jpg"
   },
   {
    "id": "2138812363956490610",
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 8,
    "repost_count": 5,
-   "like_count": 50,
+   "like_count": 51,
    "image": "https://pbs.twimg.com/media/Ha6CgOqXkAASNi0.jpg"
   },
   {
@@ -175,7 +175,7 @@
    "author_name": "Man of Steven",
    "author_handle": "StebobM",
    "author_avatar": "https://pbs.twimg.com/profile_images/2137912556446515200/_7YaSCyb_normal.jpg",
-   "reply_count": 1,
+   "reply_count": 0,
    "repost_count": 2,
    "like_count": 18,
    "image": "https://pbs.twimg.com/tweet_video_thumb/Ha5Lx1uWcAAGL_7.jpg"
