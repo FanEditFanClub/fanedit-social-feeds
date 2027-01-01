@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T14:22:01+00:00",
+ "updated_at": "2027-01-01T14:37:34+00:00",
  "source": "syndication, buffer fallback",
  "profile": {
   "name": "Fan Edit Fan Club",
@@ -7,6 +7,21 @@
   "picture": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2139006355255992814",
+   "text": "New Post in The Fan Edit Fan Club Reddit Feed - YPZ's Pulped release trailer.\n\nhttps://www.reddit.com/r/fanedits/comments/1yxkjk3/ypzs_pulped_release_trailer/",
+   "url": "https://x.com/FanEditFanClub/status/2139006355255992814",
+   "sent_at": "2027-01-01T14:30:30+00:00",
+   "created_at": "2027-01-01T14:30:30+00:00",
+   "author_name": "Fan Edit Fan Club",
+   "author_handle": "FanEditFanClub",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": "",
+   "source": "syndication"
+  },
   {
    "id": "2138899210430718413",
    "text": "New Post in The Fan Edit Fan Club Reddit Feed - The Silence of the Lambs (1991) The Extended Sensical Cut.\n\nhttps://www.reddit.com/r/fanedits/comments/1yxkhht/the_silence_of_the_lambs_1991_the_extended/",
@@ -133,21 +148,6 @@
    "url": "https://x.com/2072539271450312704/status/2138642551561199903",
    "sent_at": "2026-12-31T14:24:53+00:00",
    "created_at": "2026-12-31T14:24:53+00:00",
-   "author_name": "Fan Edit Fan Club",
-   "author_handle": "FanEditFanClub",
-   "author_avatar": "",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 0,
-   "image": "",
-   "source": "buffer"
-  },
-  {
-   "id": "2138635156298596497",
-   "text": "New Post in The Fan Edit Fan Club Reddit Feed - Hunger games: SOTR- Extended Cut.\n\nhttps://www.reddit.com/r/fanedits/comments/1ywtqkn/hunger_games_sotr_extended_cut/",
-   "url": "https://x.com/2072539271450312704/status/2138635156298596497",
-   "sent_at": "2026-12-31T13:55:29+00:00",
-   "created_at": "2026-12-31T13:55:29+00:00",
    "author_name": "Fan Edit Fan Club",
    "author_handle": "FanEditFanClub",
    "author_avatar": "",
