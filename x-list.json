@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T03:51:41+00:00",
+ "updated_at": "2027-01-01T04:06:38+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2138847695347265860",
+   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 105 of 668",
+   "url": "https://x.com/SopranosOrder/status/2138847695347265860",
+   "created_at": "2027-01-01T04:00:03+00:00",
+   "sent_at": "2027-01-01T04:00:03+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 1,
+   "like_count": 5,
+   "image": "https://pbs.twimg.com/media/Ha4Wa4DW0AAWOtN.jpg"
+  },
+  {
    "id": "2138840138293891466",
    "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 104 of 668",
    "url": "https://x.com/SopranosOrder/status/2138840138293891466",
@@ -25,20 +39,6 @@
    "repost_count": 0,
    "like_count": 3,
    "image": "https://pbs.twimg.com/media/Ha4WVprXMAE8umG.jpg"
-  },
-  {
-   "id": "2138832606569394186",
-   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 103 of 668",
-   "url": "https://x.com/SopranosOrder/status/2138832606569394186",
-   "created_at": "2027-01-01T03:00:05+00:00",
-   "sent_at": "2027-01-01T03:00:05+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 5,
-   "image": "https://pbs.twimg.com/media/Ha4WRo4XQAAiiLk.jpg"
   },
   {
    "id": "2138812363956490610",
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 8,
    "repost_count": 5,
-   "like_count": 52,
+   "like_count": 54,
    "image": "https://pbs.twimg.com/media/Ha6CgOqXkAASNi0.jpg"
   },
   {
