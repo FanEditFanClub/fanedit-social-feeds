@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T22:21:41+00:00",
+ "updated_at": "2027-01-01T22:36:39+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2139127029178257766",
+   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 142 of 668",
+   "url": "https://x.com/SopranosOrder/status/2139127029178257766",
+   "created_at": "2027-01-01T22:30:01+00:00",
+   "sent_at": "2027-01-01T22:30:01+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 6,
+   "image": "https://pbs.twimg.com/media/Ha4Y21PXIAApmHG.jpg"
+  },
+  {
+   "id": "2139126115629470196",
+   "text": "Said it for years DC won\u2019t succeed while the fanbase is divided. The way to reunite the fanbase is to open the door to everything.",
+   "url": "https://x.com/StebobM/status/2139126115629470196",
+   "created_at": "2027-01-01T22:26:23+00:00",
+   "sent_at": "2027-01-01T22:26:23+00:00",
+   "author_name": "Man of Steven",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2137912556446515200/_7YaSCyb_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": ""
+  },
+  {
    "id": "2139119478218580082",
    "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 141 of 668",
    "url": "https://x.com/SopranosOrder/status/2139119478218580082",
@@ -23,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 7,
+   "like_count": 8,
    "image": "https://pbs.twimg.com/media/Ha4YzGyXIAEKFOn.jpg"
   },
   {
@@ -39,20 +67,6 @@
    "repost_count": 0,
    "like_count": 1,
    "image": ""
-  },
-  {
-   "id": "2139111924872929713",
-   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 140 of 668",
-   "url": "https://x.com/SopranosOrder/status/2139111924872929713",
-   "created_at": "2027-01-01T21:30:00+00:00",
-   "sent_at": "2027-01-01T21:30:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 5,
-   "image": "https://pbs.twimg.com/media/Ha4YuTDXsAAXV_1.jpg"
   },
   {
    "id": "2139068308489912617",
@@ -139,20 +153,6 @@
    "image": ""
   },
   {
-   "id": "2139011767472668796",
-   "text": "The faces on these Mattel figures are awful",
-   "url": "https://x.com/StebobM/status/2139011767472668796",
-   "created_at": "2027-01-01T14:52:00+00:00",
-   "sent_at": "2027-01-01T14:52:00+00:00",
-   "author_name": "Man of Steven",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2137912556446515200/_7YaSCyb_normal.jpg",
-   "reply_count": 13,
-   "repost_count": 0,
-   "like_count": 29,
-   "image": ""
-  },
-  {
    "id": "2138992272800666068",
    "text": "If Secret Wars doesn't adapt this exactly, its not worth watching.",
    "url": "https://x.com/TheManlet_King/status/2138992272800666068",
@@ -163,7 +163,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 2,
-   "like_count": 54,
+   "like_count": 56,
    "image": "https://pbs.twimg.com/media/Ha86IskWgAAowdn.jpg"
   }
  ]
