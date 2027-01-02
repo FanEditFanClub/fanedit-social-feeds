@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T12:06:40+00:00",
+ "updated_at": "2027-01-02T12:21:39+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,34 @@
  },
  "posts": [
   {
+   "id": "2139334363883909546",
+   "text": "\ud83e\udd14 I mean if I can include Superman and Lois it\u2019s that but given that\u2019s Arrowverse adjacent I don\u2019t know if I can count it. Same with Stargirl in that case I presume?!\n\nWith all that anyway it would have to be the Flash, do a final crossover or something",
+   "url": "https://x.com/StebobM/status/2139334363883909546",
+   "created_at": "2027-01-02T12:13:53+00:00",
+   "sent_at": "2027-01-02T12:13:53+00:00",
+   "author_name": "Man of Steven",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2137912556446515200/_7YaSCyb_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
+   "id": "2139333687564976628",
+   "text": "And honestly I think that\u2019s all Smallville ever needed",
+   "url": "https://x.com/StebobM/status/2139333687564976628",
+   "created_at": "2027-01-02T12:11:12+00:00",
+   "sent_at": "2027-01-02T12:11:12+00:00",
+   "author_name": "Man of Steven",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2137912556446515200/_7YaSCyb_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": ""
+  },
+  {
    "id": "2139330869315666296",
    "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 169 of 668",
    "url": "https://x.com/SopranosOrder/status/2139330869315666296",
@@ -23,7 +51,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "image": "https://pbs.twimg.com/media/Ha-86KMWEAA-eMM.jpg"
   },
   {
@@ -52,20 +80,6 @@
    "reply_count": 0,
    "repost_count": 0,
    "like_count": 0,
-   "image": ""
-  },
-  {
-   "id": "2139282438073229791",
-   "text": "The reason Friends is still so good is cause each of the 6 is hilarious. It really was a collaboration.",
-   "url": "https://x.com/StebobM/status/2139282438073229791",
-   "created_at": "2027-01-02T08:47:33+00:00",
-   "sent_at": "2027-01-02T08:47:33+00:00",
-   "author_name": "Man of Steven",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2137912556446515200/_7YaSCyb_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
    "image": ""
   },
   {
@@ -107,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 11,
    "repost_count": 3,
-   "like_count": 114,
+   "like_count": 115,
    "image": "https://pbs.twimg.com/tweet_video_thumb/Ha_z1FCWIAAjhrh.jpg"
   },
   {
@@ -120,8 +134,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
-   "repost_count": 125,
-   "like_count": 3550,
+   "repost_count": 126,
+   "like_count": 3577,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HarHJ66WAAAb5j8.jpg"
   },
   {
@@ -151,20 +165,6 @@
    "repost_count": 0,
    "like_count": 1,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2139129885159297024/img/LawsFFhyV7BQNLig.jpg"
-  },
-  {
-   "id": "2139126115629470196",
-   "text": "Said it for years DC won\u2019t succeed while the fanbase is divided. The way to reunite the fanbase is to open the door to everything.",
-   "url": "https://x.com/StebobM/status/2139126115629470196",
-   "created_at": "2027-01-01T22:26:23+00:00",
-   "sent_at": "2027-01-01T22:26:23+00:00",
-   "author_name": "Man of Steven",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2137912556446515200/_7YaSCyb_normal.jpg",
-   "reply_count": 3,
-   "repost_count": 2,
-   "like_count": 21,
-   "image": ""
   }
  ]
 }
