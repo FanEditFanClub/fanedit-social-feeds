@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T08:36:58+00:00",
+ "updated_at": "2027-01-02T08:51:54+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2139282438073229791",
+   "text": "The reason Friends is still so good is cause each of the 6 is hilarious. It really was a collaboration.",
+   "url": "https://x.com/StebobM/status/2139282438073229791",
+   "created_at": "2027-01-02T08:47:33+00:00",
+   "sent_at": "2027-01-02T08:47:33+00:00",
+   "author_name": "Man of Steven",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2137912556446515200/_7YaSCyb_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2139270478653177991",
    "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 161 of 668",
    "url": "https://x.com/SopranosOrder/status/2139270478653177991",
@@ -22,8 +36,8 @@
    "author_handle": "SopranosOrder",
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
-   "repost_count": 2,
-   "like_count": 3,
+   "repost_count": 3,
+   "like_count": 7,
    "image": "https://pbs.twimg.com/media/Ha-8ZzDX0AARHi1.jpg"
   },
   {
@@ -79,7 +93,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 8,
    "repost_count": 2,
-   "like_count": 90,
+   "like_count": 93,
    "image": "https://pbs.twimg.com/tweet_video_thumb/Ha_z1FCWIAAjhrh.jpg"
   },
   {
@@ -92,8 +106,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
-   "repost_count": 98,
-   "like_count": 2841,
+   "repost_count": 100,
+   "like_count": 2894,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HarHJ66WAAAb5j8.jpg"
   },
   {
@@ -136,20 +150,6 @@
    "reply_count": 3,
    "repost_count": 2,
    "like_count": 18,
-   "image": ""
-  },
-  {
-   "id": "2139115434431615454",
-   "text": "Amazes me how defensive people are over stuff on here. It\u2019s just my opinion on some toys that I won\u2019t even be buying. People are literally tribal over anything these days \ud83e\udd23",
-   "url": "https://x.com/StebobM/status/2139115434431615454",
-   "created_at": "2027-01-01T21:43:57+00:00",
-   "sent_at": "2027-01-01T21:43:57+00:00",
-   "author_name": "Man of Steven",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2137912556446515200/_7YaSCyb_normal.jpg",
-   "reply_count": 1,
-   "repost_count": 0,
-   "like_count": 8,
    "image": ""
   }
  ]
