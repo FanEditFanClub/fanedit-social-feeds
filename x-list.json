@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T16:36:59+00:00",
+ "updated_at": "2027-01-02T16:51:42+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2139403512761172031",
+   "text": "JL Mortal and Superman Flyby both would have been huge imo",
+   "url": "https://x.com/StebobM/status/2139403512761172031",
+   "created_at": "2027-01-02T16:48:40+00:00",
+   "sent_at": "2027-01-02T16:48:40+00:00",
+   "author_name": "Man of Steven",
+   "author_handle": "StebobM",
+   "author_avatar": "https://pbs.twimg.com/profile_images/2137912556446515200/_7YaSCyb_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 0,
+   "image": ""
+  },
+  {
    "id": "2139398815920656542",
    "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 178 of 668",
    "url": "https://x.com/SopranosOrder/status/2139398815920656542",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 3,
    "image": "https://pbs.twimg.com/media/Ha-9V5XWgAAPKFt.jpg"
   },
   {
@@ -51,7 +65,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 6,
+   "like_count": 9,
    "image": "https://pbs.twimg.com/media/Ha-9SrtWIAEIy-L.jpg"
   },
   {
@@ -63,9 +77,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 0,
+   "reply_count": 2,
    "repost_count": 0,
-   "like_count": 21,
+   "like_count": 30,
    "image": ""
   },
   {
@@ -105,23 +119,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 4,
+   "reply_count": 5,
    "repost_count": 0,
-   "like_count": 8,
-   "image": ""
-  },
-  {
-   "id": "2139334363883909546",
-   "text": "\ud83e\udd14 I mean if I can include Superman and Lois it\u2019s that but given that\u2019s Arrowverse adjacent I don\u2019t know if I can count it. Same with Stargirl in that case I presume?!\n\nWith all that anyway it would have to be the Flash, do a final crossover or something",
-   "url": "https://x.com/StebobM/status/2139334363883909546",
-   "created_at": "2027-01-02T12:13:53+00:00",
-   "sent_at": "2027-01-02T12:13:53+00:00",
-   "author_name": "Man of Steven",
-   "author_handle": "StebobM",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2137912556446515200/_7YaSCyb_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 3,
+   "like_count": 9,
    "image": ""
   },
   {
@@ -149,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 11,
    "repost_count": 4,
-   "like_count": 133,
+   "like_count": 136,
    "image": "https://pbs.twimg.com/tweet_video_thumb/Ha_z1FCWIAAjhrh.jpg"
   },
   {
@@ -162,8 +162,8 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
-   "repost_count": 154,
-   "like_count": 4313,
+   "repost_count": 155,
+   "like_count": 4357,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HarHJ66WAAAb5j8.jpg"
   }
  ]
