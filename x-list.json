@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T17:21:39+00:00",
+ "updated_at": "2027-01-02T17:36:41+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2139413916149002245",
+   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 180 of 668",
+   "url": "https://x.com/SopranosOrder/status/2139413916149002245",
+   "created_at": "2027-01-02T17:30:00+00:00",
+   "sent_at": "2027-01-02T17:30:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 2,
+   "image": "https://pbs.twimg.com/media/Ha-9bz3XMAAT50X.jpg"
+  },
+  {
    "id": "2139406375591563416",
    "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 179 of 668",
    "url": "https://x.com/SopranosOrder/status/2139406375591563416",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 1,
+   "like_count": 2,
    "image": "https://pbs.twimg.com/media/Ha-9ZALX0AAVcr3.jpg"
   },
   {
@@ -55,20 +69,6 @@
    "image": ""
   },
   {
-   "id": "2139398815920656542",
-   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 178 of 668",
-   "url": "https://x.com/SopranosOrder/status/2139398815920656542",
-   "created_at": "2027-01-02T16:30:00+00:00",
-   "sent_at": "2027-01-02T16:30:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 4,
-   "image": "https://pbs.twimg.com/media/Ha-9V5XWgAAPKFt.jpg"
-  },
-  {
    "id": "2139389393399922881",
    "text": "People will have 10x my engagement but get 200x my payout...\n\nI should be getting hundreds of dollars per pay period, not ~$75.",
    "url": "https://x.com/TheManlet_King/status/2139389393399922881",
@@ -77,9 +77,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 2,
+   "reply_count": 3,
    "repost_count": 0,
-   "like_count": 36,
+   "like_count": 41,
    "image": ""
   },
   {
@@ -121,7 +121,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 5,
    "repost_count": 0,
-   "like_count": 10,
+   "like_count": 11,
    "image": ""
   },
   {
@@ -149,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 11,
    "repost_count": 4,
-   "like_count": 137,
+   "like_count": 140,
    "image": "https://pbs.twimg.com/tweet_video_thumb/Ha_z1FCWIAAjhrh.jpg"
   },
   {
@@ -163,7 +163,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
    "repost_count": 157,
-   "like_count": 4451,
+   "like_count": 4484,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HarHJ66WAAAb5j8.jpg"
   }
  ]
