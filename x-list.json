@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T16:21:41+00:00",
+ "updated_at": "2027-01-02T16:36:59+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -12,6 +12,20 @@
   "owner_avatar": "https://pbs.twimg.com/profile_images/2080355210656894976/TTNqFvlD_normal.jpg"
  },
  "posts": [
+  {
+   "id": "2139398815920656542",
+   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 178 of 668",
+   "url": "https://x.com/SopranosOrder/status/2139398815920656542",
+   "created_at": "2027-01-02T16:30:00+00:00",
+   "sent_at": "2027-01-02T16:30:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/Ha-9V5XWgAAPKFt.jpg"
+  },
   {
    "id": "2139393397391872445",
    "text": "It\u2019s a tie between Friday the 13th and Halloween",
@@ -51,22 +65,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 19,
+   "like_count": 21,
    "image": ""
-  },
-  {
-   "id": "2139383715566330211",
-   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 176 of 668",
-   "url": "https://x.com/SopranosOrder/status/2139383715566330211",
-   "created_at": "2027-01-02T15:30:00+00:00",
-   "sent_at": "2027-01-02T15:30:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 6,
-   "image": "https://pbs.twimg.com/media/Ha-9PLxXUAAS1NV.jpg"
   },
   {
    "id": "2139378682896568439",
@@ -105,9 +105,9 @@
    "author_name": "Manlet King \u2629",
    "author_handle": "TheManlet_King",
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
-   "reply_count": 3,
+   "reply_count": 4,
    "repost_count": 0,
-   "like_count": 7,
+   "like_count": 8,
    "image": ""
   },
   {
@@ -149,7 +149,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 11,
    "repost_count": 4,
-   "like_count": 132,
+   "like_count": 133,
    "image": "https://pbs.twimg.com/tweet_video_thumb/Ha_z1FCWIAAjhrh.jpg"
   },
   {
@@ -162,23 +162,9 @@
    "author_handle": "uhbucky",
    "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
    "reply_count": 1,
-   "repost_count": 151,
-   "like_count": 4264,
+   "repost_count": 154,
+   "like_count": 4313,
    "image": "https://pbs.twimg.com/tweet_video_thumb/HarHJ66WAAAb5j8.jpg"
-  },
-  {
-   "id": "2139129985688338851",
-   "text": "Hearing Back in Black just makes me think of that BO2 Surprise trailer",
-   "url": "https://x.com/Onyx_Tw/status/2139129985688338851",
-   "created_at": "2027-01-01T22:41:46+00:00",
-   "sent_at": "2027-01-01T22:41:46+00:00",
-   "author_name": "onyx",
-   "author_handle": "Onyx_Tw",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2135511084861665280/KmECMYV0_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 1,
-   "image": "https://pbs.twimg.com/amplify_video_thumb/2139129885159297024/img/LawsFFhyV7BQNLig.jpg"
   }
  ]
 }
