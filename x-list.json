@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T19:22:00+00:00",
+ "updated_at": "2027-01-02T19:36:39+00:00",
  "source": "syndication.twitter.com/srv/timeline-list",
  "author_cap": 2,
  "list": {
@@ -13,6 +13,20 @@
  },
  "posts": [
   {
+   "id": "2139444114467025112",
+   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 184 of 668",
+   "url": "https://x.com/SopranosOrder/status/2139444114467025112",
+   "created_at": "2027-01-02T19:30:00+00:00",
+   "sent_at": "2027-01-02T19:30:00+00:00",
+   "author_name": "Every Frame of The Sopranos in Order",
+   "author_handle": "SopranosOrder",
+   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
+   "reply_count": 0,
+   "repost_count": 0,
+   "like_count": 1,
+   "image": "https://pbs.twimg.com/media/Ha-9pnDWEAI0L_a.jpg"
+  },
+  {
    "id": "2139436567500669296",
    "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 183 of 668",
    "url": "https://x.com/SopranosOrder/status/2139436567500669296",
@@ -23,7 +37,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
    "reply_count": 0,
    "repost_count": 0,
-   "like_count": 6,
+   "like_count": 8,
    "image": "https://pbs.twimg.com/media/Ha-9m_wXQAE-tFP.jpg"
   },
   {
@@ -37,22 +51,8 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/2129690944085626880/5yGL5wXO_normal.jpg",
    "reply_count": 1,
    "repost_count": 0,
-   "like_count": 2,
+   "like_count": 4,
    "image": ""
-  },
-  {
-   "id": "2139429016981442833",
-   "text": "S2 E1 'Guy Walks into a Psychiatrist's Office...' | 182 of 668",
-   "url": "https://x.com/SopranosOrder/status/2139429016981442833",
-   "created_at": "2027-01-02T18:30:00+00:00",
-   "sent_at": "2027-01-02T18:30:00+00:00",
-   "author_name": "Every Frame of The Sopranos in Order",
-   "author_handle": "SopranosOrder",
-   "author_avatar": "https://pbs.twimg.com/profile_images/1970007338099650560/GDY7nbaJ_normal.jpg",
-   "reply_count": 0,
-   "repost_count": 0,
-   "like_count": 11,
-   "image": "https://pbs.twimg.com/media/Ha-9ixJW0AEtxxS.jpg"
   },
   {
    "id": "2139426319360311400",
@@ -107,7 +107,7 @@
    "author_avatar": "https://pbs.twimg.com/profile_images/1876723469800427520/hrntv36K_normal.jpg",
    "reply_count": 4,
    "repost_count": 1,
-   "like_count": 61,
+   "like_count": 62,
    "image": ""
   },
   {
@@ -165,20 +165,6 @@
    "repost_count": 0,
    "like_count": 0,
    "image": ""
-  },
-  {
-   "id": "2139196448096841801",
-   "text": "my first ever fandom. what a time.",
-   "url": "https://x.com/uhbucky/status/2139196448096841801",
-   "created_at": "2027-01-02T03:05:52+00:00",
-   "sent_at": "2027-01-02T03:05:52+00:00",
-   "author_name": "mellie",
-   "author_handle": "uhbucky",
-   "author_avatar": "https://pbs.twimg.com/profile_images/2114842919962034176/7IYfE7XA_normal.jpg",
-   "reply_count": 12,
-   "repost_count": 5,
-   "like_count": 151,
-   "image": "https://pbs.twimg.com/tweet_video_thumb/Ha_z1FCWIAAjhrh.jpg"
   }
  ]
 }
